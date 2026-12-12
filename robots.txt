@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oufapp.com/sitemap.xml
