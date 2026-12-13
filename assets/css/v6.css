@@ -443,7 +443,7 @@ html.sv-js .fin7-ouf:not(.joue) img{opacity:0}
 .essayer-b{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 32px 0 27px;border-radius:999px;background:var(--noir);color:#fff;font:500 18px/1 var(--disp);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 14px 28px -14px rgba(20,35,27,.55);transition:transform .5s cubic-bezier(.3,1.6,.5,1),box-shadow .3s;-webkit-tap-highlight-color:transparent}
 .essayer-b svg{width:19px;height:19px;margin-top:-3px;flex:none}
 .essayer-b::after{content:"";position:absolute;top:0;bottom:0;left:0;width:46%;background:linear-gradient(105deg,rgba(255,255,255,0) 0,rgba(255,255,255,.2) 50%,rgba(255,255,255,0) 100%);transform:translateX(-130%);animation:ess-reflet 5.2s ease-in-out 2.2s infinite;pointer-events:none}
-.essayer-b:active{transform:scale(.955);transition-duration:.1s}
+
 @media (hover:hover){.essayer-b:hover{transform:scale(1.035);box-shadow:0 18px 34px -14px rgba(20,35,27,.6)}}
 @keyframes ess-reflet{0%,72%{transform:translateX(-130%)}100%{transform:translateX(330%)}}
 .a-cta{gap:12px}
@@ -496,7 +496,13 @@ a,button,summary{-webkit-touch-callout:none}
 .a-h1 .l,.a-sub,.a-cta,.a-hero-v{animation:none}
 .a-hero-v{margin-top:16px}
 .hv{position:relative;width:112%;margin-left:-6%;aspect-ratio:var(--ar);cursor:pointer;-webkit-user-select:none;user-select:none;opacity:0;animation:hv-secours .01s 4.5s both}   /* tous les calques arrivent ensemble, d'un coup, quand ils sont prêts */
-.hv.la{opacity:1;animation:none}
+.hv{transform-origin:50% 94%}
+.hv.pret:not(.la){opacity:.001}   /* posée mais invisible, le temps que le téléphone prépare les calques */
+.hv.la{opacity:1;animation:hv-monte 1.2s cubic-bezier(.32,.04,.2,1) both,hv-parait .62s cubic-bezier(.3,.3,.4,1) both}   /* toute la scène monte d'un seul mouvement : départ doux, long glissé */
+@keyframes hv-monte{from{transform:translate3d(0,9%,0) scale(.93)}to{transform:none}}
+@keyframes hv-parait{from{opacity:0}to{opacity:1}}
+.hv.pret :is(.hv-corps,.hv-bras,.hv-m,.hv-tel,.hv-an,.hv-nb,.hv-ecr,.hv-film,.hv-tient){will-change:transform}   /* calques prêts d'avance : le geste démarre sans à-coup */
+.hv.pret :is(.hv-y,.hv-clic,.hv-onde,.hv-halo){will-change:transform,opacity}
 @keyframes hv-secours{from{opacity:0}to{opacity:1}}
 @media (min-width:600px){.hv{width:min(92%,600px);margin:0 auto}}
 @media (min-width:980px){.hv{width:min(46vw,640px)}}
@@ -510,9 +516,9 @@ a,button,summary{-webkit-touch-callout:none}
 .hv-tel{inset:0;transform-origin:62% 98.2%}
 .hv .hv-b{display:block;width:100%;height:100%}
 /* Elle respire : le corps et le bras gonflent ensemble, autour de ses pieds */
-.hv.vit .hv-corps,.hv.vit .hv-bras{animation:hv-souffle 3.4s ease-in-out infinite alternate}
-.hv.dort .hv-corps,.hv.dort .hv-bras{animation-play-state:paused}
-@keyframes hv-souffle{from{scale:1 1}to{scale:.9965 1.0115}}
+
+
+
 .hv-vif{position:absolute;inset:0;visibility:hidden;pointer-events:none}
 .hv.pret .hv-vif{visibility:visible}
 .hv-vif > *{position:absolute;display:block;height:auto;max-width:none;margin:0}
@@ -556,7 +562,7 @@ html.sv-js :is(.a-mid,.a-avis) .oufl:not(.joue) img{opacity:0}
 .a-mid .oufl,.a-avis .oufl{white-space:nowrap}
 
 /* La phrase s'allume toute seule, mot après mot, quand elle arrive (plus rien n'est lié au défilement) */
-.a-say-p.mots .w{opacity:.13;transition:opacity .5s ease calc(var(--i) * 52ms)}
+.a-say-p.mots .w{opacity:.13;transition:opacity .9s cubic-bezier(.3,.1,.2,1) calc(var(--i) * 60ms)}
 .a-say-p.mots.lu .w{opacity:1}
 .a-say-p .oufl{vertical-align:-.1em}
 

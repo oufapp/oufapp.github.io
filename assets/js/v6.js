@@ -166,8 +166,8 @@
   });
 
   /* Premier écran vivant, en calques (voir hero_calques.py) : l'ombre au sol, la loutre, le téléphone, son bras par-dessus.
-     Elle respire et cligne des yeux. Puis elle prend son élan, tape l'anneau, les calories tournent comme dans l'app,
-     tout éclate autour de l'anneau et elle cligne des yeux, contente. Elle ne saute jamais. Tout part de la même horloge ; rien n'est calculé au défilement. */
+     La scène entre d'un seul mouvement, quand tous ses calques sont prêts. Elle respire et cligne des yeux. Puis elle pose la patte sur l'anneau,
+     les calories tournent comme dans l'app, l'anneau s'ouvre et elle cligne des yeux, contente. Elle ne saute jamais. Tout est animé par « transform » et « opacity ». Tout part de la même horloge ; rien n'est calculé au défilement. */
   const hv = $('[data-hv]');
   if (hv) {
     const planche = new Image();
@@ -218,83 +218,89 @@
         requestAnimationFrame(pas);
       });
 
-      const EO = 'cubic-bezier(.2,.7,.3,1)', EI = 'cubic-bezier(.6,0,.9,.45)', EIO = 'ease-in-out', LIN = 'linear';
+      const EO = 'cubic-bezier(.2,.7,.3,1)', EIO = 'ease-in-out', ENTREE = 1200;   /* ENTREE : la durée de hv-monte, dans v6.css */
       const lance = (el, cles, opt, t0) => { const a = el.animate(cles, opt); a.startTime = t0; return a; };
       /* Le corps et le bras bougent ensemble : même pivot (ses pieds), mêmes images clés, même instant de départ */
       const ensemble = (cles, opt, t0) => [corps, brasW].map(el => lance(el, cles, opt, t0))[0];
       const maintenant = () => document.timeline.currentTime ?? performance.now();
       let vu = false, enCours = false, calmeJusqua = 0;
 
-      /* Le grand geste. T : durée ; C : l'instant où ses doigts touchent l'anneau ; F : la fin du compte */
-      const T = 2420, C = 500, F = C + 1000;
+      /* Elle respire : le corps et le bras gonflent ensemble, depuis ses pieds. On repart toujours de zéro, pour enchaîner sans à-coup. */
+      let souffles = [];
+      const respire = () => {
+        const t0 = maintenant();
+        souffles = [corps, brasW].map(el => lance(el, [{ transform: 'scale(1,1)' }, { transform: 'scale(.9965,1.0115)' }],
+          { duration: 3400, direction: 'alternate', iterations: Infinity, easing: EIO }, t0));
+        if (!vu) souffles.forEach(a => a.pause());
+      };
+
+      /* Le geste, tout en douceur. C : l'instant où ses doigts touchent l'anneau ; F : la fin du compte ; T : la durée */
+      const C = 860, F = C + 1150, T = F + 1050;
+      const DOUX = 'cubic-bezier(.45,0,.2,1)';
       const joue = () => {
         if (enCours || !hv.classList.contains('pret')) return;
         enCours = true;
+        const m = new DOMMatrixReadOnly(getComputedStyle(corps).transform);   /* où en est sa respiration : le geste part de là */
+        souffles.forEach(a => a.cancel()); souffles = [];
         const t0 = maintenant(), U = hv.clientWidth / 100;      /* U : 1 % de la largeur de la scène, en pixels */
         const k = (ms, x, y, r, sx, sy, easing) => ({ offset: ms / T, easing: easing || EIO,
-          transform: `translate(${(x * U).toFixed(2)}px,${(y * U).toFixed(2)}px) rotate(${r}deg) scale(${sx},${sy})` });
+          transform: `translate(${(x * U).toFixed(2)}px,${(y * U).toFixed(2)}px) rotate(${r}deg) scale(${(+sx).toFixed(5)},${(+sy).toFixed(5)})` });
         const b = (ms, x, y, r, s, easing) => ({ offset: ms / T, easing: easing || EIO, transform: `translate(${x}%,${y}%) rotate(${r}deg) scaleX(${s})` });
         const geste = ensemble([
-          k(0, 0, 0, 0, 1, 1, EO),
-          k(90, 0, 0, 0, .99, 1.018),                           /* elle se redresse : elle a vu l'anneau */
-          k(330, 0, 0, -1.3, 1.03, .945, LIN),                  /* l'élan : elle s'écrase et part en arrière */
-          k(400, 0, 0, -1.5, 1.034, .938, EI),
-          k(C, 0, 0, PE, .98, 1.035, EO),                       /* elle se détend vers le téléphone */
-          k(C + 90, 0, 0, PE + .55, 1.014, .984),               /* le choc */
-          k(C + 220, 0, 0, PE, 1, 1),
-          k(C + 450, 0, 0, PE, .994, 1.014),                    /* les chiffres tournent : elle trépigne */
-          k(C + 680, 0, 0, PE, 1.004, .992),
-          k(C + 900, 0, 0, PE, .994, 1.014),
+          k(0, 0, 0, 0, m.a || 1, m.d || 1),
+          k(160, 0, 0, 0, .994, 1.012),                         /* elle se redresse : elle a vu l'anneau */
+          k(560, 0, 0, -.9, 1.014, .972, DOUX),                 /* un petit élan, en souplesse */
+          k(C, 0, 0, PE, .99, 1.016),                           /* elle se penche vers le téléphone */
+          k(C + 150, 0, 0, PE + .3, 1.006, .992),               /* elle appuie */
+          k(C + 420, 0, 0, PE, 1, 1),
+          k(C + 760, 0, 0, PE, .997, 1.008),                    /* les chiffres tournent : elle les regarde, elle respire */
           k(F, 0, 0, PE, 1, 1),
-          k(F + 320, 0, 0, 0, 1.008, .99, EO),                  /* elle revient à sa place, sans sauter */
-          k(F + 600, 0, 0, 0, .998, 1.005),
+          k(F + 180, 0, 0, PE, 1, 1, DOUX),
+          k(F + 640, 0, 0, 0, 1.004, .995),                     /* elle revient à sa place, sans sauter */
           k(T, 0, 0, 0, 1, 1)
         ], { duration: T }, t0);
         lance(main, [
-          b(0, 0, 0, 0, 1, EO),
-          b(90, 0, -.6, -1, 1),
-          b(330, -7.6, -1.1, -8, .93, LIN),                     /* le bras part en arrière */
-          b(400, -8.4, -1.3, -9, .92, EI),
-          b(470, DX * .62, DY * .6, -1, 1.2, LIN),              /* et file vers l'anneau, étiré par la vitesse */
-          b(C, DX, DY, 0, ET, EO),
-          b(C + 70, DX, DY, 0, ET + .04),                       /* le doigt s'enfonce */
-          b(C + 210, DX, DY, 0, ET),
-          b(F, DX, DY, 0, ET),
-          b(F + 320, 0, 0, 0, 1),                               /* la main revient sur le bord du téléphone */
+          b(0, 0, 0, 0, 1),
+          b(160, 0, -.5, -1, 1),
+          b(560, -6.2, -1, -7, .95, DOUX),                      /* la main part en arrière, puis glisse vers l'anneau */
+          b(C, DX, DY, 0, ET),
+          b(C + 150, DX, DY, 0, ET + .03),                      /* le doigt s'enfonce */
+          b(C + 420, DX, DY, 0, ET),
+          b(F + 180, DX, DY, 0, ET, DOUX),
+          b(F + 640, 0, 0, 0, 1),                               /* la main revient sur le bord du téléphone */
           b(T, 0, 0, 0, 1)
         ], { duration: T }, t0);
         const o = ms => ms / T;
         lance(yeux, [                                           /* elle cligne en voyant l'anneau, puis deux fois, contente, quand le compte est fini */
-          { opacity: 0 }, { opacity: 0, offset: o(20) }, { opacity: 1, offset: o(70) }, { opacity: 1, offset: o(130) }, { opacity: 0, offset: o(200) },
-          { opacity: 0, offset: o(F + 130) }, { opacity: 1, offset: o(F + 190) }, { opacity: 1, offset: o(F + 450) }, { opacity: 0, offset: o(F + 540) },
-          { opacity: 0, offset: o(F + 700) }, { opacity: 1, offset: o(F + 750) }, { opacity: 1, offset: o(F + 800) }, { opacity: 0, offset: o(F + 870) }, { opacity: 0 }
+          { opacity: 0 }, { opacity: 0, offset: o(40) }, { opacity: 1, offset: o(110) }, { opacity: 1, offset: o(190) }, { opacity: 0, offset: o(280) },
+          { opacity: 0, offset: o(F + 160) }, { opacity: 1, offset: o(F + 240) }, { opacity: 1, offset: o(F + 520) }, { opacity: 0, offset: o(F + 620) },
+          { opacity: 0, offset: o(F + 800) }, { opacity: 1, offset: o(F + 860) }, { opacity: 1, offset: o(F + 920) }, { opacity: 0, offset: o(F + 1000) }, { opacity: 0 }
         ], { duration: T }, t0);
-        /* Au contact : le téléphone encaisse, l'anneau gonfle, une onde part du doigt, « clic ! » */
-        lance(tel, [{ transform: 'rotate(0deg)', easing: 'ease-out' }, { transform: 'rotate(.6deg)', offset: .16 }, { transform: 'rotate(-.22deg)', offset: .46 },
-          { transform: 'rotate(.08deg)', offset: .74 }, { transform: 'rotate(0deg)' }], { duration: 480, delay: C }, t0);
-        lance(an, [{ transform: 'scale(1)', easing: 'ease-out' }, { transform: 'scale(1.045)', offset: .3 }, { transform: 'scale(.992)', offset: .65 }, { transform: 'scale(1)' }], { duration: 420, delay: C }, t0);
-        lance(onde, [{ opacity: .95, scale: .25 }, { opacity: 0, scale: 2.7 }], { duration: 640, delay: C, easing: EO }, t0);
+        /* Au contact : le téléphone bouge à peine, l'anneau gonfle, une onde part du doigt, « clic ! » */
+        lance(tel, [{ transform: 'rotate(0deg)', easing: 'ease-out' }, { transform: 'rotate(.38deg)', offset: .2, easing: EIO }, { transform: 'rotate(-.12deg)', offset: .56, easing: EIO },
+          { transform: 'rotate(0deg)' }], { duration: 640, delay: C }, t0);
+        lance(an, [{ transform: 'scale(1)', easing: 'ease-out' }, { transform: 'scale(1.035)', offset: .32, easing: EIO }, { transform: 'scale(1)' }], { duration: 560, delay: C }, t0);
+        lance(onde, [{ opacity: .85, transform: 'scale(.25)' }, { opacity: 0, transform: 'scale(2.7)' }], { duration: 780, delay: C, easing: EO }, t0);
         lance(clic, [
-          { opacity: 0, transform: 'rotate(-13deg) scale(.4)', easing: 'ease-out' },
-          { opacity: 1, transform: 'rotate(-5deg) scale(1.16)', offset: .15 },
-          { opacity: 1, transform: 'rotate(-7deg) scale(1)', offset: .29 },
-          { opacity: 1, transform: 'rotate(-7deg) scale(1)', offset: .76, easing: 'ease-in' },
-          { opacity: 0, transform: 'translateY(-16%) rotate(-7deg) scale(1)' }
-        ], { duration: 900, delay: C - 10 }, t0);
+          { opacity: 0, transform: 'translateY(9%) rotate(-9deg) scale(.82)', easing: EO },
+          { opacity: 1, transform: 'translateY(0) rotate(-7deg) scale(1)', offset: .26 },
+          { opacity: 1, transform: 'translateY(0) rotate(-7deg) scale(1)', offset: .7, easing: 'ease-in' },
+          { opacity: 0, transform: 'translateY(-14%) rotate(-7deg) scale(1)' }
+        ], { duration: 1050, delay: C }, t0);
         /* L'appui, comme dans l'app : la loutre du hublot et ses pattes descendent, le chiffre s'écrase sous elles, deux fois */
         const deux = v => [{ transform: 'none', easing: EIO }, { transform: v, offset: .173, easing: EIO }, { transform: 'none', offset: .4, easing: EIO }, { transform: v, offset: .573, easing: EIO }, { transform: 'none' }];
-        [film, tient].forEach(el => lance(el, deux('translateY(3.1%)'), { duration: 750, delay: C }, t0));
-        lance(ecr, deux('scale(1.035,.9)'), { duration: 750, delay: C }, t0);
-        /* À la fin du compte : le chiffre bondit, l'anneau gonfle, deux halos et des rayons éclatent */
-        lance(ecr, [{ transform: 'scale(1)', easing: 'ease-out' }, { transform: 'scale(1.18)', offset: .28 }, { transform: 'scale(.965)', offset: .62 }, { transform: 'scale(1)' }], { duration: 440, delay: F }, t0);
-        lance(an, [{ transform: 'scale(1)', easing: 'ease-out' }, { transform: 'scale(1.06)', offset: .32 }, { transform: 'scale(1)' }], { duration: 400, delay: F }, t0);
-        halos.forEach((h, i) => lance(h, [{ opacity: .6, transform: 'scale(1)' }, { opacity: 0, transform: `scale(${1.2 + i * .16})` }], { duration: 640, delay: F + i * 110, easing: EO }, t0));
+        [film, tient].forEach(el => lance(el, deux('translateY(3.1%)'), { duration: 900, delay: C }, t0));
+        lance(ecr, deux('scale(1.03,.92)'), { duration: 900, delay: C }, t0);
+        /* À la fin du compte : le chiffre gonfle, l'anneau aussi, deux halos et des rayons s'ouvrent */
+        lance(ecr, [{ transform: 'scale(1)', easing: EO }, { transform: 'scale(1.12)', offset: .3, easing: EIO }, { transform: 'scale(1)' }], { duration: 620, delay: F }, t0);
+        lance(an, [{ transform: 'scale(1)', easing: EO }, { transform: 'scale(1.05)', offset: .32, easing: EIO }, { transform: 'scale(1)' }], { duration: 600, delay: F }, t0);
+        halos.forEach((h, i) => lance(h, [{ opacity: .6, transform: 'scale(1)' }, { opacity: 0, transform: `scale(${1.2 + i * .16})` }], { duration: 780, delay: F + i * 130, easing: EO }, t0));
         const trait = (ps, quand, pas) => ps.forEach((p, i) => lance(p, [{ strokeDashoffset: 1, opacity: 1, easing: 'ease-out' }, { strokeDashoffset: 0, opacity: 1, offset: .42, easing: 'ease-in' },
-          { strokeDashoffset: -1, opacity: 1 }], { duration: 480, delay: quand + i * pas }, t0));
-        trait(rayons, F + 30, 16);
-        if (mang !== AV) compte(mang, AV, 300, t0);             /* on rejoue : le compteur revient à « avant le repas » pendant l'élan */
-        compte(AV, AP, 1000, t0 + C);
-        geste.finished.catch(() => 1).then(() => { enCours = false; calmeJusqua = performance.now() + 2400; });
+          { strokeDashoffset: -1, opacity: 1 }], { duration: 560, delay: quand + i * pas }, t0));
+        trait(rayons, F + 40, 20);
+        if (mang !== AV) compte(mang, AV, 480, t0);             /* on rejoue : le compteur revient à « avant le repas » pendant l'élan */
+        compte(AV, AP, F - C, t0 + C);
+        geste.finished.catch(() => 1).then(() => { enCours = false; calmeJusqua = performance.now() + 2400; respire(); });
       };
 
       /* Au repos, elle respire et cligne des yeux, rien d'autre (il ne veut pas qu'elle saute) */
@@ -308,14 +314,22 @@
 
       hv.addEventListener('click', joue);
       charge.then(() => {
-        hv.classList.add('la', 'pret', 'vit');
-        new IntersectionObserver(es => es.forEach(e => { vu = e.isIntersecting; hv.classList.toggle('dort', !vu); })).observe(hv);   /* hors de l'écran, tout s'arrête */
-        new IntersectionObserver((es, ob) => es.forEach(e => {
-          if (e.intersectionRatio < .7) return;
-          ob.disconnect();
-          setTimeout(joue, performance.now() < 2600 ? 950 : 260);  /* à l'arrivée : après la chute des lettres */
-        }), { threshold: [0, .7, 1] }).observe(trou);
-        boucle(cligne, 2100, 4800);
+        hv.classList.add('pret');                                /* les calques sont posés, encore invisibles : le téléphone les prépare */
+        const entre = () => {
+          const debut = performance.now();
+          hv.classList.add('la', 'vit');                         /* toute la scène monte en douceur (hv-monte, dans v6.css) */
+          respire();
+          new IntersectionObserver(es => es.forEach(e => {       /* hors de l'écran, tout s'arrête */
+            vu = e.isIntersecting; hv.classList.toggle('dort', !vu); souffles.forEach(a => vu ? a.play() : a.pause());
+          })).observe(hv);
+          new IntersectionObserver((es, ob) => es.forEach(e => {
+            if (e.intersectionRatio < .7) return;
+            ob.disconnect();
+            setTimeout(joue, Math.max(280, debut + ENTREE + 380 - performance.now()));   /* le geste attend que la scène soit posée */
+          }), { threshold: [0, .7, 1] }).observe(trou);
+          boucle(cligne, 2100, 4800);
+        };
+        requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(entre, 40)));
       });
     }
   }
@@ -353,17 +367,28 @@
   if (!calme && Element.prototype.animate) {
     const CIBLE = 'a, button, summary';
     let bas = null, att = 0, vise = null;
+    /* Le relâchement est un vrai ressort (courbe « linear() » calculée) ; à défaut, un rebond simple */
+    const ressort = (() => {
+      if (!(window.CSS && CSS.supports && CSS.supports('animation-timing-function', 'linear(0, 1)'))) return 'cubic-bezier(.3,1.5,.5,1)';
+      const z = .46, w = 15.5, wd = w * Math.sqrt(1 - z * z), pts = [];
+      for (let i = 0; i <= 28; i++) { const t = i / 28; pts.push((1 - Math.exp(-z * w * t) * (Math.cos(wd * t) + z * w / wd * Math.sin(wd * t))).toFixed(4)); }
+      pts[28] = '1';
+      return `linear(${pts.join(',')})`;
+    })();
     const enfonce = el => {
-      const inl = getComputedStyle(el).display === 'inline', k = el.offsetWidth > 220 ? .95 : .86;
-      const a = el.animate(inl ? [{ opacity: 1 }, { opacity: .4 }] : [{ scale: 1 }, { scale: k }], { duration: 100, easing: 'ease-out', fill: 'forwards' });
-      bas = { el, a, inl, k };
+      const cs = getComputedStyle(el), inl = cs.display === 'inline', k = el.offsetWidth > 220 ? .96 : .88;
+      const P = cs.transform === 'none' ? v => ({ transform: `scale(${v})` }) : v => ({ scale: v });   /* « transform » dès que rien d'autre ne le déplace */
+      const a = el.animate(inl ? [{ opacity: 1 }, { opacity: .45 }] : [P(1), P(k)], { duration: 140, easing: 'cubic-bezier(.25,.1,.25,1)', fill: 'forwards' });
+      bas = { el, a, inl, k, P };
     };
     const lache = () => {
       if (!bas) return;
-      const { el, a, inl, k } = bas;
+      const { el, a, inl, k, P } = bas;
       bas = null;
       a.finished.catch(() => 1).then(() => {
-        el.animate(inl ? [{ opacity: .4 }, { opacity: 1 }] : [{ scale: k }, { scale: 1 + (1 - k) * .45, offset: .5 }, { scale: 1 }], { duration: inl ? 280 : 460, easing: 'cubic-bezier(.3,1.4,.5,1)' });
+        const cles = inl ? [{ opacity: .45 }, { opacity: 1 }] : [P(k), P(1)], duree = inl ? 320 : 560;
+        try { el.animate(cles, { duration: duree, easing: inl ? 'ease-out' : ressort }); }
+        catch (e) { el.animate(cles, { duration: duree, easing: 'ease-out' }); }
         a.cancel();
       });
     };
