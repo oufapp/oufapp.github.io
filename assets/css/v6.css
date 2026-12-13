@@ -132,17 +132,16 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
 .a-h1 .l{display:block;text-wrap:balance;animation:a-up .9s var(--e5) both}
 .a-h1 .l + .l{animation-delay:.12s}
 .a-h1 .oufl{white-space:nowrap}
+.a-h1 em{font-style:normal;color:var(--vert)}
 .a-sub{font-size:clamp(16px,4.7vw,21px);line-height:1.4;color:var(--soft);margin:14px auto 0;max-width:27ch;animation:a-up .9s var(--e5) .24s both}
 .a-cta{display:grid;justify-items:center;gap:10px;margin-top:18px;animation:a-up .9s var(--e5) .34s both}
 .a-note{font-size:14px;line-height:1.35;color:var(--soft)}
 .a-note b{color:var(--ink);font-weight:600}
 .a-hero .qr{display:none}
 .a-hero-v{margin-top:16px;animation:a-in 1.2s var(--e5) .3s both}
-.a-hero-v img{display:block;width:112%;max-width:none;height:auto;margin-left:-6%;transform:scale(calc(1 + var(--z,0) * .1));transform-origin:50% 22%}
 .pret .a-h1 .l,.pret .a-sub,.pret .a-cta,.pret .a-hero-v{animation:none}
 @keyframes a-up{from{opacity:0;transform:translateY(26px)}}
 @keyframes a-in{from{opacity:0;transform:translateY(60px) scale(.94)}}
-@media (min-width:600px){.a-hero-v img{width:min(92%,600px);margin:0 auto}}
 @media (min-width:980px){
   .a-hero{padding-top:calc(var(--top) + 40px)}
   .a-h1{font-size:min(5.9vw,84px)}
@@ -152,20 +151,35 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
   .a-note b{display:block}
   .a-hero .qr{display:flex;margin:0;text-align:left}
   .a-hero-v{margin-top:30px}
-  .a-hero-v img{width:min(46vw,640px)}
 }
 
 /* La phrase qui s'allume mot à mot */
 .a-say{padding:64px var(--pad) 6px;max-width:1080px;margin:0 auto}
 .a-say-p{font:500 clamp(27px,9vw,70px)/1.1 var(--disp);letter-spacing:-.04em;color:var(--noir);margin:0}
 .a-say-p em{font-style:normal;color:var(--vert)}
-.a-say-p .w{opacity:calc(.13 + var(--o,1) * .87)}
 @media (min-width:980px){.a-say{padding:150px var(--pad) 30px}}
 
 /* Les grandes cartes qui s'empilent */
 .a-stack{padding:44px 10px 0;display:grid;gap:14px;max-width:1280px;margin:0 auto}
 .a-card{position:relative;background:var(--gris);border-radius:34px;overflow:hidden;padding:28px 22px 0;transform-origin:50% 0}
-.a-stack.js .a-card{position:sticky;top:var(--st,84px);transform:scale(calc(1 - var(--k,0) * .05));box-shadow:0 -18px 34px -26px rgba(20,35,27,.28)}
+/* Les cartes s'empilent : chacune se cale en haut, reste lisible un moment (la marge sous la carte), puis la suivante glisse dessus.
+   Aucun calcul au défilement : la hauteur --h est donnée une fois par le script. */
+.a-stack.js{display:block}
+.a-stack.js .a-card{position:sticky;top:min(calc(var(--top,64px) + 10px + var(--i,0) * 10px),calc(100svh - var(--h,560px) - 14px));box-shadow:0 -18px 34px -26px rgba(20,35,27,.28)}
+.a-stack.js .a-card:not(:last-child){margin-bottom:calc(14px + 20svh)}
+@media (max-width:979px){.a-stack.js .a-card p{min-height:2.84em}}
+@media (min-width:980px){.a-stack.js .a-card:not(:last-child){margin-bottom:calc(26px + 20svh)}}
+/* La carte recouverte recule un peu, entraînée par l'arrivée de la suivante : c'est le navigateur qui lie l'animation au défilement */
+@supports (animation-timeline:view()){
+  .a-stack.js{timeline-scope:--c2,--c3,--c4}
+  .a-stack.js .a-card:nth-child(2){view-timeline:--c2}
+  .a-stack.js .a-card:nth-child(3){view-timeline:--c3}
+  .a-stack.js .a-card:nth-child(4){view-timeline:--c4}
+  .a-stack.js .a-card:nth-child(1){animation:a-recule linear both;animation-timeline:--c2;animation-range:entry 22% entry 100%}
+  .a-stack.js .a-card:nth-child(2){animation:a-recule linear both;animation-timeline:--c3;animation-range:entry 22% entry 100%}
+  .a-stack.js .a-card:nth-child(3){animation:a-recule linear both;animation-timeline:--c4;animation-range:entry 22% entry 100%}
+}
+@keyframes a-recule{to{transform:scale(.94)}}
 .a-eye{display:block;font-size:15px;font-weight:600;color:var(--vert)}
 .a-card h2{font:500 clamp(24px,8.7vw,46px)/1.07 var(--disp);letter-spacing:-.038em;color:var(--noir);margin:6px 0 0}
 .a-card h2 em{font-style:normal;color:var(--vert)}
@@ -193,11 +207,12 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
 
 @media (prefers-reduced-motion:reduce){
   .a-h1 .l,.a-sub,.a-cta,.a-hero-v{animation:none}
-  .a-hero-v img{transform:none}
   .wall-t{animation:none}
   .scan-t,.scan-t img,.scan-res{transition:none}
   .scan-c{transition:none}
-  .fin7-ouf img{animation:none!important}
+  .fin7-ouf img{animation:none!important;opacity:1!important}
+  .fin7-ouf::after{animation:none!important;opacity:1!important}
+  .fin7 .essayer-b{animation:none!important}
 }
 
 /* ---------- v6b ---------- */
@@ -257,9 +272,25 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
 .fin7-ouf{display:flex;justify-content:center;align-items:flex-end;gap:.035em;font-size:min(29vw,250px);line-height:0;margin:.2em 0 .34em}
 .fin7-ouf img{height:1em;width:auto}
 .fin7-ouf img.f{height:1.623em}
-.fin7-t.in .fin7-ouf img{animation:pop5 .9s var(--e5) both}
-.fin7-t.in .fin7-ouf img:nth-child(2){animation-delay:.1s}
-.fin7-t.in .fin7-ouf img:nth-child(3){animation-delay:.2s}
+/* Les grandes lettres tombent une à une quand on les a sous les yeux (classe « joue » posée par le script), se posent sur leur ombre,
+   puis vivent ; quand le f est posé, le bouton rebondit */
+.fin7-ouf{position:relative;isolation:isolate}
+.fin7-ouf::after{content:"";position:absolute;z-index:-1;left:50%;bottom:-.07em;width:2.91em;height:.15em;translate:-50% 0;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(20,35,27,.2) 0,rgba(20,35,27,.09) 55%,rgba(20,35,27,0) 100%) 0 0/1.012em 100% no-repeat,
+  radial-gradient(closest-side,rgba(20,35,27,.2) 0,rgba(20,35,27,.09) 55%,rgba(20,35,27,0) 100%) 1.047em 0/.905em 100% no-repeat,
+  radial-gradient(closest-side,rgba(20,35,27,.2) 0,rgba(20,35,27,.09) 55%,rgba(20,35,27,0) 100%) 1.987em 0/.924em 100% no-repeat}
+.fin7-ouf img{--h:1.15;--a:-14deg;--b:1.6deg;transform-origin:50% 100%;transition:scale .6s cubic-bezier(.3,1.7,.45,1)}
+.fin7-ouf img:nth-child(2){--a:10deg;--b:-1.4deg}
+.fin7-ouf img:nth-child(3){--a:-18deg;--b:2.2deg;--r:5deg}
+html.sv-js .fin7-ouf:not(.joue) img{opacity:0}
+html.sv-js .fin7-ouf:not(.joue)::after{opacity:0}
+html.sv-js .fin7-ouf.joue::after{animation:fin-ombre .7s ease-out .3s both}
+.fin7-ouf.joue img{animation:ouf-tombe 1.15s linear both,ouf-saute 6s ease-in-out 2.7s infinite,ouf-berce 2.2s ease-in-out infinite alternate}
+.fin7-ouf.joue img:nth-child(2){animation-delay:.17s,2.88s,.17s;animation-duration:1.15s,6s,2.6s}
+.fin7-ouf.joue img:nth-child(3){animation-delay:.34s,3.06s,.34s;animation-duration:1.15s,6s,2s}
+html.sv-js .fin7-ouf.joue ~ .a-cta .essayer-b{animation:fin-bouton .75s cubic-bezier(.3,1.5,.5,1) 1.05s both}
+@keyframes fin-ombre{from{opacity:0;scale:.5 1}to{opacity:1;scale:1 1}}
+@keyframes fin-bouton{0%{transform:scale(.9)}55%{transform:scale(1.06)}100%{transform:scale(1)}}
 .fin7 .a-cta{animation:none;margin-top:0}
 .fin7-v{margin-top:30px}
 .fin7-v img{display:block;width:min(100%,470px);height:auto;margin:0 auto}
@@ -283,7 +314,8 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
 .sv-crepe{position:absolute;display:block;aspect-ratio:1}
 .sv .sv-crepe img{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;mix-blend-mode:normal;transform:rotate(11deg) scale(1,.42)}
 .a-card-v .sv{width:min(100%,calc(min(50svh,470px) * var(--ar)))}
-.car-i .sv{width:100%;margin-top:auto}
+/* La scène tient dans la carte avec une marge : aucune note, aucune carte flottante ne touche le bord */
+.car-i .sv{width:88%;margin:auto auto 0}
 .car-i p{margin-bottom:6px}
 .fin7-v .sv{width:min(100%,470px);margin:0 auto}
 @media (min-width:980px){
@@ -292,7 +324,25 @@ h1,.display,.h2,.t5{font-family:var(--disp);font-weight:500;letter-spacing:-.04e
 }
 
 /* Avant d'entrer à l'écran, les calques attendent (seulement si le script tourne) */
-html.sv-js .sv:not(.on) :is(.sv-carte,.sv-note,.sv-res,.sv-vise){opacity:0}
+html.sv-js .sv:not(.on) :is(.sv-carte,.sv-note,.sv-res,.sv-vise,.sv-prix,.sv-eto){opacity:0}
+/* La série : les cartes à gagner (celles de l'app) sortent de « Ta prochaine carte », un reflet passe, trois étoiles en feutre scintillent */
+.sv .sv-prix{aspect-ratio:540/723;border-radius:8.6% / 6.4%;overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(20,35,27,.07),0 7px 16px -6px rgba(20,35,27,.38);transform-origin:50% 100%;isolation:isolate}
+.sv .sv-prix img{display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;mix-blend-mode:normal}
+.sv .sv-prix i{position:absolute;inset:-20% -70%;background:linear-gradient(105deg,rgba(255,255,255,0) 43%,rgba(255,255,255,.8) 50%,rgba(255,255,255,0) 57%);transform:translateX(-100%);pointer-events:none}
+.sv .sv-prix.p2{rotate:-8deg}
+.sv .sv-prix.p1{rotate:4deg}
+.sv .sv-eto{mix-blend-mode:normal}
+.sv.on .sv-prix.p2{animation:prix-sort .8s cubic-bezier(.2,.9,.3,1.25) .5s both}
+.sv.on .sv-prix.p1{animation:prix-sort .85s cubic-bezier(.2,.9,.3,1.25) .66s both,prix-flotte 4.6s ease-in-out 1.7s infinite}
+.sv.on .sv-prix.p1 i{animation:prix-reflet 4.6s ease-in-out 1.6s infinite}
+.sv.on .sv-eto{animation:eto-pop .6s cubic-bezier(.3,1.6,.5,1) 1.25s both,eto-brille 2.6s ease-in-out 1.9s infinite}
+.sv.on .sv-eto.e2{animation-delay:1.4s,2.4s}
+.sv.on .sv-eto.e3{animation-delay:1.55s,2.9s}
+@keyframes prix-sort{0%{opacity:0;transform:translateY(34%) scale(.5)}100%{opacity:1;transform:none}}
+@keyframes prix-flotte{0%,100%{transform:none}50%{transform:translateY(-2.2%) rotate(1.6deg)}}
+@keyframes prix-reflet{0%,62%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@keyframes eto-pop{0%{opacity:0;transform:scale(0) rotate(-80deg)}100%{opacity:1;transform:none}}
+@keyframes eto-brille{0%,100%{scale:1;rotate:0deg}50%{scale:.7;rotate:14deg}}
 html.sv-js .sv:not(.on) .sv-fl path{opacity:0}
 .sv.on .sv-l,.sv.on .sv-crepe,.sv.on .sv-crepe img{will-change:transform,opacity}
 
@@ -434,3 +484,142 @@ html.sv-js .fin7-ouf:not(.joue) img{opacity:0}
 .ecrire-mail{margin-top:18px;font-size:15px;color:var(--soft)}
 .ecrire-mail a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 @media (prefers-reduced-motion:reduce){.sv *,.fin7-ouf img,.a-h1 .oufl img{animation:none!important;transition:none!important}}
+
+/* ================= 13/12 au soir : fluide partout, premier écran vivant, avis ================= */
+/* Plus de zoom au double appui, plus de voile gris au toucher */
+*{touch-action:manipulation}
+.car{touch-action:pan-x pan-y}
+*{-webkit-tap-highlight-color:transparent}
+a,button,summary{-webkit-touch-callout:none}
+
+/* Arrivée : tout est là tout de suite. Seules les lettres tombent, puis la loutre touche l'anneau */
+.a-h1 .l,.a-sub,.a-cta,.a-hero-v{animation:none}
+.a-hero-v{margin-top:16px}
+.hv{position:relative;width:112%;margin-left:-6%;aspect-ratio:var(--ar);cursor:pointer;-webkit-user-select:none;user-select:none;opacity:0;animation:hv-secours .01s 4.5s both}   /* tous les calques arrivent ensemble, d'un coup, quand ils sont prêts */
+.hv.la{opacity:1;animation:none}
+@keyframes hv-secours{from{opacity:0}to{opacity:1}}
+@media (min-width:600px){.hv{width:min(92%,600px);margin:0 auto}}
+@media (min-width:980px){.hv{width:min(46vw,640px)}}
+/* Les calques, de bas en haut : l'ombre au sol, la loutre, le téléphone (avec l'anneau et les chiffres), le bras, les notes */
+.hv > *{position:absolute;display:block;max-width:none;margin:0}
+.hv img{max-width:none;margin:0}
+.hv-sol{left:0;width:100%;height:auto;pointer-events:none}
+.hv-corps img,.hv-bras img{position:absolute;display:block;height:auto}
+.hv-corps .hv-c,.hv-bras .hv-m{left:0;top:0;width:100%;height:100%}
+.hv-corps .hv-y{opacity:0}
+.hv-tel{inset:0;transform-origin:62% 98.2%}
+.hv .hv-b{display:block;width:100%;height:100%}
+/* Elle respire : le corps et le bras gonflent ensemble, autour de ses pieds */
+.hv.vit .hv-corps,.hv.vit .hv-bras{animation:hv-souffle 3.4s ease-in-out infinite alternate}
+.hv.dort .hv-corps,.hv.dort .hv-bras{animation-play-state:paused}
+@keyframes hv-souffle{from{scale:1 1}to{scale:.9965 1.0115}}
+.hv-vif{position:absolute;inset:0;visibility:hidden;pointer-events:none}
+.hv.pret .hv-vif{visibility:visible}
+.hv-vif > *{position:absolute;display:block;height:auto;max-width:none;margin:0}
+.hv-an{overflow:visible}
+.hv-an path{fill:none;stroke:#3E7A57;stroke-width:12;stroke-linecap:round;stroke-dasharray:.012 1}
+.hv-vif .hv-trou{aspect-ratio:1;border-radius:50%;overflow:hidden;background:#fff;isolation:isolate}
+.hv-trou .hv-film{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block}
+.hv-tient,.hv-ecr{position:absolute;inset:0}
+.hv-ecr{transform-origin:50% 86%}
+.hv-ch{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:flex-end}
+.hv-ch i{flex:none;display:block;height:100%;background:url(../scene/hero-chiffres.webp) 0 0/auto 100% no-repeat}
+.hv-ch i + i{margin-left:var(--gap)}
+.hv-trou .hv-pat{position:absolute;height:auto;max-width:none;display:block}
+.hv-nb text{font-family:Geist,ui-sans-serif,sans-serif;font-weight:600;fill:#14231B}
+/* Ce qui éclate autour de l'anneau : deux halos, des rayons, puis les notes à la main */
+.hv-vif .hv-halo{aspect-ratio:1;border-radius:50%;border:2px solid #3E7A57;box-sizing:border-box;opacity:0}
+.hv-eclat{overflow:visible}
+.hv-eclat path{fill:none;stroke:#3E7A57;stroke-width:5.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.hv .hv-clic{height:auto;opacity:0;transform-origin:30% 90%;pointer-events:none}
+.hv .hv-joie{left:9%;top:5.2%;width:17.5%;height:auto;overflow:visible;pointer-events:none}
+.hv-joie path{fill:none;stroke:#14231B;stroke-width:3.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.hv-vif .hv-onde{width:8%;aspect-ratio:1;margin:-4% 0 0 -4%;border-radius:50%;border:2px solid #3E7A57;background:rgba(62,122,87,.16);opacity:0}
+
+/* Les lettres du titre tombent dès l'arrivée */
+.a-h1 .oufl img{animation-delay:.12s}
+.a-h1 .oufl img:nth-child(2){animation-delay:.24s}
+.a-h1 .oufl img:nth-child(3){animation-delay:.36s}
+.a-h1 .oufl.joue img{animation-delay:.12s,2.6s,.12s}
+.a-h1 .oufl.joue img:nth-child(2){animation-delay:.24s,2.75s,.24s}
+.a-h1 .oufl.joue img:nth-child(3){animation-delay:.36s,2.9s,.36s}
+
+/* Le logo « ouf » dans les titres : il tombe la première fois qu'on le voit, puis il vit */
+.a-mid .oufl img,.a-avis .oufl img{--h:.5;--a:-16deg;--b:2.4deg;transform-origin:50% 100%;transition:scale .6s cubic-bezier(.3,1.7,.45,1)}
+.a-mid .oufl img:nth-child(2),.a-avis .oufl img:nth-child(2){--a:11deg;--b:-2deg}
+.a-mid .oufl img:nth-child(3),.a-avis .oufl img:nth-child(3){--a:-21deg;--b:3.4deg;--r:7deg}
+html.sv-js :is(.a-mid,.a-avis) .oufl:not(.joue) img{opacity:0}
+:is(.a-mid,.a-avis) .oufl.joue img{animation:ouf-tombe 1.1s linear both,ouf-saute 5.6s ease-in-out 2.4s infinite,ouf-berce 2s ease-in-out infinite alternate}
+:is(.a-mid,.a-avis) .oufl.joue img:nth-child(2){animation-delay:.12s,2.55s,.12s;animation-duration:1.1s,5.6s,2.4s}
+:is(.a-mid,.a-avis) .oufl.joue img:nth-child(3){animation-delay:.24s,2.7s,.24s;animation-duration:1.1s,5.6s,1.8s}
+:is(.a-mid,.a-avis,.a-say) .oufl img.pouf{scale:1.17 .78;transition-duration:.11s;transition-timing-function:ease-out}
+.a-mid .oufl,.a-avis .oufl{white-space:nowrap}
+
+/* La phrase s'allume toute seule, mot après mot, quand elle arrive (plus rien n'est lié au défilement) */
+.a-say-p.mots .w{opacity:.13;transition:opacity .5s ease calc(var(--i) * 52ms)}
+.a-say-p.mots.lu .w{opacity:1}
+.a-say-p .oufl{vertical-align:-.1em}
+
+/* Les cartes défilent l'une après l'autre, sans se recouvrir : on voit chaque scène en entier jusqu'au bout */
+
+/* Et tout le reste : chaque carte tient en entier dans l'écran, la suivante dépasse, des points disent où on en est */
+@media (max-width:979px){
+  .car{gap:12px;padding-top:18px;padding-bottom:4px}
+  .car-i{width:min(64vw,290px);border-radius:26px;padding-top:20px}
+  .car-i .t5{font-size:clamp(19px,6.2vw,30px);padding:0 18px}
+  .car-i p{padding:0 18px;font-size:14px;line-height:1.35;margin-top:8px}
+  .car-i .sv{width:min(88%,calc((100svh - var(--top) - 262px) * var(--ar)));margin:auto auto 0}
+}
+.car-p{display:flex;justify-content:center;gap:7px;margin-top:14px}
+.car-p i{display:block;width:7px;height:7px;border-radius:99px;background:rgba(20,35,27,.16);transition:width .4s var(--e5),background-color .4s}
+.car-p i.ici{width:22px;background:var(--noir)}
+@media (min-width:980px){.car-p{display:none}}
+
+/* Les avis : la loutre, cinq étoiles en feutre, un bouton vers l'App Store */
+.a-avis{padding:84px 0 70px;text-align:center}
+.a-avis .wrap{display:grid;justify-items:center}
+.avis-l{display:block;width:min(34vw,150px);height:auto}
+.avis-e{display:flex;justify-content:center;gap:clamp(2px,1.2vw,8px);margin-top:10px}
+.avis-e img{display:block;width:clamp(40px,12.4vw,62px);height:auto;transform-origin:50% 60%;transition:scale .5s cubic-bezier(.3,1.7,.45,1)}
+/* Les étoiles arrivent une à une quand on les a sous les yeux (classe « la » posée par le script), et la loutre serre son cœur */
+.js .a-avis .avis-e:not(.la) img{opacity:0}
+.js .a-avis .avis-e.la img{animation:avis-vole .8s cubic-bezier(.2,.9,.3,1) calc(var(--i,0) * .14s) both,avis-vit 3.4s ease-in-out calc(1.9s + var(--i,0) * .17s) infinite}
+.avis-l{transform-origin:50% 100%}
+.js .a-avis:has(.avis-e.la) .avis-l{animation:avis-calin .9s ease-in-out .62s both}
+@keyframes avis-vole{0%{opacity:0;transform:translateY(140%) scale(.25) rotate(-150deg)}55%{opacity:1;transform:translateY(-18%) scale(1.2) rotate(10deg)}76%{opacity:1;transform:translateY(3%) scale(.95,1.04) rotate(-3deg)}100%{opacity:1;transform:none}}
+@keyframes avis-calin{0%,100%{transform:none}32%{transform:scale(1.045,.955)}62%{transform:scale(.985,1.02)}}
+.avis-e img:nth-child(2){--i:1}.avis-e img:nth-child(3){--i:2}.avis-e img:nth-child(4){--i:3}.avis-e img:nth-child(5){--i:4}
+.avis-e img.pouf{scale:1.25 .8;transition-duration:.1s;transition-timing-function:ease-out}
+@keyframes avis-pop{0%{opacity:0;transform:scale(.2) rotate(-40deg)}60%{opacity:1;transform:scale(1.18) rotate(8deg)}100%{opacity:1;transform:none}}
+@keyframes avis-vit{0%,100%{rotate:-3deg}50%{rotate:3.5deg;translate:0 -4%}}
+.a-avis .t5{font-size:clamp(25px,8vw,62px);margin-top:16px}
+.a-avis .t5 em{display:block;text-wrap:balance}
+.avis-n{margin-top:12px;font-size:16px;color:var(--soft)}
+.avis-n b{color:var(--ink);font-weight:600}
+.a-avis .avis-b{margin-top:22px}
+@media (min-width:980px){.a-avis{padding-top:150px}.avis-l{width:170px}.a-avis .avis-b{margin-top:32px}}
+
+@media (prefers-reduced-motion:reduce){
+  .a-say-p.mots .w{opacity:1;transition:none}
+  .js .a-avis .avis-e img{opacity:1!important;animation:none!important}
+  .js .a-avis .avis-l{animation:none!important}
+  :is(.a-mid,.a-avis) .oufl img{opacity:1!important;animation:none!important}
+}
+
+/* La barre du haut : sur téléphone, un fond plein (le flou coûte cher pendant le défilement) */
+.top{transition:background-color .3s,box-shadow .3s}
+@media (max-width:979px){.top.scrolled{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+/* Téléphone : le premier écran est resserré pour que l'anneau soit visible dès l'arrivée (la loutre clique tout de suite) */
+@media (max-width:599px){
+  .a-hero{padding-top:calc(var(--top) + 6px)}
+  .a-h1{font-size:clamp(28px,10.8vw,58px)}
+  .a-hero .a-cta{margin-top:14px;gap:9px}
+  .a-hero-v{margin-top:8px}
+  .hv{width:100%;margin-left:3%}
+}
+@media (min-width:390px) and (max-width:599px){
+  .a-hero .a-cta{grid-template-columns:auto auto;justify-content:center;align-items:center;gap:12px 14px}
+  .a-hero .a-cta .essayer-b{grid-column:1 / -1;justify-self:center}
+  .a-hero .a-cta .dispo{flex-wrap:nowrap}
+}
