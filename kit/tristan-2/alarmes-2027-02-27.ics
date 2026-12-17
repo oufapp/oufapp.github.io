@@ -65,8 +65,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p4@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270228T123500
-DTEND:20270228T124500
+DTSTART:20270228T100500
+DTEND:20270228T101500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/4/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -84,8 +84,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p5@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270228T175500
-DTEND:20270228T180500
+DTSTART:20270228T124500
+DTEND:20270228T125500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/5/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -103,8 +103,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p6@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270228T211500
-DTEND:20270228T212500
+DTSTART:20270228T181500
+DTEND:20270228T182500
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/6/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -122,8 +122,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p7@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270301T121500
-DTEND:20270301T122500
+DTSTART:20270301T094500
+DTEND:20270301T095500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/7/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -141,8 +141,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p8@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270301T183500
-DTEND:20270301T184500
+DTSTART:20270301T132500
+DTEND:20270301T133500
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/8/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -160,8 +160,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p9@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270301T211000
-DTEND:20270301T212000
+DTSTART:20270301T181000
+DTEND:20270301T182000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/9/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -179,8 +179,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p10@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270302T121000
-DTEND:20270302T122000
+DTSTART:20270302T094000
+DTEND:20270302T095000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/10/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -198,8 +198,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p11@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270302T183000
-DTEND:20270302T184000
+DTSTART:20270302T132000
+DTEND:20270302T133000
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/11/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -217,8 +217,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p12@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270302T205000
-DTEND:20270302T210000
+DTSTART:20270302T175000
+DTEND:20270302T180000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/12/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -236,8 +236,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p13@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270303T120500
-DTEND:20270303T121500
+DTSTART:20270303T093500
+DTEND:20270303T094500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/13/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -255,8 +255,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p14@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270303T181000
-DTEND:20270303T182000
+DTSTART:20270303T130000
+DTEND:20270303T131000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/14/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -274,8 +274,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p15@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270303T213000
-DTEND:20270303T214000
+DTSTART:20270303T183000
+DTEND:20270303T184000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/15/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -293,8 +293,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p16@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270304T123000
-DTEND:20270304T124000
+DTSTART:20270304T100000
+DTEND:20270304T101000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/16/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -312,8 +312,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p17@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270304T180500
-DTEND:20270304T181500
+DTSTART:20270304T125500
+DTEND:20270304T130500
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/17/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -331,8 +331,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p18@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270304T212500
-DTEND:20270304T213500
+DTSTART:20270304T182500
+DTEND:20270304T183500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/18/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -350,8 +350,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p19@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270305T122500
-DTEND:20270305T123500
+DTSTART:20270305T095500
+DTEND:20270305T100500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/19/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -369,8 +369,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p20@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270305T180000
-DTEND:20270305T181000
+DTSTART:20270305T125000
+DTEND:20270305T130000
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/20/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -388,8 +388,8 @@ BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-27-p21@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270305T210500
-DTEND:20270305T211500
+DTSTART:20270305T180500
+DTEND:20270305T181500
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/21/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
