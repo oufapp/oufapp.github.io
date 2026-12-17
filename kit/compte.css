@@ -1,0 +1,42 @@
+/* Kits par compte (un kit par compte TikTok) : s'ajoute à kit.css */
+.profil{display:flex;flex-direction:column;align-items:center;margin:6px 0 6px}
+.profil .rond{width:132px;height:132px;border-radius:50%;box-shadow:0 0 0 1.5px var(--line),0 10px 24px -12px rgba(20,35,27,.35);background:#fff}
+.champ{background:#fff;border-radius:16px;padding:12px 12px 12px 16px;margin-top:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px}
+.champ small{grid-column:1;color:var(--soft);font-size:13px;line-height:1.3}
+.champ b{grid-column:1;font-weight:600;font-size:17px;line-height:1.32;overflow-wrap:anywhere}
+.champ button{grid-column:2;grid-row:1/span 2;border:0;border-radius:12px;background:var(--vert);color:#fff;font:600 15px Geist,-apple-system,sans-serif;min-height:44px;padding:0 14px;cursor:pointer}
+.champ button:active,.btn.mini:active{transform:scale(.96)}
+#alarmes small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+#semaine{margin-top:30px}
+#semaine>h2{padding:0 4px;margin-bottom:0}
+#semaine .jour{margin-top:18px}
+.jour h3{font-weight:600;font-size:18px;letter-spacing:-.01em;padding:0 4px;margin-bottom:2px}
+.jour h3 .date{font-weight:500;font-size:15px;color:var(--soft)}
+.jour.auj h3,.jour.auj h3 .date{color:var(--vert2)}
+.lp{display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:8px 14px 8px 8px;margin-top:8px}
+.jour.auj .lp{border-color:#bcd6c5}
+.lp img{width:44px;height:78px;object-fit:cover;border-radius:10px;flex:none;background:var(--sand)}
+.lp span{flex:1;min-width:0;font-size:16px;line-height:1.3}
+.lp b{font-weight:600}
+.lp small{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.lp:after{content:"";flex:none;width:8px;height:8px;border:solid var(--off);border-width:2px 2px 0 0;transform:rotate(45deg)}
+details.plus{margin-top:30px}
+details.plus summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+details.plus summary::-webkit-details-marker{display:none}
+details.plus summary:after{content:"+";font-size:26px;font-weight:500;line-height:1;color:var(--soft)}
+details.plus[open] summary:after{content:"–"}
+details.plus h3{font-weight:600;font-size:18px;margin:22px 0 10px}
+/* La page d'un post : les photos, la légende, « J'ai posté » */
+.kit.poste{padding-top:max(18px,env(safe-area-inset-top))}
+.qui{text-align:center;color:var(--soft);font-size:15px;font-weight:600;margin:2px 0 4px;overflow-wrap:anywhere}
+.etape{background:var(--sand);border-radius:var(--r);padding:20px 14px 16px;margin-top:12px}
+.etape h2{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 2px 2px}
+.etape h2 i{font-style:normal;flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center}
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.grille figure{position:relative;background:#fff;border-radius:16px;padding:5px}
+.grille img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:var(--line);-webkit-touch-callout:default}
+.grille i{position:absolute;left:11px;top:11px;min-width:22px;height:22px;border-radius:11px;background:rgba(20,35,27,.72);color:#fff;font:600 12px/22px Geist,sans-serif;font-style:normal;text-align:center;padding:0 6px}
+.btn.mini{min-height:42px;margin-top:5px;border-radius:12px;font-size:14px;padding:0 4px}
+.leg-txt{background:#fff;border-radius:16px;padding:14px;margin-top:12px;font-size:15px;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
+.aide{color:var(--soft);font-size:15px;margin:6px 2px 0}
+@media (max-width:359px){.champ{grid-template-columns:1fr}.champ button{grid-column:1;grid-row:auto;width:100%;margin-top:10px}}

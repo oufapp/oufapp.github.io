@@ -1,300 +1,348 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Ouf//Kit clippers//FR
+PRODID:-//Ouf//Kit comptes//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Ouf · mes posts
+X-WR-CALNAME:Ouf · compte 3
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p1@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261224T120000
-DTEND:20261224T121500
-SUMMARY:Ouf · post 1 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p1
-URL:https://oufapp.com/kit/tristan-3/#p1
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261224T123000
+DTEND:20261224T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/1/\n\nLégende :\nMini cake salé courgette et emmental\, ventre lég
+ er. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy 
+ #ventregonflé #perdredupoids #idéerepas\n\nPoste sur le compte 3 (@repas
+ quidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p2@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261224T180000
-DTEND:20261224T181500
-SUMMARY:Ouf · post 2 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p2
-URL:https://oufapp.com/kit/tristan-3/#p2
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261224T183000
+DTEND:20261224T184000
+SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-3/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/2/\n\nLégende :\nEnregistre avant tes courses. L’appli s’appelle
+  Ouf\nCollaboration commerciale\n#ventregonflé #ballonnement #listedecour
+ ses #perdredupoids\n\nPoste sur le compte 3 (@repasquidegonflent). Mets un
+  son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p3@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261224T210000
-DTEND:20261224T211500
-SUMMARY:Ouf · post 3 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p3
-URL:https://oufapp.com/kit/tristan-3/#p3
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261224T213000
+DTEND:20261224T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/3/\n\nLégende :\nÀ garder pour les fêtes. L’appli s’appelle Ou
+ f\nCollaboration commerciale\n#noel #repasdefetes #ventregonflé #ballonne
+ ment\n\nPoste sur le compte 3 (@repasquidegonflent). Mets un son et active
+  « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p4@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261225T120000
-DTEND:20261225T121500
-SUMMARY:Ouf · post 4 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p4
-URL:https://oufapp.com/kit/tristan-3/#p4
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261225T123000
+DTEND:20261225T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/4/\n\nLégende :\nCrumble pomme et flocons d’avoine\, ventre léger
+ . L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy #v
+ entregonflé #perdredupoids #desserthealthy\n\nPoste sur le compte 3 (@rep
+ asquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p5@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261225T180000
-DTEND:20261225T181500
-SUMMARY:Ouf · post 5 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p5
-URL:https://oufapp.com/kit/tristan-3/#p5
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261225T183000
+DTEND:20261225T184000
+SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-3/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/5/\n\nLégende :\nDis-moi ton score en commentaire. L’appli s’app
+ elle Ouf\nCollaboration commerciale\n#ventregonflé #ballonnement #perdred
+ upoids #astucesante\n\nPoste sur le compte 3 (@repasquidegonflent). Mets u
+ n son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p6@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261225T210000
-DTEND:20261225T211500
-SUMMARY:Ouf · post 6 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p6
-URL:https://oufapp.com/kit/tristan-3/#p6
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261225T213000
+DTEND:20261225T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/6/\n\nLégende :\n5 petits-déj ventre léger qui calent jusqu’à m
+ idi. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy
+  #ventregonflé #perdredupoids #petitdejeuner\n\nPoste sur le compte 3 (@r
+ epasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p7@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261226T120000
-DTEND:20261226T121500
-SUMMARY:Ouf · post 7 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p7
-URL:https://oufapp.com/kit/tristan-3/#p7
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261226T123000
+DTEND:20261226T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/7/\n\nLégende :\nBowl cake banane\, avoine et cacao\, ventre léger.
+  L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy #ve
+ ntregonflé #perdredupoids #petitdejeuner\n\nPoste sur le compte 3 (@repas
+ quidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ouf-tristan-3-2026-12-24-p8@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261226T180000
-DTEND:20261226T181500
-SUMMARY:Ouf · post 8 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p8
-URL:https://oufapp.com/kit/tristan-3/#p8
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p9@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261226T210000
-DTEND:20261226T211500
-SUMMARY:Ouf · post 9 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p9
-URL:https://oufapp.com/kit/tristan-3/#p9
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261226T213000
+DTEND:20261226T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/9/\n\nLégende :\nMa semaine ventre léger : 7 repas\, rien à calcul
+ er. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy 
+ #ventregonflé #perdredupoids #menudelasemaine\n\nPoste sur le compte 3 (@
+ repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p10@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261227T120000
-DTEND:20261227T121500
-SUMMARY:Ouf · post 10 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p10
-URL:https://oufapp.com/kit/tristan-3/#p10
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261227T123000
+DTEND:20261227T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/10/\n\nLégende :\nÉcorces de skyr glacé aux fruits rouges\, ventre
+  léger. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehea
+ lthy #ventregonflé #perdredupoids #desserthealthy\n\nPoste sur le compte 
+ 3 (@repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p11@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261227T180000
-DTEND:20261227T181500
-SUMMARY:Ouf · post 11 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p11
-URL:https://oufapp.com/kit/tristan-3/#p11
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261227T183000
+DTEND:20261227T184000
+SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-3/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/11/\n\nLégende :\nTu étais au courant pour le brocoli ? L’appli s
+ ’appelle Ouf\nCollaboration commerciale\n#ventregonflé #ballonnement #p
+ erdredupoids #astucesante\n\nPoste sur le compte 3 (@repasquidegonflent). 
+ Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ouf-tristan-3-2026-12-24-p12@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261227T210000
-DTEND:20261227T211500
-SUMMARY:Ouf · post 12 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p12
-URL:https://oufapp.com/kit/tristan-3/#p12
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p13@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261228T120000
-DTEND:20261228T121500
-SUMMARY:Ouf · post 13 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p13
-URL:https://oufapp.com/kit/tristan-3/#p13
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261228T123000
+DTEND:20261228T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/13/\n\nLégende :\nQuiche sans pâte au thon et à la tomate\, ventre
+  léger. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehea
+ lthy #ventregonflé #perdredupoids #idéerepas\n\nPoste sur le compte 3 (@
+ repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p14@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261228T180000
-DTEND:20261228T181500
-SUMMARY:Ouf · post 14 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p14
-URL:https://oufapp.com/kit/tristan-3/#p14
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261228T183000
+DTEND:20261228T184000
+SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-3/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/14/\n\nLégende :\nTu as eu combien de bonnes réponses ? L’appli s
+ ’appelle Ouf\nCollaboration commerciale\n#ventregonflé #ballonnement #p
+ erdredupoids #astucesante\n\nPoste sur le compte 3 (@repasquidegonflent). 
+ Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p15@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261228T210000
-DTEND:20261228T211500
-SUMMARY:Ouf · post 15 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p15
-URL:https://oufapp.com/kit/tristan-3/#p15
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261228T213000
+DTEND:20261228T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/15/\n\nLégende :\n5 déjeuners ventre léger à moins de 420 kcal. L
+ ’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy #vent
+ regonflé #perdredupoids #ideerepas\n\nPoste sur le compte 3 (@repasquideg
+ onflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p16@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261229T120000
-DTEND:20261229T121500
-SUMMARY:Ouf · post 16 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p16
-URL:https://oufapp.com/kit/tristan-3/#p16
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261229T123000
+DTEND:20261229T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/16/\n\nLégende :\nTiramisu léger au skyr et spéculoos\, ventre lé
+ ger. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealthy
+  #ventregonflé #perdredupoids #desserthealthy\n\nPoste sur le compte 3 (@
+ repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p17@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261229T180000
-DTEND:20261229T181500
-SUMMARY:Ouf · post 17 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p17
-URL:https://oufapp.com/kit/tristan-3/#p17
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261229T183000
+DTEND:20261229T184000
+SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-3/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/17/\n\nLégende :\nLes 6 à connaître. L’appli s’appelle Ouf\nCo
+ llaboration commerciale\n#ventregonflé #ballonnement #perdredupoids #astu
+ cesante\n\nPoste sur le compte 3 (@repasquidegonflent). Mets un son et act
+ ive « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p18@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261229T210000
-DTEND:20261229T211500
-SUMMARY:Ouf · post 18 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p18
-URL:https://oufapp.com/kit/tristan-3/#p18
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261229T213000
+DTEND:20261229T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/18/\n\nLégende :\n5 échanges tout bêtes\, à enregistrer. L’appl
+ i s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #ballonnement
+  #listedecourses #perdredupoids\n\nPoste sur le compte 3 (@repasquidegonfl
+ ent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p19@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261230T120000
-DTEND:20261230T121500
-SUMMARY:Ouf · post 19 sur 21 (12 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p19
-URL:https://oufapp.com/kit/tristan-3/#p19
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261230T123000
+DTEND:20261230T124000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-3/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/19/\n\nLégende :\nSalade niçoise légère\, thon et œuf\, ventre l
+ éger. L’appli s’appelle Ouf\nCollaboration commerciale\n#recettehealt
+ hy #ventregonflé #perdredupoids #idéerepas\n\nPoste sur le compte 3 (@re
+ pasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ouf-tristan-3-2026-12-24-p20@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261230T180000
-DTEND:20261230T181500
-SUMMARY:Ouf · post 20 sur 21 (18 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p20
-URL:https://oufapp.com/kit/tristan-3/#p20
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2026-12-24-p21@oufapp.com
-DTSTAMP:20261217T000000Z
-DTSTART:20261230T210000
-DTEND:20261230T211500
-SUMMARY:Ouf · post 21 sur 21 (21 h)
-DESCRIPTION:Ouvre ton kit et poste : https://oufapp.com/kit/tristan-3/#p21
-URL:https://oufapp.com/kit/tristan-3/#p21
+SEQUENCE:1
+DTSTAMP:20261217T080000Z
+DTSTART:20261230T213000
+DTEND:20261230T214000
+SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-3/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-3/21/\n\nLégende :\n5 dîners légers pour le ventre. L’appli s’ap
+ pelle Ouf\nCollaboration commerciale\n#recettehealthy #ventregonflé #perd
+ redupoids #ideerepassoir\n\nPoste sur le compte 3 (@repasquidegonflent). M
+ ets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ouf : c’est l’heure de poster
+DESCRIPTION:Compte 3 : c’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
