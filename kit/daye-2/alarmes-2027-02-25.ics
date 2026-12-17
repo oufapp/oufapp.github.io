@@ -8,8 +8,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p1@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270225T092500
-DTEND:20270225T093500
+DTSTART:20270225T235500
+DTEND:20270225T240500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/1/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -27,8 +27,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p2@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270225T130500
-DTEND:20270225T131500
+DTSTART:20270226T100500
+DTEND:20270226T101500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/2/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -46,8 +46,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p3@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270225T182000
-DTEND:20270225T183000
+DTSTART:20270226T124500
+DTEND:20270226T125500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/3/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -65,8 +65,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p4@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270226T100500
-DTEND:20270226T101500
+DTSTART:20270226T181500
+DTEND:20270226T182500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/4/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -84,8 +84,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p5@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270226T124500
-DTEND:20270226T125500
+DTSTART:20270227T094500
+DTEND:20270227T095500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/5/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -103,8 +103,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p6@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270226T181500
-DTEND:20270226T182500
+DTSTART:20270227T132500
+DTEND:20270227T133500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/6/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
@@ -122,8 +122,8 @@ BEGIN:VEVENT
 UID:ouf-daye-2-2027-02-25-p7@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270227T094500
-DTEND:20270227T095500
+DTSTART:20270227T181000
+DTEND:20270227T182000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/daye-2/7/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
