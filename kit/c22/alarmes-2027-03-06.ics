@@ -1,0 +1,341 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · ton kit
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p1@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270306T120000
+DTEND:20270306T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ /\n\nLégende :\nMousse chocolat et skyr\, ventre léger. L’appli s’ap
+ pelle Ouf\nCollaboration commerciale\n#ventregonflé #perdredupoids #desse
+ rthealthy #recettehealthy\n\nMets un son et active « Contenu de marque »
+ .
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p2@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270306T180000
+DTEND:20270306T181000
+SUMMARY:Ouf · ton kit · Ce qui fait gonfler
+URL:https://oufapp.com/kit/c22/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/2
+ /\n\nLégende :\nTu étais au courant pour le brocoli ? L’appli s’appe
+ lle Ouf\nCollaboration commerciale\n#ballonnement #perdredupoids #astucesa
+ nte #ventregonflé\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p4@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T120000
+DTEND:20270307T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/4
+ /\n\nLégende :\nHachis parmentier léger\, purée de carotte\, ventre lé
+ ger. L’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé 
+ #perdredupoids #idéerepas #recettehealthy\n\nMets un son et active « Con
+ tenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p5@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T180000
+DTEND:20270307T181000
+SUMMARY:Ouf · ton kit · Ce qui fait gonfler
+URL:https://oufapp.com/kit/c22/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/5
+ /\n\nLégende :\nTu as eu combien de bonnes réponses ? L’appli s’appe
+ lle Ouf\nCollaboration commerciale\n#ballonnement #perdredupoids #astucesa
+ nte #ventregonflé\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p6@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T210000
+DTEND:20270307T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/6
+ /\n\nLégende :\n5 déjeuners ventre léger à moins de 420 kcal. L’appl
+ i s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perdredupoid
+ s #ideerepas #recettehealthy\n\nMets un son et active « Contenu de marque
+  ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p7@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T120000
+DTEND:20270308T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/7
+ /\n\nLégende :\nSkyr façon chocolat Dubaï à la pistache\, ventre lége
+ r. L’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #p
+ erdredupoids #desserthealthy #recettehealthy\n\nMets un son et active « C
+ ontenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p8@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T180000
+DTEND:20270308T181000
+SUMMARY:Ouf · ton kit · Ce qui fait gonfler
+URL:https://oufapp.com/kit/c22/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/8
+ /\n\nLégende :\nLes 6 à connaître. L’appli s’appelle Ouf\nCollabora
+ tion commerciale\n#ballonnement #perdredupoids #astucesante #ventregonflé
+ \n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p9@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T210000
+DTEND:20270308T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/9
+ /\n\nLégende :\n5 échanges tout bêtes\, à enregistrer. L’appli s’a
+ ppelle Ouf\nCollaboration commerciale\n#ballonnement #listedecourses #perd
+ redupoids #ventregonflé\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p10@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270309T120000
+DTEND:20270309T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 0/\n\nLégende :\nMini cake salé courgette et emmental\, ventre léger. L
+ ’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perdr
+ edupoids #idéerepas #recettehealthy\n\nMets un son et active « Contenu d
+ e marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p12@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270309T210000
+DTEND:20270309T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 2/\n\nLégende :\n5 dîners légers pour le ventre. L’appli s’appelle 
+ Ouf\nCollaboration commerciale\n#ventregonflé #perdredupoids #ideerepasso
+ ir #recettehealthy\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p13@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270310T120000
+DTEND:20270310T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 3/\n\nLégende :\nCrumble pomme et flocons d’avoine\, ventre léger. L
+ ’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perdr
+ edupoids #desserthealthy #recettehealthy\n\nMets un son et active « Conte
+ nu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p14@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270310T180000
+DTEND:20270310T181000
+SUMMARY:Ouf · ton kit · Ce qui fait gonfler
+URL:https://oufapp.com/kit/c22/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 4/\n\nLégende :\nEnregistre avant tes courses. L’appli s’appelle Ouf\
+ nCollaboration commerciale\n#ballonnement #listedecourses #perdredupoids #
+ ventregonflé\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p15@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270310T210000
+DTEND:20270310T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 5/\n\nLégende :\nÀ garder pour les fêtes. L’appli s’appelle Ouf\nCo
+ llaboration commerciale\n#repasdefetes #ventregonflé #ballonnement #noel\
+ n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p16@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270311T120000
+DTEND:20270311T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 6/\n\nLégende :\nBowl cake banane\, avoine et cacao\, ventre léger. L’
+ appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perdredu
+ poids #petitdejeuner #recettehealthy\n\nMets un son et active « Contenu d
+ e marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p17@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270311T180000
+DTEND:20270311T181000
+SUMMARY:Ouf · ton kit · Ce qui fait gonfler
+URL:https://oufapp.com/kit/c22/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 7/\n\nLégende :\nDis-moi ton score en commentaire. L’appli s’appelle 
+ Ouf\nCollaboration commerciale\n#ballonnement #perdredupoids #astucesante 
+ #ventregonflé\n\nMets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p18@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270311T210000
+DTEND:20270311T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 8/\n\nLégende :\n5 petits-déj ventre léger qui calent jusqu’à midi. 
+ L’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perd
+ redupoids #petitdejeuner #recettehealthy\n\nMets un son et active « Conte
+ nu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p19@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270312T120000
+DTEND:20270312T121000
+SUMMARY:Ouf · ton kit · Recette ventre léger
+URL:https://oufapp.com/kit/c22/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/1
+ 9/\n\nLégende :\nÉcorces de skyr glacé aux fruits rouges\, ventre lége
+ r. L’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #p
+ erdredupoids #desserthealthy #recettehealthy\n\nMets un son et active « C
+ ontenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-c22-2027-03-06-p21@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270312T210000
+DTEND:20270312T211000
+SUMMARY:Ouf · ton kit · Liste anti-ballonnement
+URL:https://oufapp.com/kit/c22/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/c22/2
+ 1/\n\nLégende :\nMa semaine ventre léger : 7 repas\, rien à calculer. L
+ ’appli s’appelle Ouf\nCollaboration commerciale\n#ventregonflé #perdr
+ edupoids #menudelasemaine #recettehealthy\n\nMets un son et active « Cont
+ enu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

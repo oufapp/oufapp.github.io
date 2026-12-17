@@ -1,13 +1,13 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Ouf//Kit comptes//FR
+PRODID:-//Ouf//Kit//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ouf · compte 3
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p1@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270110T123000
 DTEND:20270110T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -19,14 +19,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  quidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p2@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270110T183000
 DTEND:20270110T184000
 SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
@@ -38,14 +38,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
   son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p3@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270110T213000
 DTEND:20270110T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -57,14 +57,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
   « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p4@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270111T123000
 DTEND:20270111T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -76,14 +76,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  asquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p5@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270111T183000
 DTEND:20270111T184000
 SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
@@ -95,14 +95,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  n son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p6@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270111T213000
 DTEND:20270111T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -114,14 +114,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  epasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p7@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270112T123000
 DTEND:20270112T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -133,14 +133,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  quidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p9@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270112T213000
 DTEND:20270112T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -152,14 +152,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p10@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270113T123000
 DTEND:20270113T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -171,14 +171,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  3 (@repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p11@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270113T183000
 DTEND:20270113T184000
 SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
@@ -190,14 +190,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p13@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270114T123000
 DTEND:20270114T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -209,14 +209,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p14@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270114T183000
 DTEND:20270114T184000
 SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
@@ -228,14 +228,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p15@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270114T213000
 DTEND:20270114T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -247,14 +247,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  onflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p16@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270115T123000
 DTEND:20270115T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -266,14 +266,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  repasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p17@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270115T183000
 DTEND:20270115T184000
 SUMMARY:Ouf · compte 3 · Ce qui fait gonfler
@@ -285,14 +285,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  ive « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p18@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270115T213000
 DTEND:20270115T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -304,14 +304,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  ent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p19@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270116T123000
 DTEND:20270116T124000
 SUMMARY:Ouf · compte 3 · Recette ventre léger
@@ -323,14 +323,14 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  pasquidegonflent). Mets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-3-2027-01-10-p21@oufapp.com
-SEQUENCE:1
-DTSTAMP:20261217T080000Z
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
 DTSTART:20270116T213000
 DTEND:20270116T214000
 SUMMARY:Ouf · compte 3 · Liste anti-ballonnement
@@ -342,7 +342,7 @@ DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
  ets un son et active « Contenu de marque ».
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Compte 3 : c’est l’heure de poster
+DESCRIPTION:C’est l’heure de poster
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT

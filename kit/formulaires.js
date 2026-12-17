@@ -7,5 +7,15 @@ window.OufForms = {
     Object.keys(valeurs).forEach(function (k) { if (valeurs[k] !== undefined && valeurs[k] !== '') b.append('entry.' + f[k], valeurs[k]); });
     return fetch('https://docs.google.com/forms/d/e/' + f.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: b });
   },
+  // Le script Google (onglet « Kits » du tableau) qui donne à chaque pseudo son numéro de kit, une seule fois.
+  kit: { url: '' },
+  demanderKit: function (pseudo) {
+    var u = this.kit.url;
+    if (!u) return Promise.resolve(null);
+    var minuterie = new Promise(function (ok) { setTimeout(function () { ok(null); }, 15000); });
+    var appel = fetch(u, { method: 'POST', body: pseudo }).then(function (r) { return r.json(); })
+      .then(function (d) { return d && /^(c\d{2}|tristan(-\d)?)$/.test(d.kit || '') ? d.kit : null; }, function () { return null; });
+    return Promise.race([appel, minuterie]);
+  },
   pseudo: function (t) { t = (t || '').trim().replace(/^https?:\/\/(www\.)?tiktok\.com\//i, '').replace(/\/.*$/, '').replace(/^@?/, '@'); return t === '@' ? '' : t; }
 };

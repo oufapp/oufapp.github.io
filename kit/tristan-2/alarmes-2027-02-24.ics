@@ -1,0 +1,349 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p1@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270224T121500
+DTEND:20270224T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/1/\n\nLégende :\nMousse chocolat et skyr\, ventre léger. Vu sur l
+ ’appli Ouf\nCollaboration commerciale\n#desserthealthy #recettehealthy #
+ ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.lesoi
+ r). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p2@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270224T181500
+DTEND:20270224T182500
+SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/2/\n\nLégende :\nEnregistre pour ton prochain repas. Vu sur l’appl
+ i Ouf\nCollaboration commerciale\n#astucesante #ventregonflé #ballonnemen
+ t #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.lesoir). Mets un 
+ son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p3@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270224T211500
+DTEND:20270224T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/3/\n\nLégende :\n5 échanges tout bêtes\, à enregistrer. Vu sur l
+ ’appli Ouf\nCollaboration commerciale\n#perdredupoids #ventregonflé #ba
+ llonnement #listedecourses\n\nPoste sur le compte 2 (@ventregonfle.lesoir)
+ . Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p4@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270225T121500
+DTEND:20270225T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/4/\n\nLégende :\nHachis parmentier léger\, purée de carotte\, vent
+ re léger. Vu sur l’appli Ouf\nCollaboration commerciale\n#idéerepas #r
+ ecettehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ven
+ tregonfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p6@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270225T211500
+DTEND:20270225T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/6/\n\nLégende :\nVentre gonflé le soir ? Essaie ces 5 dîners. Vu s
+ ur l’appli Ouf\nCollaboration commerciale\n#ideerepassoir #recettehealth
+ y #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.le
+ soir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p7@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T121500
+DTEND:20270226T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/7/\n\nLégende :\nSkyr façon chocolat Dubaï à la pistache\, ventre
+  léger. Vu sur l’appli Ouf\nCollaboration commerciale\n#desserthealthy 
+ #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@v
+ entregonfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p8@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T181500
+DTEND:20270226T182500
+SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-2/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/8/\n\nLégende :\nTa liste de courses ventre léger. Vu sur l’appli
+  Ouf\nCollaboration commerciale\n#perdredupoids #ventregonflé #ballonneme
+ nt #listedecourses\n\nPoste sur le compte 2 (@ventregonfle.lesoir). Mets u
+ n son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p9@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T211500
+DTEND:20270226T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/9/\n\nLégende :\nEnregistre pour le 24. Vu sur l’appli Ouf\nCollab
+ oration commerciale\n#ballonnement #noel #reveillon #ventregonflé\n\nPost
+ e sur le compte 2 (@ventregonfle.lesoir). Mets un son et active « Contenu
+  de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p10@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T121500
+DTEND:20270227T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/10/\n\nLégende :\nMini cake salé courgette et emmental\, ventre lé
+ ger. Vu sur l’appli Ouf\nCollaboration commerciale\n#idéerepas #recette
+ healthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventregon
+ fle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p11@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T181500
+DTEND:20270227T182500
+SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-2/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/11/\n\nLégende :\nDis-moi ton score en commentaire. Vu sur l’appli
+  Ouf\nCollaboration commerciale\n#astucesante #ventregonflé #ballonnement
+  #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.lesoir). Mets un s
+ on et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p12@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T211500
+DTEND:20270227T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/12/\n\nLégende :\n5 petits-déj ventre léger qui calent jusqu’à 
+ midi. Vu sur l’appli Ouf\nCollaboration commerciale\n#petitdejeuner #rec
+ ettehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventr
+ egonfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p13@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270228T121500
+DTEND:20270228T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/13/\n\nLégende :\nCrumble pomme et flocons d’avoine\, ventre lége
+ r. Vu sur l’appli Ouf\nCollaboration commerciale\n#desserthealthy #recet
+ tehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventreg
+ onfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p15@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270228T211500
+DTEND:20270228T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/15/\n\nLégende :\nSi tu ne sais pas quoi manger\, 7 jours ventre lé
+ ger. Vu sur l’appli Ouf\nCollaboration commerciale\n#menudelasemaine #re
+ cettehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@vent
+ regonfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p16@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270301T121500
+DTEND:20270301T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/16/\n\nLégende :\nBowl cake banane\, avoine et cacao\, ventre léger
+ . Vu sur l’appli Ouf\nCollaboration commerciale\n#petitdejeuner #recette
+ healthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventregon
+ fle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p17@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270301T181500
+DTEND:20270301T182500
+SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-2/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/17/\n\nLégende :\nEnregistre-le\, tu vas en avoir besoin. Vu sur l
+ ’appli Ouf\nCollaboration commerciale\n#astucesante #ventregonflé #ball
+ onnement #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.lesoir). M
+ ets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p19@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T121500
+DTEND:20270302T122500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/19/\n\nLégende :\nÉcorces de skyr glacé aux fruits rouges\, ventre
+  léger. Vu sur l’appli Ouf\nCollaboration commerciale\n#desserthealthy 
+ #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@v
+ entregonfle.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p20@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T181500
+DTEND:20270302T182500
+SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
+URL:https://oufapp.com/kit/tristan-2/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/20/\n\nLégende :\nTu as eu combien de bonnes réponses ? Vu sur l’
+ appli Ouf\nCollaboration commerciale\n#astucesante #ventregonflé #ballonn
+ ement #perdredupoids\n\nPoste sur le compte 2 (@ventregonfle.lesoir). Mets
+  un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-24-p21@oufapp.com
+SEQUENCE:2
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T211500
+DTEND:20270302T212500
+SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
+URL:https://oufapp.com/kit/tristan-2/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/21/\n\nLégende :\nVentre gonflé après manger ? 5 idées pour ce mi
+ di. Vu sur l’appli Ouf\nCollaboration commerciale\n#ideerepas #recettehe
+ althy #ventregonflé #perdredupoids\n\nPoste sur le compte 2 (@ventregonfl
+ e.lesoir). Mets un son et active « Contenu de marque ».
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

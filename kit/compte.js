@@ -32,7 +32,9 @@
   });
 
   // ---- enregistrer : on charge les photos d'avance, pour que l'appui ouvre tout de suite « Enregistrer » ----
-  var PARTAGE = (function () {
+  // Android : la feuille de partage n'a pas toujours « Enregistrer » ; on télécharge (les photos vont dans la galerie).
+  var ANDROID = /Android/i.test(navigator.userAgent);
+  var PARTAGE = !ANDROID && (function () {
     try { return !!(navigator.canShare && navigator.canShare({ files: [new File([''], 'a.jpg', { type: 'image/jpeg' })] })); } catch (e) { return false; }
   })();
   var cache = {}, prets = {};
@@ -43,7 +45,7 @@
   }
   function prep(L) { return Promise.all(L.map(fichier)); }
   $$('[data-enreg]').forEach(function (b) {
-    var L = JSON.parse(b.getAttribute('data-enreg')), t0 = b.textContent;
+    var L = JSON.parse(b.getAttribute("data-enreg")), t0 = b.innerHTML;
     b.addEventListener('click', function () {
       if (!PARTAGE) {
         L.forEach(function (x) { var a = document.createElement('a'); a.href = x.src; a.download = x.nom; document.body.appendChild(a); a.click(); a.remove(); });
@@ -58,7 +60,7 @@
       }
       b.textContent = 'Un instant…';
       prep(L).then(function () { b.classList.add('pret'); b.textContent = 'Touche encore pour enregistrer'; },
-        function () { b.textContent = t0; toast('Pas de réseau, réessaie'); });
+        function () { b.innerHTML = t0; toast('Pas de réseau, réessaie'); });
     });
   });
   if (PARTAGE) {
@@ -87,15 +89,22 @@
       $('.date', j).textContent = '· ' + dit(d) + (auj ? ', aujourd’hui' : '');
       j.classList.toggle('auj', auj);
     });
-    $('#alarme-info').textContent = 'Alarmes prévues à partir du ' + dit(d0) + '. Tu peux les remettre si besoin.';
   }
-  $$('[data-dans]').forEach(function (a) {
-    a.addEventListener('click', function (ev) {
-      var d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + (+a.getAttribute('data-dans')));
-      var x = iso(d);
-      if (D.debuts.indexOf(x) < 0) { ev.preventDefault(); toast('Écris-nous sur TikTok, on te remet des alarmes'); return; }
-      a.href = 'alarmes-' + x + '.ics'; set('debut', x); majDates();
-    });
-  });
+  // Un seul bouton : les alarmes partent aujourd'hui si la première (12 h) n'est pas passée, sinon demain.
+  var b = $('#alarmes-btn'), info = $('#alarme-info');
+  if (b) {
+    var now = new Date(), lim = new Date(now); lim.setHours(12, D.m || 0, 0, 0); lim.setMinutes(lim.getMinutes() - 10);
+    var dans = now < lim ? 0 : 1, d = new Date(now); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + dans);
+    var x = iso(d), h0 = '12\u00a0h' + (D.m ? '\u00a0' + pad(D.m) : '');
+    if (D.debuts.indexOf(x) < 0) {
+      b.hidden = true; info.textContent = 'Écris-nous sur TikTok (@helloufapp), on te remet des alarmes.';
+    } else {
+      b.href = 'alarmes-' + x + '.ics';
+      if (ANDROID) { var a2 = $('#android'); if (a2) a2.hidden = false; }
+      info.textContent = get('debut') ? 'Déjà ajoutées : tes alarmes partent le ' + dit(new Date(get('debut') + 'T00:00:00')) + '.'
+        : 'Première alarme ' + (dans ? 'demain' : 'aujourd’hui') + ', à ' + h0 + '.';
+      b.addEventListener('click', function () { set('debut', x); majDates(); info.textContent = 'Puis touche «\u00a0Tout ajouter\u00a0».'; });
+    }
+  }
   majDates();
 })();

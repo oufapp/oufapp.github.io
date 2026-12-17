@@ -6,7 +6,12 @@
 .champ b{grid-column:1;font-weight:600;font-size:17px;line-height:1.32;overflow-wrap:anywhere}
 .champ button{grid-column:2;grid-row:1/span 2;border:0;border-radius:12px;background:var(--vert);color:#fff;font:600 15px Geist,-apple-system,sans-serif;min-height:44px;padding:0 14px;cursor:pointer}
 .champ button:active,.btn.mini:active{transform:scale(.96)}
-#alarmes small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+#alarmes{text-align:center;padding:16px 16px 14px}
+#alarmes .btn{margin-top:0}
+#alarmes small{display:block;color:var(--soft);font-size:15px;margin-top:10px;line-height:1.35}
+.btn.gros{min-height:64px;font-size:19px;border-radius:18px;line-height:1.2;padding:8px 16px}
+.btn.gros i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.2);font-size:15px;display:flex;align-items:center;justify-content:center}
+.btn.gros.ok i{background:rgba(58,124,88,.12)}
 #semaine{margin-top:30px}
 #semaine>h2{padding:0 4px;margin-bottom:0}
 #semaine .jour{margin-top:18px}
@@ -38,5 +43,11 @@ details.plus h3{font-weight:600;font-size:18px;margin:22px 0 10px}
 .grille i{position:absolute;left:11px;top:11px;min-width:22px;height:22px;border-radius:11px;background:rgba(20,35,27,.72);color:#fff;font:600 12px/22px Geist,sans-serif;font-style:normal;text-align:center;padding:0 6px}
 .btn.mini{min-height:42px;margin-top:5px;border-radius:12px;font-size:14px;padding:0 4px}
 .leg-txt{background:#fff;border-radius:16px;padding:14px;margin-top:12px;font-size:15px;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere}
-.aide{color:var(--soft);font-size:15px;margin:6px 2px 0}
+.trois{margin-top:8px}
+.trois .btn{margin-top:10px}
+.aide{color:var(--soft);font-size:15px;margin:10px 2px 0;text-align:center}
+.poste .grille{margin-top:22px}
 @media (max-width:359px){.champ{grid-template-columns:1fr}.champ button{grid-column:1;grid-row:auto;width:100%;margin-top:10px}}
+.kit-lien{margin-top:14px;font-size:17px;overflow-wrap:anywhere}
+#ton-kit .btn{margin-top:14px}
+[hidden]{display:none!important}
