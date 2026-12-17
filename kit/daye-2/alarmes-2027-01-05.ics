@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270105T092500
+DTEND:20270105T093500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/1/\n\nLégende :\nLes 4 à connaître. L’appli c’est Ouf #astucesant
+ e #ventregonflé #ballonnement #perdredupoids\n\nPoste sur le compte 2 (@s
+ ofia.ventreplat). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270105T130500
+DTEND:20270105T131500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/2/\n\nLégende :\nTu as tout bon ? L’appli c’est Ouf #astucesante #v
+ entregonflé #ballonnement #perdredupoids\n\nPoste sur le compte 2 (@sofia
+ .ventreplat). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270105T182000
+DTEND:20270105T183000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/3/\n\nLégende :\nDu matin au soir. L’appli c’est Ouf #astucesante #
+ ventregonflé #ballonnement #perdredupoids\n\nPoste sur le compte 2 (@sofi
+ a.ventreplat). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270106T100500
+DTEND:20270106T101500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/4/\n\nLégende :\nTa liste de courses. L’appli c’est Ouf #perdredupo
+ ids #ventregonflé #ballonnement #listedecourses\n\nPoste sur le compte 2 
+ (@sofia.ventreplat). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270106T124500
+DTEND:20270106T125500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/5/\n\nLégende :\nAu lieu de ça\, prends ça. L’appli c’est Ouf #as
+ tucesante #ventregonflé #ballonnement #perdredupoids\n\nPoste sur le comp
+ te 2 (@sofia.ventreplat). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270106T181500
+DTEND:20270106T182500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/6/\n\nLégende :\n9 aliments qui passent bien. L’appli c’est Ouf #as
+ tucesante #ventregonflé #ballonnement #perdredupoids\n\nPoste sur le comp
+ te 2 (@sofia.ventreplat). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-daye-2-2027-01-05-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270107T094500
+DTEND:20270107T095500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/daye-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/daye-
+ 2/7/\n\nLégende :\nRayon par rayon. L’appli c’est Ouf #perdredupoids 
+ #ventregonflé #ballonnement #listedecourses\n\nPoste sur le compte 2 (@so
+ fia.ventreplat). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
