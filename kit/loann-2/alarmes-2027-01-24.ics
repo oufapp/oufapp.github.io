@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T003500
+DTEND:20270124T004500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/1/\n\nLégende :\n175 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #desserthealthy #recettehealthy\n\nPoste sur le com
+ pte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T092500
+DTEND:20270124T093500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/2/\n\nLégende :\n325 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #petitdejeuner #recettehealthy\n\nPoste sur le comp
+ te 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T130500
+DTEND:20270124T131500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/3/\n\nLégende :\n270 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #idéerepas #recettehealthy\n\nPoste sur le compte 
+ 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T182000
+DTEND:20270124T183000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/4/\n\nLégende :\n365 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #idéerepas #recettehealthy\n\nPoste sur le compte 
+ 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270125T100500
+DTEND:20270125T101500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/5/\n\nLégende :\nProtéiné\, et ventre léger. L’appli c’est Ouf 
+ #ventregonflé #perdredupoids #proteine #recettehealthy\n\nPoste sur le co
+ mpte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270125T124500
+DTEND:20270125T125500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/6/\n\nLégende :\n225 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #desserthealthy #recettehealthy\n\nPoste sur le com
+ pte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270125T181500
+DTEND:20270125T182500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/7/\n\nLégende :\n230 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #desserthealthy #recettehealthy\n\nPoste sur le com
+ pte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270126T094500
+DTEND:20270126T095500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/8/\n\nLégende :\n450 kcal\, et ça cale. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #idéerepas #recettehealthy\n\nPoste sur le compte 
+ 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270126T132500
+DTEND:20270126T133500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/9/\n\nLégende :\n375 kcal\, et trop bon. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #idéerepas #recettehealthy\n\nPoste sur le compte 
+ 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270126T181000
+DTEND:20270126T182000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/10/\n\nLégende :\n225 kcal\, et trop bon. L’appli c’est Ouf #ventr
+ egonflé #perdredupoids #desserthealthy #recettehealthy\n\nPoste sur le co
+ mpte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-loann-2-2027-01-24-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270127T094000
+DTEND:20270127T095000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/loann-2/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/loann
+ -2/11/\n\nLégende :\n215 kcal\, et trop bon. L’appli c’est Ouf #ventr
+ egonflé #perdredupoids #desserthealthy #recettehealthy\n\nPoste sur le co
+ mpte 2 (@zoe.ventreplat). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
