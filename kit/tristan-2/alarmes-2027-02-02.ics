@@ -6,17 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:Ouf · compte 2
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p1@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
 DTSTART:20270202T121500
 DTEND:20270202T122500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/1/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/1/\n\nLégende :\nMousse chocolat\, ventre léger. L’appli c’est 
- Ouf #desserthealthy #recettehealthy #ventregonflé #perdredupoids\n\nPoste
-  sur le compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (
- par exemple « Habiba » de Théodora).
+ an-2/1/\n\nLégende :\nMousse chocolat et skyr\, ventre léger. L’appli 
+ c’est Ouf #desserthealthy #recettehealthy #ventregonflé #perdredupoids\
+ n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajoute un son te
+ ndance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -25,7 +25,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p2@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
 DTSTART:20270202T181500
 DTEND:20270202T182500
@@ -44,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p3@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
 DTSTART:20270202T211500
 DTEND:20270202T212500
@@ -63,17 +63,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p4@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270203T121500
-DTEND:20270203T122500
+DTSTART:20270203T123500
+DTEND:20270203T124500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/4/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/4/\n\nLégende :\nHachis léger\, ventre léger. L’appli c’est Ou
- f #idéerepas #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur l
- e compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par ex
- emple « Habiba » de Théodora).
+ an-2/4/\n\nLégende :\nHachis parmentier léger\, purée de carotte\, vent
+ re léger. L’appli c’est Ouf #idéerepas #recettehealthy #ventregonfl
+ é #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil 
+ : ajoute un son tendance (par exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-02-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270203T175500
+DTEND:20270203T180500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/5/\n\nLégende :\nQuiche sans pâte au thon et à la tomate\, ventre 
+ léger. L’appli c’est Ouf #idéerepas #recettehealthy #ventregonflé #
+ perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : aj
+ oute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -82,17 +101,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p6@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
 DTSTART:20270203T211500
 DTEND:20270203T212500
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/6/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/6/\n\nLégende :\nVentre gonflé le soir ? L’appli c’est Ouf #ide
- erepassoir #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le c
- ompte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par exemp
- le « Habiba » de Théodora).
+ an-2/6/\n\nLégende :\nVentre gonflé le soir ? Essaie ces 5 dîners. L’
+ appli c’est Ouf #ideerepassoir #recettehealthy #ventregonflé #perdredup
+ oids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajoute un s
+ on tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -101,17 +120,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p7@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
 DTSTART:20270204T121500
 DTEND:20270204T122500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/7/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/7/\n\nLégende :\nSkyr Dubaï\, ventre léger. L’appli c’est Ouf 
- #desserthealthy #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur
-  le compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par 
- exemple « Habiba » de Théodora).
+ an-2/7/\n\nLégende :\nSkyr façon chocolat Dubaï à la pistache\, ventre
+  léger. L’appli c’est Ouf #desserthealthy #recettehealthy #ventregonf
+ lé #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil
+  : ajoute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -120,10 +139,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p8@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270204T181500
-DTEND:20270204T182500
+DTSTART:20270204T183500
+DTEND:20270204T184500
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/8/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -139,10 +158,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p9@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270204T211500
-DTEND:20270204T212500
+DTSTART:20270204T211000
+DTEND:20270204T212000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/9/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -158,17 +177,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p10@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270205T121500
-DTEND:20270205T122500
+DTSTART:20270205T121000
+DTEND:20270205T122000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/10/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/10/\n\nLégende :\nCake salé\, ventre léger. L’appli c’est Ouf 
- #idéerepas #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le 
- compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par exem
- ple « Habiba » de Théodora).
+ an-2/10/\n\nLégende :\nMini cake salé courgette et emmental\, ventre lé
+ ger. L’appli c’est Ouf #idéerepas #recettehealthy #ventregonflé #per
+ dredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajout
+ e un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -177,10 +196,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p11@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270205T181500
-DTEND:20270205T182500
+DTSTART:20270205T183000
+DTEND:20270205T184000
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/11/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -196,17 +215,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p12@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270205T211500
-DTEND:20270205T212500
+DTSTART:20270205T205000
+DTEND:20270205T210000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/12/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/12/\n\nLégende :\n5 petits-déj qui calent. L’appli c’est Ouf #p
- etitdejeuner #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le
-  compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par exe
- mple « Habiba » de Théodora).
+ an-2/12/\n\nLégende :\n5 petits-déj ventre léger qui calent jusqu’à 
+ midi. L’appli c’est Ouf #petitdejeuner #recettehealthy #ventregonflé 
+ #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : a
+ joute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -215,17 +234,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p13@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270206T121500
-DTEND:20270206T122500
+DTSTART:20270206T120500
+DTEND:20270206T121500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/13/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/13/\n\nLégende :\nCrumble léger\, ventre léger. L’appli c’est 
- Ouf #desserthealthy #recettehealthy #ventregonflé #perdredupoids\n\nPoste
-  sur le compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (
- par exemple « Habiba » de Théodora).
+ an-2/13/\n\nLégende :\nCrumble pomme et flocons d’avoine\, ventre lége
+ r. L’appli c’est Ouf #desserthealthy #recettehealthy #ventregonflé #p
+ erdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajo
+ ute un son tendance (par exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-02-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T181000
+DTEND:20270206T182000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/14/\n\nLégende :\nTiramisu léger au skyr et spéculoos\, ventre lé
+ ger. L’appli c’est Ouf #desserthealthy #recettehealthy #ventregonflé 
+ #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : a
+ joute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -234,17 +272,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p15@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270206T211500
-DTEND:20270206T212500
+DTSTART:20270206T213000
+DTEND:20270206T214000
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/15/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/15/\n\nLégende :\n7 jours ventre léger. L’appli c’est Ouf #menu
- delasemaine #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur le 
- compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par exem
- ple « Habiba » de Théodora).
+ an-2/15/\n\nLégende :\nSi tu ne sais pas quoi manger\, 7 jours ventre lé
+ ger. L’appli c’est Ouf #menudelasemaine #recettehealthy #ventregonflé
+  #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : 
+ ajoute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -253,17 +291,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p16@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270207T121500
-DTEND:20270207T122500
+DTSTART:20270207T123000
+DTEND:20270207T124000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/16/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/16/\n\nLégende :\nBowl cake\, ventre léger. L’appli c’est Ouf #
- petitdejeuner #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur l
- e compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par ex
- emple « Habiba » de Théodora).
+ an-2/16/\n\nLégende :\nBowl cake banane\, avoine et cacao\, ventre léger
+ . L’appli c’est Ouf #petitdejeuner #recettehealthy #ventregonflé #per
+ dredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajout
+ e un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -272,10 +310,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p17@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270207T181500
-DTEND:20270207T182500
+DTSTART:20270207T180500
+DTEND:20270207T181500
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/17/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -290,18 +328,37 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-tristan-2-2027-02-02-p19@oufapp.com
-SEQUENCE:2
+UID:ouf-tristan-2-2027-02-02-p18@oufapp.com
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270208T121500
-DTEND:20270208T122500
+DTSTART:20270207T212500
+DTEND:20270207T213500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/tristan-2/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
+ an-2/18/\n\nLégende :\nSalade niçoise légère\, thon et œuf\, ventre l
+ éger. L’appli c’est Ouf #idéerepas #recettehealthy #ventregonflé #p
+ erdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajo
+ ute un son tendance (par exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-tristan-2-2027-02-02-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T122500
+DTEND:20270208T123500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/tristan-2/19/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/19/\n\nLégende :\nGlace à croquer\, ventre léger. L’appli c’es
- t Ouf #desserthealthy #recettehealthy #ventregonflé #perdredupoids\n\nPos
- te sur le compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance
-  (par exemple « Habiba » de Théodora).
+ an-2/19/\n\nLégende :\nÉcorces de skyr glacé aux fruits rouges\, ventre
+  léger. L’appli c’est Ouf #desserthealthy #recettehealthy #ventregonf
+ lé #perdredupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil
+  : ajoute un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
@@ -310,10 +367,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p20@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270208T181500
-DTEND:20270208T182500
+DTSTART:20270208T180000
+DTEND:20270208T181000
 SUMMARY:Ouf · compte 2 · Ce qui fait gonfler
 URL:https://oufapp.com/kit/tristan-2/20/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
@@ -329,17 +386,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ouf-tristan-2-2027-02-02-p21@oufapp.com
-SEQUENCE:2
+SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270208T211500
-DTEND:20270208T212500
+DTSTART:20270208T210500
+DTEND:20270208T211500
 SUMMARY:Ouf · compte 2 · Liste anti-ballonnement
 URL:https://oufapp.com/kit/tristan-2/21/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/trist
- an-2/21/\n\nLégende :\nVentre gonflé après manger ? L’appli c’est O
- uf #ideerepas #recettehealthy #ventregonflé #perdredupoids\n\nPoste sur l
- e compte 2 (@jade.ventreplat). Un conseil : ajoute un son tendance (par ex
- emple « Habiba » de Théodora).
+ an-2/21/\n\nLégende :\nVentre gonflé après manger ? 5 idées pour ce mi
+ di. L’appli c’est Ouf #ideerepas #recettehealthy #ventregonflé #perdr
+ edupoids\n\nPoste sur le compte 2 (@jade.ventreplat). Un conseil : ajoute 
+ un son tendance (par exemple « Habiba » de Théodora).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:C’est l’heure de poster
