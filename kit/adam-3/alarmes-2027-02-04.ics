@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 3
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270204T094500
+DTEND:20270204T095500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/1/\n\nLégende :\nIdée de journée n° 1. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270204T131500
+DTEND:20270204T132500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/2/\n\nLégende :\nIdée de journée n° 2. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270204T183500
+DTEND:20270204T184500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/3/\n\nLégende :\nIdée de journée n° 3. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T101500
+DTEND:20270205T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/4/\n\nLégende :\nIdée de journée n° 4. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T130000
+DTEND:20270205T131000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/5/\n\nLégende :\nIdée de journée n° 5. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T183500
+DTEND:20270205T184500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/6/\n\nLégende :\nIdée de journée n° 6. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T100000
+DTEND:20270206T101000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/7/\n\nLégende :\nIdée de journée n° 7. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T134500
+DTEND:20270206T135500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/8/\n\nLégende :\nIdée de journée n° 8. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T182000
+DTEND:20270206T183000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/9/\n\nLégende :\nIdée de journée n° 9. L’appli c’est Ouf #perdre
+ dupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte 3
+  (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T100000
+DTEND:20270207T101000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/10/\n\nLégende :\nIdée de journée n° 10. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T133000
+DTEND:20270207T134000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/11/\n\nLégende :\nIdée de journée n° 11. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T180500
+DTEND:20270207T181500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/12/\n\nLégende :\nIdée de journée n° 12. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T094500
+DTEND:20270208T095500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/13/\n\nLégende :\nIdée de journée n° 13. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T131500
+DTEND:20270208T132500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/14/\n\nLégende :\nIdée de journée n° 14. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T185000
+DTEND:20270208T190000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/15/\n\nLégende :\nIdée de journée n° 15. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T101500
+DTEND:20270209T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/16/\n\nLégende :\nIdée de journée n° 16. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T131500
+DTEND:20270209T132500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/17/\n\nLégende :\nIdée de journée n° 17. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T183500
+DTEND:20270209T184500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/18/\n\nLégende :\nIdée de journée n° 18. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T101500
+DTEND:20270210T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/19/\n\nLégende :\nIdée de journée n° 19. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T130000
+DTEND:20270210T131000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/20/\n\nLégende :\nIdée de journée n° 20. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-3-2027-02-04-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T182000
+DTEND:20270210T183000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/adam-3/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam-
+ 3/21/\n\nLégende :\nIdée de journée n° 21. L’appli c’est Ouf #perd
+ redupoids #ideerepas #recettehealthy #ventregonflé\n\nPoste sur le compte
+  3 (@lecarnetdemaya). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

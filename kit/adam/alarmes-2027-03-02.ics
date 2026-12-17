@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 1
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T091000
+DTEND:20270302T092000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 1/\n\nLégende :\n4 plats qui réchauffent. L’appli c’est Ouf #recette
+ healthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 
+ (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T124500
+DTEND:20270302T125500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 2/\n\nLégende :\nMoins de 350 kcal chacun. L’appli c’est Ouf #recette
+ healthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 
+ (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T181000
+DTEND:20270302T182000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 3/\n\nLégende :\nEnvie d’asiatique ce soir ? L’appli c’est Ouf #rec
+ ettehealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compt
+ e 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T094500
+DTEND:20270303T095500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 4/\n\nLégende :\nCe week-end\, tu cuisines ça. L’appli c’est Ouf #re
+ cettehealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T123500
+DTEND:20270303T124500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 5/\n\nLégende :\nSucré ou salé le matin ? L’appli c’est Ouf #recett
+ ehealthy #ventregonflé #perdredupoids #petitdejeuner\n\nPoste sur le comp
+ te 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T180000
+DTEND:20270303T181000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 6/\n\nLégende :\nStreet food\, version maison. L’appli c’est Ouf #rec
+ ettehealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compt
+ e 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270304T093500
+DTEND:20270304T094500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 7/\n\nLégende :\n5 repas sans viande. L’appli c’est Ouf #recettehealt
+ hy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 (@ine
+ s.encuisine). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270304T131000
+DTEND:20270304T132000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 8/\n\nLégende :\nTes petits-déj de la semaine. L’appli c’est Ouf #re
+ cettehealthy #ventregonflé #perdredupoids #petitdejeuner\n\nPoste sur le 
+ compte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270304T175000
+DTEND:20270304T180000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 9/\n\nLégende :\n5 idées de bols. L’appli c’est Ouf #recettehealthy 
+ #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 (@ines.e
+ ncuisine). Un conseil : ajoute un son tendance (par exemple « Habiba » d
+ e Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270305T092500
+DTEND:20270305T093500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 10/\n\nLégende :\nTes déjeuners de la semaine. L’appli c’est Ouf #re
+ cettehealthy #ventregonflé #perdredupoids #menudelasemaine\n\nPoste sur l
+ e compte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exe
+ mple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270305T130000
+DTEND:20270305T131000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 11/\n\nLégende :\nPetit-déj plein de protéines. L’appli c’est Ouf #
+ recettehealthy #ventregonflé #perdredupoids #petitdejeuner\n\nPoste sur l
+ e compte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exe
+ mple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270305T174000
+DTEND:20270305T175000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 12/\n\nLégende :\n3 lunchbox pour le travail. L’appli c’est Ouf #rece
+ ttehealthy #ventregonflé #perdredupoids #lunchbox\n\nPoste sur le compte 
+ 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270306T091500
+DTEND:20270306T092500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 13/\n\nLégende :\nTes dîners de la semaine. L’appli c’est Ouf #recet
+ tehealthy #ventregonflé #perdredupoids #ideerepassoir\n\nPoste sur le com
+ pte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270306T125000
+DTEND:20270306T130000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 14/\n\nLégende :\n5 repas avec des œufs. L’appli c’est Ouf #recetteh
+ ealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 (
+ @ines.encuisine). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270306T181500
+DTEND:20270306T182500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 15/\n\nLégende :\nCe midi\, autour de 400 kcal. L’appli c’est Ouf #re
+ cettehealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T095000
+DTEND:20270307T100000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 16/\n\nLégende :\nDîners à moins de 380 kcal. L’appli c’est Ouf #re
+ cettehealthy #ventregonflé #perdredupoids #ideerepassoir\n\nPoste sur le 
+ compte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T124000
+DTEND:20270307T125000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 17/\n\nLégende :\nAprès le sport\, mange ça. L’appli c’est Ouf #rec
+ ettehealthy #ventregonflé #perdredupoids #proteine\n\nPoste sur le compte
+  1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270307T180500
+DTEND:20270307T181500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 18/\n\nLégende :\n3 assiettes avec du riz. L’appli c’est Ouf #recette
+ healthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 
+ (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T094000
+DTEND:20270308T095000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 19/\n\nLégende :\nDu poisson\, 3 façons. L’appli c’est Ouf #recetteh
+ ealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 (
+ @ines.encuisine). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T123000
+DTEND:20270308T124000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 20/\n\nLégende :\n4 assiettes pleines de soleil. L’appli c’est Ouf #r
+ ecettehealthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le com
+ pte 1 (@ines.encuisine). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-adam-2027-03-02-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270308T175500
+DTEND:20270308T180500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/adam/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/adam/
+ 21/\n\nLégende :\nDu bœuf\, 3 façons. L’appli c’est Ouf #recettehea
+ lthy #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 1 (@i
+ nes.encuisine). Un conseil : ajoute un son tendance (par exemple « Habiba
+  » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
