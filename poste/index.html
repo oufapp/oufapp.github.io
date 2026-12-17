@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<title>J’ai posté · Ouf</title>
+<meta name="description" content="Après chaque post, mets le lien ici.">
+<link rel="icon" href="../favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../kit/kit.css?v=1217">
+</head>
+<body>
+<main class="kit">
+  <header class="tete">
+    <a href="../"><img src="../apple-touch-icon.png" alt="Ouf" class="ico"></a>
+    <h1>J’ai posté</h1>
+    <p class="chapo">Après chaque post, mets le lien ici.<br>C’est comme ça qu’on compte tes vues.</p>
+  </header>
+
+  <section class="bloc">
+    <form id="f" class="form" novalidate>
+      <label for="pseudo">Ton pseudo TikTok</label>
+      <input id="pseudo" name="pseudo" placeholder="@tonpseudo" autocomplete="off" autocapitalize="off" required>
+      <label for="lien">Le lien de ton post</label>
+      <input id="lien" name="lien" type="url" inputmode="url" placeholder="https://www.tiktok.com/…" autocomplete="off" required>
+      <label for="post">Quel post&nbsp;? <small>(facultatif)</small></label>
+      <input id="post" name="post" placeholder="Jour 1, 12 h">
+      <button class="btn">Envoyer</button>
+    </form>
+    <div id="merci" class="merci" hidden>
+      <h2><span class="coche"></span>C’est noté&nbsp;!</h2>
+      <p>Merci. Tu peux en envoyer un autre.</p>
+      <button class="btn btn2" id="encore" type="button">Envoyer un autre lien</button>
+    </div>
+  </section>
+  <footer class="pied"><p>Sur TikTok&nbsp;: Partager, puis Copier le lien.</p><p style="margin-top:8px">Une question&nbsp;? <a href="https://www.tiktok.com/@helloufapp">@helloufapp</a></p></footer>
+</main>
+<div id="toast" class="toast" hidden></div>
+<script src="../kit/formulaires.js?v=1217"></script>
+<script>
+(function(){
+  var f=document.getElementById('f'),m=document.getElementById('merci'),t=document.getElementById('toast');
+  function toast(x){t.textContent=x;t.hidden=false;clearTimeout(toast.k);toast.k=setTimeout(function(){t.hidden=true},1800)}
+  var q=new URLSearchParams(location.search), mem=''; try{mem=localStorage.getItem('ouf-pseudo')||''}catch(e){}
+  f.pseudo.value=q.get('pseudo')||mem; if(q.get('post')) f.post.value=q.get('post');
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var p=OufForms.pseudo(f.pseudo.value), l=f.lien.value.trim();
+    if(!p){toast('Mets ton pseudo TikTok');f.pseudo.focus();return}
+    if(!/^https?:\/\//i.test(l)){toast('Colle le lien de ton post');f.lien.focus();return}
+    var b=f.querySelector('button');b.disabled=true;b.textContent='…';
+    try{localStorage.setItem('ouf-pseudo',p)}catch(e){}
+    OufForms.envoyer('poste',{pseudo:p,lien:l,post:f.post.value.trim()}).then(function(){f.hidden=true;m.hidden=false},function(){b.disabled=false;b.textContent='Envoyer';toast('Pas de réseau, réessaie')});
+  });
+  document.getElementById('encore').addEventListener('click',function(){f.lien.value='';f.post.value='';var b=f.querySelector('button');b.disabled=false;b.textContent='Envoyer';m.hidden=true;f.hidden=false;f.lien.focus()});
+})();
+</script>
+</body>
+</html>
