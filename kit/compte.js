@@ -69,6 +69,14 @@
     prep(tout).catch(function () {});
   }
 
+  // « J'ai posté » : retenu sur ce téléphone ; la page du compte le marque comme fait.
+  $$('[data-poste]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var x = a.getAttribute('data-poste').split(':');
+      try { localStorage.setItem('oufkit-' + x[0] + '-fait-' + x[1], '1'); } catch (e) {}
+    });
+  });
+
   // ---- alarmes et dates (page du compte) ----------------------------------------------------
   if (!D) return;
   var K = 'oufkit-' + D.slug + '-';
@@ -90,9 +98,54 @@
       j.classList.toggle('auj', auj);
     });
   }
+  // ---- kits à vraies dates (heure du téléphone = heure française) : prochain post, faits, passés ----
+  function quand(s) { var m = /(\d+)-(\d+)-(\d+)T(\d+):(\d+)/.exec(s); return new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5]); }
+  function majPosts() {
+    var now = new Date(), t0 = new Date(now); t0.setHours(0, 0, 0, 0);
+    var ecart = function (d) { var x = new Date(d); x.setHours(0, 0, 0, 0); return Math.round((x - t0) / 864e5); };
+    $$('.jour[data-d]').forEach(function (j) {
+      var k = ecart(quand(j.getAttribute('data-d') + 'T00:00'));
+      j.classList.toggle('auj', k === 0);
+      $('.date', j).textContent = k === 0 ? '· aujourd’hui' : k === 1 ? '· demain' : '';
+    });
+    var L = $$('.lp[data-t]').map(function (a) { return { a: a, num: +a.getAttribute('data-num'), t: quand(a.getAttribute('data-t')) }; });
+    var prochain = null;
+    L.forEach(function (p, i) {
+      var fin = new Date(p.t.getTime() + 2 * 3600e3), suiv = L[i + 1];   // 2 h pour poster, jamais au-delà du post suivant
+      if (suiv && suiv.t < fin) fin = suiv.t;
+      var fait = !!(D.faits && D.faits[p.num]) || get('fait-' + p.num) === '1';
+      var etat = fait ? 'fait' : now >= fin ? 'passe' : now >= p.t ? 'maintenant' : 'avenir';
+      p.a.classList.remove('fait', 'passe', 'maintenant', 'avenir'); p.a.classList.add(etat);
+      $('.etat', p.a).textContent = { fait: 'Fait', passe: 'Passé', maintenant: 'Maintenant', avenir: '' }[etat];
+      p.etat = etat;
+      if (!prochain && (etat === 'maintenant' || etat === 'avenir')) prochain = p;
+    });
+    var q = $('#prochain-quand'), tx = $('#prochain-txt'), sur = $('#prochain-sur'), bt = $('#prochain-btn');
+    if (!q) return;
+    if (prochain) {
+      var k = ecart(prochain.t), jour = k === 0 ? 'aujourd’hui' : k === 1 ? 'demain' : dit(prochain.t);
+      q.textContent = prochain.etat === 'maintenant' ? 'À poster maintenant' : 'Prochain post';
+      tx.textContent = jour.charAt(0).toUpperCase() + jour.slice(1) + ', ' + $('b', prochain.a).textContent;
+      sur.textContent = $('small', prochain.a).textContent;
+      bt.href = prochain.a.getAttribute('href'); bt.hidden = false;
+    } else {
+      q.textContent = 'Ce kit est terminé'; tx.textContent = 'Plus de post à faire'; sur.textContent = ''; bt.hidden = true;
+    }
+  }
+  if (D.fixe) {
+    majPosts(); setInterval(majPosts, 60000);
+    window.addEventListener('pageshow', majPosts);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) majPosts(); });
+  }
+
   // Un seul bouton : les alarmes partent aujourd'hui si la première (12 h) n'est pas passée, sinon demain.
+  // Kits à vraies dates : toujours le même calendrier (les alarmes déjà passées ne sonnent pas).
   var b = $('#alarmes-btn'), info = $('#alarme-info');
-  if (b) {
+  if (b && D.fixe) {
+    b.href = 'alarmes-' + D.fixe + '.ics';
+    if (ANDROID) { var a3 = $('#android'); if (a3) a3.hidden = false; }
+    info.textContent = 'Une alarme à chaque post, à l’heure française.';
+  } else if (b) {
     var now = new Date(), lim = new Date(now); lim.setHours(12, D.m || 0, 0, 0); lim.setMinutes(lim.getMinutes() - 10);
     var dans = now < lim ? 0 : 1, d = new Date(now); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + dans);
     var x = iso(d), h0 = '12\u00a0h' + (D.m ? '\u00a0' + pad(D.m) : '');
@@ -106,5 +159,5 @@
       b.addEventListener('click', function () { set('debut', x); majDates(); info.textContent = 'Puis touche «\u00a0Tout ajouter\u00a0».'; });
     }
   }
-  majDates();
+  if (!D.fixe) majDates();
 })();
