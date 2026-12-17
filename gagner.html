@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gagne de l’argent avec tes vues | Ouf</title>
+<meta name="description" content="Tu te filmes ou tu postes nos carrousels, on te paie tes vues : 1 € les 1 000 vues, et des primes jusqu’à l’iPhone 17.">
+<link rel="canonical" href="https://oufapp.com/gagner">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-itunes-app" content="app-id=6845421898">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ouf">
+<meta property="og:title" content="Gagne de l’argent avec tes vues | Ouf">
+<meta property="og:description" content="Tu te filmes ou tu postes nos carrousels, on te paie tes vues : 1 € les 1 000 vues, et des primes jusqu’à l’iPhone 17.">
+<meta property="og:url" content="https://oufapp.com/gagner">
+<meta property="og:image" content="https://oufapp.com/assets/img/og.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/geist-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=1214h">
+<link rel="stylesheet" href="assets/css/v6.css?v=1214h">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="assets/gagner/telephone.webp" as="image">
+<link rel="preload" href="assets/gagner/piece-420.webp" as="image">
+<style>
+.gg{padding-top:var(--top,64px);overflow-x:clip}
+.gg-c{text-align:center}
+.gg-eye{display:block;font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--accent);margin-top:30px}
+.gg-h1{font:500 clamp(42px,12.4vw,96px)/.98 var(--disp);letter-spacing:-.05em;margin:10px auto 0;max-width:11ch;text-wrap:balance}
+.gg-h1 .l{display:block;animation:a-up .9s var(--e5) both}
+.gg-h1 .l+.l{animation-delay:.12s}
+.gg-h1 em,.gg-h2 em{font-style:normal;color:var(--accent)}
+.gg-h1s{font-size:clamp(40px,11vw,80px);max-width:none}
+.gg-sub{font-size:19px;line-height:1.45;color:var(--soft);max-width:27ch;margin:16px auto 0;text-wrap:balance}
+.gg-h2{font:500 clamp(32px,9vw,60px)/1.02 var(--disp);letter-spacing:-.045em;text-wrap:balance;max-width:14ch;margin:0 auto}
+.gg-p{font-size:18px;line-height:1.45;color:var(--soft);max-width:30ch;margin:14px auto 0;text-wrap:balance}
+.gg-sec{padding:84px 0 0}
+/* scène du haut : le compteur, la loutre qui cligne, les pièces qui tombent sur le tas */
+.gg-stage{position:relative;max-width:600px;margin:22px auto 0;padding:0 var(--pad)}
+.gg-count{position:relative;z-index:6;display:flex;align-items:center;justify-content:center;gap:12px;width:max-content;max-width:100%;margin:0 auto;padding:9px 9px 9px 18px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px rgba(20,35,27,.06),0 16px 34px -14px rgba(20,35,27,.32);animation:a-up .9s var(--e5) .35s both}
+.gg-cv{display:flex;align-items:center;gap:7px;font-size:16px;color:var(--soft);font-weight:500;white-space:nowrap}
+.gg-cv svg{width:19px;height:19px;flex:none}
+.gg-cv b{color:var(--ink);font-weight:600;min-width:6.4ch;text-align:right;font-variant-numeric:tabular-nums}
+.gg-ce{font-size:20px;font-weight:600;letter-spacing:-.02em;color:#fff;background:var(--accent);border-radius:999px;padding:8px 15px;min-width:5.6ch;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap;transition:transform .55s cubic-bezier(.3,1.7,.5,1)}
+.gg-ce.pop{transform:scale(1.14)}
+.gg-scene{position:relative;aspect-ratio:1080/760;margin-top:-2px;animation:a-in 1.1s var(--e5) .15s both}
+.gg-otter{position:absolute;inset:0;transform-origin:50% 100%;animation:gg-souffle 4.6s ease-in-out infinite}
+.gg-otter img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.gg-yeux{opacity:0}
+@keyframes gg-souffle{0%,100%{transform:scale(1,1)}50%{transform:scale(1.006,1.014)}}
+.gg-tas{position:absolute;inset:0;z-index:3;pointer-events:none}
+.gg-coin{position:absolute;width:12.5%;aspect-ratio:420/389;will-change:transform,opacity}
+.gg-coin img{display:block;width:100%;height:100%;max-width:none;filter:drop-shadow(0 5px 4px rgba(20,35,27,.24))}
+.gg-coin.brille::after{content:"";position:absolute;inset:8%;border-radius:50%;background:linear-gradient(115deg,rgba(255,255,255,0) 35%,rgba(255,255,255,.75) 50%,rgba(255,255,255,0) 65%) no-repeat;background-size:250% 100%;background-position:120% 0;mix-blend-mode:soft-light;animation:gg-glint 1.1s ease-in-out}
+@keyframes gg-glint{to{background-position:-60% 0}}
+.gg-cta{margin-top:20px}
+.gg-go{height:62px;padding:0 34px 0 28px;font-size:19px;transition:transform .55s cubic-bezier(.3,1.8,.45,1)}
+.gg-go svg{width:22px;height:22px;margin-top:0}
+.gg-go:active{transform:scale(.93);transition-duration:.12s}
+.gg-note{font-size:14px;color:var(--soft);margin-top:12px}
+/* la phrase qui s'allume */
+.gg-say{padding:76px var(--pad) 0;text-align:center}
+.gg-say .a-say-p{max-width:16ch;margin:0 auto}
+.gg-say .b{display:block}
+/* les deux façons */
+.gg-sw{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;margin:28px auto 0;padding:5px;border-radius:999px;background:#EEF1EC}
+.gg-sw button{position:relative;z-index:1;border:0;background:none;font:inherit;font-size:16px;font-weight:600;letter-spacing:-.01em;color:var(--soft);min-height:46px;padding:0 20px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:color .45s var(--ease);-webkit-tap-highlight-color:transparent}
+.gg-sw button[aria-selected=true]{color:#fff}
+.gg-sw button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gg-sw-k{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:var(--ink);transition:transform .6s cubic-bezier(.3,1.35,.5,1)}
+.gg-sw.r .gg-sw-k{transform:translateX(100%)}
+.gg-pan{text-align:center}
+.gg-pan.on{animation:ggIn .7s var(--ease) both}
+@keyframes ggIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.gg-pan .gg-p{padding:0 var(--pad)}
+/* un téléphone */
+.gg-ph{position:absolute;left:50%;top:0;width:var(--pw);margin:0 0 0 calc(var(--pw) / -2);padding:6px;border-radius:calc(var(--pw) * .15);background:linear-gradient(145deg,#3a3d3b,#101211 32%,#1d201e);box-shadow:0 0 0 1px rgba(20,35,27,.1),0 30px 50px -24px rgba(20,35,27,.55)}
+.gg-ph::before{content:"";position:absolute;z-index:5;left:50%;top:calc(6px + var(--pw) * .035);width:28%;height:calc(var(--pw) * .075);translate:-50% 0;border-radius:99px;background:#0b0c0b}
+.gg-scr{position:relative;aspect-ratio:9/16;border-radius:calc(var(--pw) * .125);overflow:hidden;background:#fff;isolation:isolate}
+.gg-scr .fr{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;opacity:0}
+.gg-scr .fr:first-of-type{opacity:1}
+/* la compile « je me filme » */
+.gg-reel{--pw:min(58vw,250px);position:relative;height:calc(var(--pw) * 16 / 9 + 12px);margin:36px 0 0}
+.gg-reel .gg-ph{transform:translateX(calc(var(--o,0) * 86%)) scale(calc(1 - var(--a,0) * .17));opacity:calc(1 - var(--a,0) * .42);z-index:calc(5 - var(--a,0));transition:transform 1s var(--e5),opacity .8s var(--e5);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gg-reel .gg-ph.loin{opacity:0;pointer-events:none}
+.gg-reel .gg-ph.on{cursor:default}
+.gg-bar{position:absolute;z-index:4;left:9%;right:9%;top:calc(var(--pw) * .155);height:3px;border-radius:3px;background:rgba(255,255,255,.55);box-shadow:0 0 0 .5px rgba(20,35,27,.12);overflow:hidden}
+.gg-bar i{display:block;height:100%;background:#fff;transform-origin:0 50%;transform:scaleX(0)}
+.gg-cap{position:absolute;z-index:4;left:6%;right:6%;top:calc(var(--pw) * .21);text-align:center;font-size:calc(var(--pw) * .062);line-height:1.38;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.gg-cap span{display:inline;background:#fff;padding:.12em .42em .16em;border-radius:.4em;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:0 6px 16px -8px rgba(20,35,27,.45)}
+.gg-cap i{font-style:normal;display:inline-block;opacity:0;transform:translateY(.35em)}
+.gg-cap i.in{opacity:1;transform:none;transition:opacity .3s,transform .5s var(--e5)}
+.gg-card{position:absolute;z-index:3;left:6%;width:88%;bottom:17%;opacity:0;transform:translateY(18px) scale(.86);transform-origin:50% 100%}
+img.gg-card{height:auto;max-width:none;filter:drop-shadow(0 12px 16px rgba(20,35,27,.25))}
+div.gg-card{background:#fff;border-radius:calc(var(--pw) * .07);padding:calc(var(--pw) * .05) calc(var(--pw) * .06);text-align:left;box-shadow:0 0 0 1px rgba(20,35,27,.05),0 14px 24px -12px rgba(20,35,27,.45)}
+.gg-card b{display:block;font-size:calc(var(--pw) * .068);font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.gg-card small{display:flex;align-items:center;gap:.4em;margin-top:.25em;font-size:calc(var(--pw) * .052);color:var(--soft);white-space:nowrap}
+.gg-card small strong{color:var(--ink);font-weight:600}
+.gg-card small i{width:.5em;height:.5em;border-radius:50%;background:var(--accent);flex:none}
+.gg-card small i.e{background:var(--clay)}
+.gg-card.in{opacity:1;transform:none;transition:opacity .3s,transform .7s cubic-bezier(.3,1.5,.5,1)}
+.gg-flash{position:absolute;z-index:2;left:-10%;top:52%;width:120%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,#fff,rgba(255,255,255,.9) 30%,rgba(255,255,255,0));opacity:0;transform:translateY(-50%);pointer-events:none}
+.gg-vu{position:absolute;z-index:4;left:6%;right:6%;bottom:4.5%;display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:calc(var(--pw) * .056);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gg-vu span{display:flex;align-items:center;gap:.35em;color:#fff;background:rgba(20,35,27,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:99px;padding:.36em .7em .38em .55em}
+.gg-vu svg{width:.9em;height:.9em;flex:none}
+.gg-vu em{font-style:normal;color:#fff;background:var(--accent);border-radius:99px;padding:.36em .7em .38em;transition:transform .5s cubic-bezier(.3,1.7,.5,1)}
+.gg-vu em.pop{transform:scale(1.12)}
+.gg-reel .gg-ph:not(.on) .gg-vu{opacity:0}
+.gg-vu{transition:opacity .5s}
+.gg-idee{min-height:1.5em;margin-top:22px;font-size:clamp(19px,5.4vw,24px);font-weight:500;letter-spacing:-.025em;color:var(--ink);transition:opacity .35s,transform .5s var(--e5)}
+.gg-idee.out{opacity:0;transform:translateY(8px)}
+.gg-small{font-size:15px;color:var(--soft);margin:8px auto 0;max-width:30ch;padding:0 var(--pad);text-wrap:balance}
+/* les carrousels */
+.gg-carw{--pw:min(62vw,270px);position:relative;height:calc(var(--pw) * 16 / 9 + 12px);margin:36px 0 0}
+.gg-carw .gg-ph{cursor:grab;touch-action:pan-y;-webkit-tap-highlight-color:transparent;outline:none}
+.gg-carw .gg-ph:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.gg-trk{display:flex;height:100%;transition:transform .8s var(--e5)}
+.gg-trk img{flex:none;width:100%;height:100%;max-width:none;object-fit:cover;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.gg-nb{position:absolute;z-index:4;right:6%;bottom:3.5%;font-size:calc(var(--pw) * .05);font-weight:600;color:#fff;background:rgba(20,35,27,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:99px;padding:.3em .65em;font-variant-numeric:tabular-nums}
+.gg-dots{display:flex;justify-content:center;gap:6px;margin-top:18px}
+.gg-dots i{width:7px;height:7px;border-radius:99px;background:var(--line);transition:width .5s var(--e5),background .4s}
+.gg-dots i.on{width:22px;background:var(--ink)}
+.gg-wall{margin-top:34px;display:grid;gap:10px}
+.gg-wall .wall-r{--ws:86px;--g:10px}
+.gg-wall .wall-t img{width:var(--ws);height:calc(var(--ws) * 16 / 9);border-radius:12px;object-fit:cover;box-shadow:0 0 0 1px rgba(20,35,27,.06)}
+.gg-wall .wall-t img{opacity:0;transition:opacity .7s}.gg-wall .wall-t img.ok{opacity:1}
+/* combien tu gagnes */
+.gg-big{font:600 clamp(72px,23vw,140px)/1 var(--disp);letter-spacing:-.055em;margin-top:26px;color:var(--ink);font-variant-numeric:tabular-nums}
+.gg-big small{font-size:.5em;letter-spacing:-.02em;color:var(--accent)}
+.gg-vl{font-size:17px;color:var(--soft);margin-top:6px;font-variant-numeric:tabular-nums}
+.gg-vl b{color:var(--ink);font-weight:600}
+.gg-stairs{position:relative;display:grid;grid-template-columns:repeat(4,1fr);align-items:end;gap:7px;max-width:560px;height:360px;margin:26px auto 0}
+.gg-troph{position:absolute;left:-2%;top:0;width:31%;height:auto;max-width:none;transform-origin:50% 100%}
+.gg-stairs.top .gg-troph{animation:gg-hourra .9s cubic-bezier(.3,1.6,.5,1) 2}
+@keyframes gg-hourra{0%,100%{transform:rotate(0)}30%{transform:rotate(-5deg) translateY(-6px)}65%{transform:rotate(4deg)}}
+.st{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.st-o{display:block;height:auto;max-width:none;margin-bottom:6px;transform-origin:50% 100%;transform:scale(.9);filter:drop-shadow(0 10px 10px rgba(20,35,27,.16));transition:transform .6s cubic-bezier(.3,1.7,.5,1);animation:gg-flotte 3.6s ease-in-out infinite}
+.s2 .st-o{animation-delay:-.9s}.s3 .st-o{animation-delay:-1.8s}.s4 .st-o{animation-delay:-2.7s}
+@keyframes gg-flotte{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.s1 .st-o{width:52%}.s2 .st-o{width:56%}.s3 .st-o{width:74%}.s4 .st-o{width:58%}
+.st.on .st-o{transform:scale(1.04)}
+.st-b{position:relative;overflow:hidden;width:100%;border-radius:18px 18px 8px 8px;background:linear-gradient(180deg,#F2F7F3,#E5EFE8);color:var(--accent);box-shadow:inset 0 0 0 1px rgba(62,122,87,.12);display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 3px 0;transition:background .5s,color .5s,box-shadow .5s}
+.s1 .st-b{height:78px}.s2 .st-b{height:112px}.s3 .st-b{height:148px}.s4 .st-b{height:188px}
+.st-b::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.55) 50%,rgba(255,255,255,0) 62%);transform:translateX(-110%)}
+.st.on .st-b{background:linear-gradient(180deg,#4A8A64,var(--accent));color:#fff;box-shadow:0 14px 24px -14px rgba(47,99,69,.7)}
+.st.on .st-b::after{animation:gg-reflet 1.1s ease-out}
+.s4 .st-b{background:linear-gradient(180deg,#24352B,var(--ink));color:#fff;box-shadow:0 18px 30px -16px rgba(20,35,27,.6)}
+.s4 .st-b::after{animation:gg-reflet 3.8s ease-in-out 1s infinite}
+@keyframes gg-reflet{to{transform:translateX(110%)}}
+.st-b b{font-size:clamp(15px,4.4vw,21px);font-weight:600;letter-spacing:-.03em;white-space:nowrap}
+.s4 .st-b b{font-size:clamp(14px,3.9vw,19px)}
+.st-b span{font-size:clamp(11px,3.1vw,14px);line-height:1.2;opacity:.85;padding:0 2px;text-wrap:balance}
+.st-sh{position:absolute;left:-6%;right:-6%;bottom:150px;height:200px;border-radius:50%;background:radial-gradient(closest-side,rgba(98,195,131,.32),rgba(98,195,131,0));z-index:-1;animation:gg-halo 3s ease-in-out infinite}
+.s4.on .st-sh{background:radial-gradient(closest-side,rgba(98,195,131,.55),rgba(98,195,131,0))}
+@keyframes gg-halo{50%{transform:scale(1.14);opacity:.75}}
+.gg-range{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:560px;height:54px;margin:18px auto 0;background:transparent;touch-action:pan-y;cursor:pointer}
+.gg-range:focus{outline:none}
+.gg-range::-webkit-slider-runnable-track{height:12px;border-radius:99px;background:linear-gradient(90deg,var(--accent) var(--f,0%),#E4E8E1 var(--f,0%))}
+.gg-range::-moz-range-track{height:12px;border-radius:99px;background:linear-gradient(90deg,var(--accent) var(--f,0%),#E4E8E1 var(--f,0%))}
+.gg-range::-webkit-slider-thumb{-webkit-appearance:none;width:52px;height:52px;margin-top:-20px;border:0;border-radius:50%;background:url(assets/gagner/piece-420.webp) center/contain no-repeat;filter:drop-shadow(0 6px 7px rgba(20,35,27,.3));cursor:grab}
+.gg-range::-moz-range-thumb{width:52px;height:52px;border:0;border-radius:50%;background:url(assets/gagner/piece-420.webp) center/contain no-repeat;cursor:grab}
+.gg-range:focus-visible::-webkit-slider-thumb{outline:3px solid var(--accent);outline-offset:2px}
+.gg-ends{display:flex;justify-content:space-between;max-width:560px;margin:2px auto 0;font-size:13px;color:var(--off)}
+.gg-fine{font-size:13px;line-height:1.5;color:var(--off);max-width:44ch;margin:18px auto 0;text-wrap:pretty}
+/* tout le monde */
+.gg-clin{display:block;width:150px;height:auto;margin:0 auto 10px}
+.gg-checks{list-style:none;padding:0;margin:26px auto 0;display:grid;gap:14px;width:max-content;max-width:100%;text-align:left}
+.gg-checks li{display:flex;align-items:center;gap:14px;font-size:clamp(20px,5.6vw,26px);font-weight:500;letter-spacing:-.025em;opacity:0;transform:translateX(-14px);transition:opacity .6s var(--ease),transform .8s var(--ease)}
+.gg-checks svg{width:32px;height:32px;flex:none;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.gg-checks circle{fill:var(--accent);stroke:none;transform-origin:50% 50%;transform:scale(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1) .15s}
+.gg-checks path{stroke:#fff;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .4s ease .45s}
+.gg-checks li.in{opacity:1;transform:none}
+.gg-checks li.in circle{transform:scale(1)}
+.gg-checks li.in path{stroke-dashoffset:0}
+/* comment ça marche */
+.gg-how{list-style:none;padding:0;margin:30px auto 0;max-width:560px;text-align:left;position:relative}
+.gg-how::before{content:"";position:absolute;left:23px;top:30px;bottom:30px;width:2px;background:var(--line);transform-origin:50% 0;transform:scaleY(0);transition:transform 1.4s var(--ease)}
+.gg-how.in::before{transform:none}
+.gg-how li{position:relative;display:flex;align-items:center;gap:16px;padding:14px 0;opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.gg-how li.in{opacity:1;transform:none}
+.gg-n{flex:none;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:600;position:relative;z-index:1;box-shadow:0 0 0 6px #fff}
+.gg-how div{flex:1;min-width:0}
+.gg-how b{display:block;font-size:19px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.gg-how small{display:block;font-size:15px;color:var(--soft);margin-top:3px}
+.gg-ic{flex:none;width:58px;display:flex;justify-content:center}
+.gg-ic img{width:52px;height:auto;max-width:none}
+.gg-mini{position:relative;height:66px}
+.gg-mini img{position:absolute;width:36px;border-radius:6px;box-shadow:0 4px 10px -4px rgba(20,35,27,.5)}
+.gg-mini img:first-child{left:4px;top:4px;rotate:-8deg}.gg-mini img:last-child{left:18px;top:2px;rotate:6deg}
+.gg-logos{gap:6px}.gg-logos svg{width:25px;height:25px}
+/* fin */
+.gg-fin{padding:90px 0 90px}
+.gg-fete{display:block;width:180px;height:auto;margin:0 auto 6px}
+.gg-fin .gg-go{margin-top:24px}
+.gg-form{max-width:420px;margin:26px auto 0;text-align:left;scroll-margin-top:110px}
+.gg-form label{display:block;font:500 15px/1.3 var(--disp,Geist);color:var(--noir,#14231B);margin:16px 2px 8px}
+.gg-form label small{color:var(--soft,#5F6B63);font-weight:400}
+.gg-form input{display:block;width:100%;height:56px;padding:0 18px;border-radius:16px;border:1.5px solid #E4E8E1;background:#fff;font:500 17px var(--disp,Geist);color:#14231B;outline:none;-webkit-appearance:none;appearance:none;transition:border-color .2s}
+.gg-form input:focus{border-color:#3E7A57}
+.gg-form .gg-go{display:flex;width:100%;margin:26px 0 0}
+.gg-err{color:#B9653F;font-size:15px;text-align:center;margin-top:12px}
+.gg-merci{max-width:420px;margin:26px auto 0;padding:26px;border-radius:24px;background:#F4F6F2}
+.gg-merci h3{font:600 26px/1.1 var(--disp,Geist);letter-spacing:-.02em}
+.gg-merci p{color:var(--soft,#5F6B63);margin-top:8px}
+.gg-alt{font-size:15px;color:var(--soft);margin-top:16px}
+.gg-alt a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+/* apparitions */
+.js .gg [data-r]{opacity:0;translate:0 22px;transition:opacity .9s var(--ease),translate 1.1s var(--ease)}
+.js .gg [data-r].in{opacity:1;translate:0 0}
+@media (max-width:360px){
+  .gg-count{gap:7px;padding:7px 7px 7px 12px}.gg-cv{font-size:14px;gap:5px}.gg-cv svg{width:16px;height:16px}.gg-cv b{min-width:0}.gg-ce{font-size:16px;padding:6px 10px;min-width:0}
+  .gg-sw button{font-size:14px;padding:0 13px}
+}
+@media (min-width:820px){
+  .gg-sub{font-size:21px}
+  .gg-stage{margin-top:10px}
+  .gg-sec{padding-top:120px}
+  .gg-say{padding-top:110px}
+  .gg-stairs{height:390px}
+  .s1 .st-b{height:70px}.s2 .st-b{height:112px}.s3 .st-b{height:156px}.s4 .st-b{height:204px}
+  .gg-wall .wall-r{--ws:112px;--g:14px}
+}
+@media (min-width:900px){
+  .gg-reel{--pw:220px;height:calc(220px * 16 / 9 + 40px);max-width:1080px;margin:44px auto 0}
+  .gg-reel .gg-ph{top:14px;transform:translateX(calc((var(--j) - 1.5) * 252px)) scale(.94);opacity:.82;z-index:1}
+  .gg-reel .gg-ph.on{transform:translateX(calc((var(--j) - 1.5) * 252px)) scale(1.06);opacity:1;z-index:2}
+  .gg-reel .gg-ph.loin{opacity:.82;pointer-events:auto}
+  .gg-reel .gg-ph:not(.on) .gg-vu{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .gg-h1 .l,.gg-count,.gg-scene,.gg-pan.on{animation:none}
+  .gg-otter,.st-o,.st-b::after,.st-sh,.gg-stairs.top .gg-troph,.gg-coin.brille::after{animation:none!important}
+  .gg-reel .gg-ph,.gg-trk,.gg-checks li,.gg-how li,.js .gg [data-r],.gg-cap i,.gg-card{transition:none!important}
+  .gg-wall .wall-t{animation:none}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Ouf, accueil"><img src="assets/img/logo-ouf-160.webp" width="160" height="91" alt="Ouf"></a>
+    <nav class="nav" aria-label="Menu"><a href="index.html#comment">Comment ça marche</a><a href="index.html#fonctions">Fonctionnalités</a><a href="aliments.html">Aliments</a><a href="calculateurs.html">Calculateurs</a><a href="aide.html">Aide</a></nav>
+    <div class="top-r">
+      <span class="top-soc"><a class="top-ig" href="https://www.instagram.com/helloufapp/" aria-label="Ouf sur Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a class="top-ig" href="https://www.tiktok.com/@helloufapp" aria-label="Ouf sur TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg></a></span>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu"><a href="index.html#comment">Comment ça marche</a><a href="index.html#fonctions">Fonctionnalités</a><a href="aliments.html">Aliments</a><a href="calculateurs.html">Calculateurs</a><a href="aide.html">Aide</a><a href="aide.html#ecrire">Nous écrire</a><a class="essayer-b " href="https://apps.apple.com/fr/app/ouf-calories-ventre-plat/id6845421898" aria-label="Essayer Ouf maintenant, sur l’App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 1.43c0 1.14-.42 2.2-1.24 3.13-.99 1.1-2.18 1.74-3.47 1.63a3.5 3.5 0 0 1-.03-.43c0-1.09.47-2.26 1.31-3.21.42-.48.95-.88 1.6-1.2.64-.31 1.25-.48 1.82-.51.01.2.01.39.01.59ZM20.8 17.1c-.36.82-.78 1.58-1.27 2.28-.67.95-1.21 1.61-1.63 1.98-.66.6-1.36.91-2.11.93-.54 0-1.19-.15-1.95-.46-.76-.31-1.46-.46-2.1-.46-.67 0-1.39.15-2.16.46-.77.31-1.39.47-1.86.49-.72.03-1.44-.29-2.16-.96-.46-.4-1.03-1.08-1.72-2.05-.74-1.03-1.35-2.23-1.82-3.6-.51-1.48-.77-2.91-.77-4.3 0-1.59.34-2.96 1.03-4.11a6.04 6.04 0 0 1 2.15-2.18 5.8 5.8 0 0 1 2.91-.82c.57 0 1.32.18 2.25.53.93.35 1.53.53 1.79.53.2 0 .86-.21 1.99-.62 1.06-.38 1.96-.54 2.7-.48 2 .16 3.5.95 4.5 2.37-1.79 1.08-2.67 2.6-2.65 4.55.02 1.52.57 2.79 1.65 3.79.49.47 1.04.83 1.65 1.08-.13.38-.27.75-.42 1.1Z"/></svg><span>Essayer maintenant</span></a></div>
+<main class="gg">
+<section class="gg-hero">
+  <div class="wrap gg-c">
+    <p class="gg-eye" data-r>Programme créateurs</p>
+    <h1 class="gg-h1" aria-label="Tes vues valent de l’argent."><span class="l">Tes vues valent</span><span class="l"><em>de l’argent.</em></span></h1>
+    <p class="gg-sub" data-r>1&nbsp;€ pour 1&nbsp;000 vues. Tu te filmes, ou tu postes nos carrousels.</p>
+  </div>
+  <div class="gg-stage">
+    <div class="gg-count" id="cnt" aria-live="off">
+      <span class="gg-cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b id="cv">0</b>&nbsp;vues</span>
+      <span class="gg-ce" id="ce">0&nbsp;€</span>
+    </div>
+    <div class="gg-scene" id="scene">
+      <div class="gg-otter"><img src="assets/gagner/telephone.webp" width="1080" height="760" alt="La loutre de Ouf, allongée, poste sur son téléphone" fetchpriority="high"><img class="gg-yeux" src="assets/gagner/telephone-yeux.webp" width="1080" height="760" alt=""></div>
+      <div class="gg-tas" id="tas" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="wrap gg-c gg-cta" data-r>
+    <a class="essayer-b gg-go" href="#participe">Je participe</a>
+    <p class="gg-note">Ton pseudo et ton PayPal, c’est tout.</p>
+  </div>
+</section>
+
+<section class="a-say gg-say">
+  <p class="a-say-p" data-say><span class="b">Tu postes.</span> <span class="b">Les gens regardent.</span> <em class="b">On te paie.</em></p>
+</section>
+
+<section class="gg-sec" id="cartes">
+  <div class="wrap gg-c">
+    <h2 class="gg-h2" data-r>Deux façons <em>de gagner.</em></h2>
+    <div class="gg-sw" role="tablist" aria-label="Choisis ta façon de gagner" data-r>
+      <i class="gg-sw-k" aria-hidden="true"></i>
+      <button type="button" role="tab" id="t-film" aria-selected="true" aria-controls="p-film">Je me filme</button>
+      <button type="button" role="tab" id="t-car" aria-selected="false" aria-controls="p-car" tabindex="-1">Carrousels</button>
+    </div>
+  </div>
+  <div class="gg-pan on" id="p-film" role="tabpanel" aria-labelledby="t-film">
+    <p class="gg-p">Tu fais déjà des vidéos&nbsp;? Montre Ouf dans ton style.</p>
+    <div class="gg-reel" id="reel">
+      <figure class="gg-ph" data-vues="12400" data-cap="je scanne mon assiette du midi" data-idee="« Je scanne mon assiette »" data-d="5200">
+        <div class="gg-scr">
+          <img class="fr" src="assets/gagner/filme.webp" width="720" height="1210" data-at="0" alt="La loutre de Ouf prend son assiette en photo" loading="lazy" style="object-position:50% 100%">
+          <i class="gg-flash" data-at="1500"></i>
+          <img class="gg-card" src="assets/gagner/res.webp" width="761" height="285" data-at="1800" alt="Tartine avocat et œuf : 420 kcal, gonflement faible" loading="lazy">
+          <span class="gg-bar"><i></i></span><span class="gg-cap"></span>
+          <span class="gg-vu"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><b>0</b></span><em>0&nbsp;€</em></span>
+        </div>
+      </figure>
+      <figure class="gg-ph" data-vues="86000" data-cap="mon tiramisu à 225 kcal" data-idee="« Mon dessert léger »" data-d="5600">
+        <div class="gg-scr">
+          <img class="fr" src="assets/gagner/v2-1.webp" width="600" height="1067" data-at="0" alt="Un tiramisu léger, étape par étape" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-2.webp" width="600" height="1067" data-at="650" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-3.webp" width="600" height="1067" data-at="1300" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-4.webp" width="600" height="1067" data-at="1950" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-5.webp" width="600" height="1067" data-at="2600" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-6.webp" width="600" height="1067" data-at="3250" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v2-7.webp" width="600" height="1067" data-at="3900" alt="" loading="lazy">
+          <div class="gg-card" data-at="4250"><b>Tiramisu léger</b><small><strong>225 kcal</strong><i></i>Gonflement faible</small></div>
+          <span class="gg-bar"><i></i></span><span class="gg-cap"></span>
+          <span class="gg-vu"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><b>0</b></span><em>0&nbsp;€</em></span>
+        </div>
+      </figure>
+      <figure class="gg-ph" data-vues="240000" data-cap="ce qui me fait gonfler le soir" data-idee="« Ce qui me fait gonfler »" data-d="5000">
+        <div class="gg-scr">
+          <img class="fr" src="assets/gagner/v3-1.webp" width="600" height="1067" data-at="0" alt="La loutre de Ouf, le ventre gonflé" loading="lazy">
+          <img class="fr" src="assets/gagner/v3-2.webp" width="600" height="1067" data-at="1900" alt="Une canette de soda" loading="lazy">
+          <div class="gg-card" data-at="2500"><b>Soda</b><small><strong>140 kcal</strong><i class="e"></i>Gonflement élevé</small></div>
+          <span class="gg-bar"><i></i></span><span class="gg-cap"></span>
+          <span class="gg-vu"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><b>0</b></span><em>0&nbsp;€</em></span>
+        </div>
+      </figure>
+      <figure class="gg-ph" data-vues="1200000" data-cap="ma journée dans mon assiette" data-idee="« Ma journée dans mon assiette »" data-d="5400">
+        <div class="gg-scr">
+          <img class="fr" src="assets/gagner/v4-1.webp" width="600" height="1067" data-at="0" alt="Un bol de skyr aux fruits, puis une salade, puis une quiche" loading="lazy">
+          <img class="fr" src="assets/gagner/v4-2.webp" width="600" height="1067" data-at="1300" alt="" loading="lazy">
+          <img class="fr" src="assets/gagner/v4-3.webp" width="600" height="1067" data-at="2600" alt="" loading="lazy">
+          <img class="gg-card" src="assets/gagner/note.webp" width="900" height="507" data-at="3400" alt="Ta note du jour : 89 sur 100, très belle journée" loading="lazy">
+          <span class="gg-bar"><i></i></span><span class="gg-cap"></span>
+          <span class="gg-vu"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><b>0</b></span><em>0&nbsp;€</em></span>
+        </div>
+      </figure>
+    </div>
+    <p class="gg-idee" id="idee" aria-live="polite">« Je scanne mon assiette »</p>
+    <p class="gg-small">Des exemples. On t’envoie des idées chaque semaine&nbsp;: ta tête, ta voix, ton style.</p>
+  </div>
+  <div class="gg-pan" id="p-car" role="tabpanel" aria-labelledby="t-car" hidden>
+    <p class="gg-p">Plus de 50 carrousels déjà prêts, avec la légende. Pas besoin de montrer ton visage.</p>
+    <div class="gg-carw">
+      <div class="gg-ph" id="car" tabindex="0" role="group" aria-roledescription="carrousel" aria-label="Un carrousel prêt à poster : quiche sans pâte, 375 kcal">
+        <div class="gg-scr">
+          <div class="gg-trk" id="trk">
+            <img src="assets/gagner/k1.webp" width="600" height="1067" alt="Savais-tu que si tu prends du fromage blanc…" loading="lazy">
+            <img src="assets/gagner/k2.webp" width="600" height="1067" alt="2 œufs…" loading="lazy">
+            <img src="assets/gagner/k3.webp" width="600" height="1067" alt="une cuillère de maïzena…" loading="lazy">
+            <img src="assets/gagner/k4.webp" width="600" height="1067" alt="tu mélanges bien…" loading="lazy">
+            <img src="assets/gagner/k5.webp" width="600" height="1067" alt="du thon…" loading="lazy">
+            <img src="assets/gagner/k6.webp" width="600" height="1067" alt="une tomate en dés…" loading="lazy">
+            <img src="assets/gagner/k7.webp" width="600" height="1067" alt="des herbes de Provence…" loading="lazy">
+            <img src="assets/gagner/k8.webp" width="600" height="1067" alt="25 minutes au four : une quiche sans pâte, 375 kcal" loading="lazy">
+            <img src="assets/gagner/k9.webp" width="600" height="1067" alt="Télécharge l’appli Ouf" loading="lazy">
+          </div>
+          <span class="gg-nb" id="nb">1/9</span>
+        </div>
+      </div>
+    </div>
+    <div class="gg-dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="gg-wall" aria-hidden="true">
+      <div class="wall-r" style="--t:70s"><div class="wall-t" id="w1"></div></div>
+      <div class="wall-r inv" style="--t:84s"><div class="wall-t" id="w2"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gg-sec gg-sim" id="sim">
+  <div class="wrap gg-c">
+    <h2 class="gg-h2" data-r>Combien <em>tu gagnes&nbsp;?</em></h2>
+    <p class="gg-p" data-r>Des primes en plus, jusqu’à l’iPhone&nbsp;17.</p>
+    <div class="gg-big" data-r><span id="se">0</span><small>&nbsp;€</small></div>
+    <p class="gg-vl">pour un post à <b id="sv">1&nbsp;000</b> vues</p>
+    <div class="gg-stairs" id="stairs">
+      <img class="gg-troph" src="assets/gagner/trophee.webp" width="742" height="900" alt="La loutre de Ouf lève une coupe" loading="lazy">
+      <div class="st s1" data-v="100000"><img class="st-o" src="assets/gagner/piece-420.webp" alt="" loading="lazy"><div class="st-b"><b>+20&nbsp;€</b><span>100&nbsp;000 vues</span></div></div>
+      <div class="st s2" data-v="500000"><img class="st-o" src="assets/gagner/pile-420.webp" alt="" loading="lazy"><div class="st-b"><b>+50&nbsp;€</b><span>500&nbsp;000 vues</span></div></div>
+      <div class="st s3" data-v="1000000"><img class="st-o" src="assets/gagner/pile-420.webp" alt="" loading="lazy"><div class="st-b"><b>+100&nbsp;€</b><span>1 million de vues</span></div></div>
+      <div class="st s4" data-v="10000000"><i class="st-sh"></i><img class="st-o" src="assets/gagner/iphone-420.webp" alt="Un iPhone 17 en feutre" loading="lazy"><div class="st-b"><b>iPhone&nbsp;17</b><span>10 millions au total</span></div></div>
+    </div>
+    <label class="sr" for="sr">Nombre de vues de ton post</label>
+    <input class="gg-range" id="sr" type="range" min="0" max="1000" step="1" value="0">
+    <div class="gg-ends"><span>1&nbsp;000 vues</span><span>10 millions</span></div>
+    <p class="gg-fine">1&nbsp;€ les 1&nbsp;000 vues, plus les primes. Les primes à 100&nbsp;000, 500&nbsp;000 et 1 million de vues comptent sur un même post. L’iPhone&nbsp;17, c’est à 10 millions de vues au total.</p>
+  </div>
+</section>
+
+<section class="gg-sec gg-qui">
+  <div class="wrap gg-c">
+    <img class="gg-clin" src="assets/gagner/clin.webp" width="623" height="1080" alt="La loutre de Ouf fait un clin d’œil" loading="lazy" data-r>
+    <h2 class="gg-h2" data-r>Tout le monde <em>peut le faire.</em></h2>
+    <ul class="gg-checks" id="checks">
+      <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8 14.5l4 4 8-9"/></svg>Pas besoin d’abonnés.</li>
+      <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8 14.5l4 4 8-9"/></svg>Avec ou sans ton visage.</li>
+      <li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8 14.5l4 4 8-9"/></svg>Payée chaque semaine, sur PayPal.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="comment" class="gg-sec">
+  <div class="wrap gg-c">
+    <h2 class="gg-h2" data-r>Comment ça marche</h2>
+    <ol class="gg-how" id="how">
+      <li><span class="gg-n">1</span><div><b>Tu t’inscris, on t’envoie ton kit.</b><small>Les carrousels déjà faits, avec la légende et l’heure. Ou des idées, si tu te filmes.</small></div><span class="gg-ic gg-mini"><img src="assets/gagner/w5.webp" alt="" loading="lazy"><img src="assets/gagner/k1.webp" alt="" loading="lazy"></span></li>
+      <li><span class="gg-n">2</span><div><b>Tu postes, et tu nous mets le lien.</b><small>Sur TikTok. Après chaque post, le lien va dans le formulaire.</small></div><span class="gg-ic gg-logos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.8 2.3 4.6 5 4.9"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></span></li>
+      <li><span class="gg-n">3</span><div><b>Chaque semaine, on te paie.</b><small>Sur PayPal, 1&nbsp;€ les 1&nbsp;000 vues.</small></div><span class="gg-ic"><img src="assets/gagner/piece-420.webp" alt="" loading="lazy"></span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="gg-fin" id="fin">
+  <div class="wrap gg-c">
+    <img class="gg-fete" src="assets/gagner/fete.webp" width="535" height="900" alt="La loutre de Ouf fait la fête" loading="lazy" data-r>
+    <h2 class="gg-h1 gg-h1s" data-r>On commence&nbsp;?</h2>
+    <form class="gg-form" id="participe" data-r novalidate>
+      <label for="gp-tiktok">Ton pseudo TikTok</label>
+      <input id="gp-tiktok" placeholder="@tonpseudo" autocomplete="off" autocapitalize="off" required>
+      <label for="gp-insta">Ton pseudo Insta <small>(si tu en as un)</small></label>
+      <input id="gp-insta" placeholder="@tonpseudo" autocomplete="off" autocapitalize="off">
+      <label for="gp-abonnes">Combien d’abonnés sur TikTok&nbsp;?</label>
+      <input id="gp-abonnes" inputmode="numeric" placeholder="Même 0, c’est bon" autocomplete="off" required>
+      <label for="gp-paypal">Ton e-mail PayPal <small>(pour te payer)</small></label>
+      <input id="gp-paypal" type="email" inputmode="email" placeholder="toi@exemple.fr" autocomplete="email" autocapitalize="off" required>
+      <button class="essayer-b gg-go">Je participe</button>
+      <p class="gg-err" id="gp-err" role="alert" hidden></p>
+    </form>
+    <div class="gg-merci" id="gp-merci" hidden><h3>C’est noté&nbsp;!</h3><p>On t’écrit sur TikTok.</p></div>
+    <p class="gg-alt" data-r><a href="poste/">Déjà posté&nbsp;? Mets ton lien</a> · <a href="https://www.tiktok.com/@helloufapp">écris-nous sur TikTok</a> · <a href="index.html">c’est quoi Ouf&nbsp;?</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-g">
+      <div class="foot-b">
+        <img src="assets/img/logo-ouf-160.webp" width="160" height="91" alt="Ouf">
+        <p>Le compteur de calories qui pense aussi à ton ventre. Sur iPhone, bientôt sur Android.</p>
+        <div class="socials"><a href="https://www.instagram.com/helloufapp/" aria-label="Ouf sur Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@helloufapp" aria-label="Ouf sur TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg></a></div>
+      </div>
+      <div><h3>L’app</h3><ul><li><a href="index.html#comment">Comment ça marche</a></li><li><a href="index.html#fonctions">Fonctionnalités</a></li><li><a href="index.html#questions">Questions</a></li></ul></div>
+      <div><h3>Outils</h3><ul><li><a href="aliments.html">Les 80 aliments</a></li><li><a href="calculateurs.html">Calculateurs</a></li></ul></div>
+      <div><h3>Aide</h3><ul><li><a href="aide.html">Centre d’aide</a></li><li><a href="aide.html#ecrire">Nous écrire</a></li><li><a href="https://apps.apple.com/account/subscriptions">Mon abonnement</a></li></ul></div>
+      <div><h3>Légal</h3><ul><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="suppression.html">Supprimer mes données</a></li></ul></div>
+    </div>
+    <div class="foot-end"><span>© 2026 Ouf</span><span>Des estimations, pas un avis médical.</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js?v=1214h" defer></script>
+<script src="assets/js/v6.js?v=1214h" defer></script>
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const anim = !calme && !!Element.prototype.animate;
+  const fr = n => Math.round(n).toLocaleString('fr-FR').replace(/[   ]/g, ' ');
+  const doux = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const sort = t => 1 - Math.pow(1 - t, 3);
+  const gain = v => Math.floor(v / 1000) + (v >= 1e5 ? 20 : 0) + (v >= 5e5 ? 50 : 0) + (v >= 1e6 ? 100 : 0);
+  const vu = (el, fn, th = .3) => { const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { o.disconnect(); fn(); } }), { threshold: th }); o.observe(el); };
+  const anime = (d, f, ease, fin) => { const t0 = performance.now(); let stop = false; const pas = n => { if (stop) return; const t = Math.min(1, (n - t0) / d); f(ease(t)); t < 1 ? requestAnimationFrame(pas) : fin && fin(); }; requestAnimationFrame(pas); return () => { stop = true; }; };
+  const pret = im => im.complete && im.naturalWidth ? Promise.resolve() : (im.loading = 'eager', im.decode().catch(() => {}));
+
+  // apparitions (le haut de page arrive tout de suite, en douceur)
+  $$('.gg-hero [data-r]').forEach((e, i) => { e.style.transitionDelay = (180 + i * 120) + 'ms'; setTimeout(() => e.classList.add('in'), 40); });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+  $$('.gg [data-r]:not(.gg-hero [data-r])').forEach(e => io.observe(e));
+
+  // la loutre cligne des yeux (elle ne saute jamais)
+  $$('.gg-yeux').forEach(y => { const c = () => { y.style.opacity = 1; setTimeout(() => y.style.opacity = 0, 140); setTimeout(c, 2400 + Math.random() * 3600); }; setTimeout(c, 2600); });
+
+  // le tas de pièces : chaque pièce tombe doucement, en tournant, et se pose sur le tas
+  const tas = $('#tas'), scene = $('#scene');
+  const PLACES = [[51.75, 81.5], [61.75, 81.5], [71.75, 81.5], [81.75, 81.5], [56.75, 70], [66.75, 70], [76.75, 70], [61.75, 58.5], [71.75, 58.5], [66.75, 47]];
+  const ROT = [-8, 6, -4, 9, 5, -7, 3, -5, 8, -3];
+  const pieces = PLACES.map(([x, y], i) => {
+    const c = document.createElement('span'); c.className = 'gg-coin';
+    c.style.cssText = `left:${x}%;top:${y}%;z-index:${i < 4 ? 1 : i < 7 ? 2 : i < 9 ? 3 : 4};transform:rotate(${ROT[i]}deg);opacity:0`;
+    c.innerHTML = '<img src="assets/gagner/piece-420.webp" alt="">';
+    tas.appendChild(c); return c;
+  });
+  const tombe = i => {
+    const c = pieces[i], H = scene.clientHeight, W = scene.clientWidth;
+    const dy = -(PLACES[i][1] / 100 * H + H * .22), dx = (73 - PLACES[i][0]) / 100 * W * .5 + (Math.random() * 16 - 8);
+    const r0 = ROT[i] + (Math.random() < .5 ? -1 : 1) * (90 + Math.random() * 60);
+    c.style.opacity = 1;
+    c.animate([
+      { transform: `translate(${dx}px,${dy}px) rotate(${r0}deg)`, opacity: 0, easing: 'cubic-bezier(.45,0,.85,.55)' },
+      { transform: `translate(${dx * .9}px,${dy * .86}px) rotate(${r0 * .9}deg)`, opacity: 1, offset: .14, easing: 'cubic-bezier(.4,0,.9,.6)' },
+      { transform: `translate(0,0) rotate(${ROT[i]}deg)`, opacity: 1, offset: .76, easing: 'cubic-bezier(.2,.7,.4,1)' },
+      { transform: `translate(0,-7px) rotate(${ROT[i] * .6}deg)`, offset: .87, easing: 'cubic-bezier(.6,0,.8,.5)' },
+      { transform: `translate(0,0) rotate(${ROT[i]}deg)`, opacity: 1 }
+    ], { duration: 1250, fill: 'both' });
+    c.firstChild.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(.22)' }, { transform: 'scaleX(1)' }, { transform: 'scaleX(.3)' }, { transform: 'scaleX(1)' }], { duration: 950, easing: 'ease-in-out' });
+  };
+
+  // compteur du haut : 0 -> 1 000 000 vues, 0 -> 1 000 €
+  const cv = $('#cv'), ce = $('#ce');
+  const fini = () => { cv.textContent = fr(1e6); ce.textContent = fr(1000) + ' €'; };
+  if (!anim) { fini(); pieces.forEach(c => c.style.opacity = 1); }
+  else {
+    const part = () => setTimeout(() => {
+      let n = 0;
+      anime(4200, t => {
+        const v = 1e6 * t, e = v / 1000;
+        cv.textContent = fr(v); ce.textContent = fr(e) + ' €';
+        while (n < 10 && e >= n * 100 + 30) tombe(n++);
+      }, doux, () => {
+        fini(); ce.classList.add('pop'); setTimeout(() => ce.classList.remove('pop'), 560);
+        const reflet = () => { const c = pieces[9 - Math.floor(Math.random() * 3)]; c.classList.remove('brille'); void c.offsetWidth; c.classList.add('brille'); setTimeout(reflet, 4200 + Math.random() * 3000); };
+        setTimeout(reflet, 1800);
+      });
+    }, 1100);
+    Promise.all($$('#scene img').map(pret)).then(() => {
+      if (document.hidden) document.addEventListener('visibilitychange', function v() { if (!document.hidden) { document.removeEventListener('visibilitychange', v); part(); } }); else part();
+    });
+  }
+
+  // les deux façons de gagner
+  const sw = $('.gg-sw'), onglets = $$('.gg-sw [role=tab]');
+  const choisit = i => {
+    onglets.forEach((b, k) => { const on = k === i, p = $('#' + b.getAttribute('aria-controls')); b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; p.hidden = !on; p.classList.toggle('on', on); });
+    sw.classList.toggle('r', i === 1);
+    i ? (reel.pause(), car.go()) : (car.pause(), reel.go());
+  };
+  onglets.forEach((b, i) => { b.addEventListener('click', () => choisit(i)); b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); const k = i ? 0 : 1; choisit(k); onglets[k].focus(); } }); });
+
+  // « je me filme » : la compile, une vidéo après l'autre
+  const reel = (() => {
+    const box = $('#reel'), phs = $$('.gg-ph', box), idee = $('#idee'), large = matchMedia('(min-width:900px)');
+    let cur = 0, timers = [], stops = [], actif = false, visible = false;
+    const net = () => { timers.forEach(clearTimeout); timers = []; stops.forEach(s => s()); stops = []; };
+    const place = () => phs.forEach((p, j) => {
+      let o = j - cur; if (o > 2) o -= 4; if (o < -1) o += 4;
+      p.style.setProperty('--o', o); p.style.setProperty('--a', Math.min(Math.abs(o), 2)); p.style.setProperty('--j', j);
+      p.classList.toggle('on', o === 0); p.classList.toggle('loin', Math.abs(o) > 1);
+      p.setAttribute('aria-hidden', o !== 0);
+    });
+    const remet = p => {
+      $$('.fr', p).forEach((f, k) => { f.getAnimations().forEach(a => a.cancel()); f.style.opacity = k ? 0 : 1; f.style.transform = ''; });
+      $$('.gg-card', p).forEach(c => c.classList.remove('in'));
+      const bar = $('.gg-bar i', p); bar.getAnimations().forEach(a => a.cancel()); bar.style.transform = 'scaleX(0)';
+      $('.gg-cap', p).innerHTML = '';
+      $('.gg-vu b', p).textContent = '0'; $('.gg-vu em', p).textContent = '0 €';
+    };
+    const final = p => {
+      const fs = $$('.fr', p); fs.forEach((f, k) => f.style.opacity = k === fs.length - 1 ? 1 : 0);
+      $$('.gg-card', p).forEach(c => c.classList.add('in'));
+      $('.gg-cap', p).innerHTML = '<span>' + p.dataset.cap.split(' ').map(m => `<i class="in">${m}</i>`).join(' ') + '</span>';
+      $('.gg-bar i', p).style.transform = 'scaleX(1)';
+      $('.gg-vu b', p).textContent = fr(+p.dataset.vues); $('.gg-vu em', p).textContent = fr(gain(+p.dataset.vues)) + ' €';
+    };
+    const joue = () => {
+      net(); const p = phs[cur], D = +p.dataset.d, V = +p.dataset.vues;
+      phs.forEach(q => { if (q !== p) { if (large.matches) final(q); else remet(q); } });
+      remet(p);
+      if (idee.textContent !== p.dataset.idee) { idee.classList.add('out'); timers.push(setTimeout(() => { idee.textContent = p.dataset.idee; idee.classList.remove('out'); }, 330)); }
+      Promise.all($$('img', p).map(pret)).then(() => {
+        if (!actif) return;
+        $('.gg-bar i', p).animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: D, fill: 'forwards' });
+        const fs = $$('.fr', p);
+        fs.forEach((f, k) => {
+          const at = +f.dataset.at, fin = k < fs.length - 1 ? +fs[k + 1].dataset.at : D + 900;
+          timers.push(setTimeout(() => {
+            f.animate([{ opacity: k ? 0 : 1 }, { opacity: 1 }], { duration: 320, fill: 'forwards' });
+            f.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.07)' }], { duration: fin - at + 400, fill: 'forwards', easing: 'linear' });
+            if (k) timers.push(setTimeout(() => fs.slice(0, k).forEach(g => g.style.opacity = 0), 330));
+          }, at));
+        });
+        const cap = $('.gg-cap', p), mots = p.dataset.cap.split(' ');
+        cap.innerHTML = '<span>' + mots.map(m => `<i>${m}</i>`).join(' ') + '</span>';
+        $$('i', cap).forEach((m, k) => timers.push(setTimeout(() => m.classList.add('in'), 300 + k * 230)));
+        $$('.gg-card', p).forEach(c => timers.push(setTimeout(() => c.classList.add('in'), +c.dataset.at)));
+        $$('.gg-flash', p).forEach(f => timers.push(setTimeout(() => f.animate([{ opacity: 0 }, { opacity: 1, offset: .25 }, { opacity: 0 }], { duration: 520 }), +f.dataset.at)));
+        const vb = $('.gg-vu b', p), ve = $('.gg-vu em', p);
+        stops.push(anime(D, t => { const v = V * t; vb.textContent = fr(v); ve.textContent = fr(gain(v)) + ' €'; }, sort, () => { ve.classList.add('pop'); setTimeout(() => ve.classList.remove('pop'), 520); }));
+        timers.push(setTimeout(() => { cur = (cur + 1) % phs.length; place(); timers.push(setTimeout(joue, large.matches ? 250 : 700)); }, D + 1500));
+      });
+    };
+    phs.forEach((p, j) => p.addEventListener('click', () => { if (j === cur) return; cur = j; place(); if (actif) joue(); }));
+    place();
+    if (!anim) { phs.forEach(final); return { go() {}, pause() {} }; }
+    phs.forEach(q => { if (q !== phs[cur]) (large.matches ? final : remet)(q); });
+    large.addEventListener('change', () => { if (actif) joue(); });
+    const go = () => { if (actif || !visible || $('#p-film').hidden) return; actif = true; joue(); };
+    const pause = () => { actif = false; net(); };
+    new IntersectionObserver(es => es.forEach(e => { visible = e.isIntersecting; visible ? go() : pause(); }), { threshold: .35 }).observe(box);
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { $$('img', box).forEach(im => im.loading = 'eager'); o.disconnect(); } }, { rootMargin: '700px 0px' }).observe(box);
+    return { go, pause };
+  })();
+
+  // « carrousels » : les images glissent comme sur TikTok
+  const car = (() => {
+    const ph = $('#car'), trk = $('#trk'), ims = $$('img', trk), nb = $('#nb'), dots = $$('#dots i'), N = ims.length;
+    let k = 0, tour = null, actif = false, visible = false;
+    const montre = (i, vite) => {
+      k = (i + N) % N; trk.style.transition = vite ? 'transform .9s var(--e5)' : '';
+      trk.style.transform = `translateX(${-100 * k}%)`; nb.textContent = `${k + 1}/${N}`;
+      dots.forEach((d, j) => d.classList.toggle('on', j === k));
+    };
+    const tic = () => { clearTimeout(tour); if (!actif) return; tour = setTimeout(() => { montre(k + 1, k === N - 1); tic(); }, k === N - 1 ? 2600 : k === N - 2 ? 2200 : 1700); };
+    const go = () => { if (calme || actif || !visible || $('#p-car').hidden) return; actif = true; ims.forEach(im => im.loading = 'eager'); tic(); };
+    const pause = () => { actif = false; clearTimeout(tour); };
+    // au doigt : glisser, ou toucher à gauche / à droite
+    let x0 = null, dx = 0, w = 1;
+    ph.addEventListener('pointerdown', e => { x0 = e.clientX; dx = 0; w = ph.clientWidth; trk.style.transition = 'none'; ph.setPointerCapture(e.pointerId); clearTimeout(tour); });
+    ph.addEventListener('pointermove', e => { if (x0 === null) return; dx = e.clientX - x0; trk.style.transform = `translateX(calc(${-100 * k}% + ${dx}px))`; });
+    const lache = e => {
+      if (x0 === null) return; const r = ph.getBoundingClientRect(); x0 = null;
+      if (Math.abs(dx) > w * .15) montre(k + (dx < 0 ? 1 : -1));
+      else if (Math.abs(dx) < 6) montre(k + (e.clientX - r.left > r.width / 2 ? 1 : -1));
+      else montre(k);
+      tic();
+    };
+    ph.addEventListener('pointerup', lache); ph.addEventListener('pointercancel', lache);
+    ph.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); montre(k + (e.key === 'ArrowRight' ? 1 : -1)); tic(); } });
+    new IntersectionObserver(es => es.forEach(e => { visible = e.isIntersecting; visible ? go() : pause(); }), { threshold: .35 }).observe(ph);
+    return { go, pause };
+  })();
+
+  // le mur des carrousels (ils défilent doucement)
+  const W = Array.from({ length: 21 }, (_, i) => `assets/gagner/w${i + 1}.webp`);
+  const mur = (el, L) => { el.innerHTML = [...L, ...L].map(s => `<img src="${s}" width="240" height="427" alt="" loading="lazy" decoding="async" onload="this.classList.add('ok')">`).join(''); };
+  mur($('#w1'), W.filter((_, i) => i % 2 === 0)); mur($('#w2'), W.filter((_, i) => i % 2 === 1));
+
+  // le simulateur
+  const sr = $('#sr'), se = $('#se'), sv = $('#sv'), stairs = $('#stairs'), st = $$('.st');
+  const vues = t => { let v = 1000 * Math.pow(10, 4 * t); for (const m of [1e5, 5e5, 1e6, 1e7]) if (Math.abs(v / m - 1) < .04) return m; const p = Math.pow(10, Math.floor(Math.log10(v)) - 1); return Math.round(v / p) * p; };
+  let avant = 0;
+  const maj = () => {
+    const t = sr.value / 1000, v = vues(t);
+    se.textContent = fr(gain(v)); sv.textContent = fr(v);
+    sr.style.setProperty('--f', (t * 100) + '%');
+    st.forEach(s => s.classList.toggle('on', v >= +s.dataset.v));
+    if (v >= 1e7 && avant < 1e7) { stairs.classList.remove('top'); void stairs.offsetWidth; stairs.classList.add('top'); }
+    avant = v;
+  };
+  let demo = true;
+  sr.addEventListener('input', () => { demo = false; maj(); });
+  maj();
+  vu(stairs, () => {
+    if (calme) { sr.value = 750; maj(); return; }
+    setTimeout(() => anime(2800, t => { if (!demo) return; sr.value = Math.round(750 * t); maj(); }, sort), 350);
+  }, .45);
+
+  // tout le monde peut le faire
+  const ch = $$('#checks li');
+  vu($('#checks'), () => ch.forEach((li, i) => setTimeout(() => li.classList.add('in'), calme ? 0 : i * 420)), .5);
+
+  // comment ça marche
+  const how = $('#how'), hl = $$('#how li');
+  vu(how, () => { how.classList.add('in'); hl.forEach((li, i) => setTimeout(() => li.classList.add('in'), calme ? 0 : i * 380)); }, .3);
+})();
+</script>
+<script src="kit/formulaires.js?v=1217"></script>
+<script>
+(function(){
+  var f=document.getElementById('participe'); if(!f) return;
+  var e=document.getElementById('gp-err'), m=document.getElementById('gp-merci');
+  function err(t,el){e.textContent=t;e.hidden=false;if(el)el.focus()}
+  f.addEventListener('submit',function(ev){ev.preventDefault();e.hidden=true;
+    var tk=OufForms.pseudo(f['gp-tiktok'].value), igv=f['gp-insta'].value.trim(), ig=igv?OufForms.pseudo(igv.replace(/instagram\.com\//i,'')):'', ab=f['gp-abonnes'].value.trim(), pp=f['gp-paypal'].value.trim();
+    if(!tk) return err('Mets ton pseudo TikTok',f['gp-tiktok']);
+    if(!ab) return err('Mets ton nombre d’abonnés',f['gp-abonnes']);
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(pp)) return err('Vérifie ton e-mail PayPal',f['gp-paypal']);
+    var b=f.querySelector('button');b.disabled=true;b.textContent='…';
+    try{localStorage.setItem('ouf-pseudo',tk)}catch(x){}
+    OufForms.envoyer('participe',{tiktok:tk,insta:ig,abonnes:ab,paypal:pp}).then(function(){f.hidden=true;m.hidden=false},function(){b.disabled=false;b.textContent='Je participe';err('Pas de réseau, réessaie')});
+  });
+})();
+</script>
+</body>
+</html>
