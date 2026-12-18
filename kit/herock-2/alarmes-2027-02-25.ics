@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270225T225000
+DTEND:20270225T230000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/1/\n\nLégende :\nLequel tu prends ce midi ? L’appli c’est Ouf #pe
+ rdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (
+ @manon.choisit). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T100500
+DTEND:20270226T101500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/2/\n\nLégende :\nLe plus léger ce soir ? L’appli c’est Ouf #perd
+ redupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@m
+ anon.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T124500
+DTEND:20270226T125500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/3/\n\nLégende :\nPetit-déj : lequel tu choisis ? L’appli c’est O
+ uf #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le comp
+ te 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270226T181500
+DTEND:20270226T182500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/4/\n\nLégende :\nLe petit-déj le plus léger ? L’appli c’est Ouf
+  #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte
+  2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T094500
+DTEND:20270227T095500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/5/\n\nLégende :\nQuel wrap tu prends ? L’appli c’est Ouf #perdred
+ upoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@mano
+ n.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba » 
+ de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T132500
+DTEND:20270227T133500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/6/\n\nLégende :\nRepas froid : lequel choisir ? L’appli c’est Ouf
+  #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte
+  2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270227T181000
+DTEND:20270227T182000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/7/\n\nLégende :\nQuel bol tu prends ? L’appli c’est Ouf #perdredu
+ poids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@manon
+ .choisit). Un conseil : ajoute un son tendance (par exemple « Habiba » d
+ e Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270228T094000
+DTEND:20270228T095000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/8/\n\nLégende :\nPoulet ou bœuf ? L’appli c’est Ouf #perdredupoi
+ ds #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@manon.ch
+ oisit). Un conseil : ajoute un son tendance (par exemple « Habiba » de T
+ héodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270228T132000
+DTEND:20270228T133000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/9/\n\nLégende :\nPlats d’Asie : lequel choisir ? L’appli c’est 
+ Ouf #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le com
+ pte 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270228T175000
+DTEND:20270228T180000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/10/\n\nLégende :\nPoisson ou viande ? L’appli c’est Ouf #perdredu
+ poids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@manon
+ .choisit). Un conseil : ajoute un son tendance (par exemple « Habiba » d
+ e Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270301T093500
+DTEND:20270301T094500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/11/\n\nLégende :\nCe soir\, lequel tu prends ? L’appli c’est Ouf 
+ #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 
+ 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270301T130000
+DTEND:20270301T131000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/12/\n\nLégende :\nLe plus léger ce midi ? L’appli c’est Ouf #per
+ dredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@
+ manon.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba
+  » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270301T183000
+DTEND:20270301T184000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/13/\n\nLégende :\nAvec un œuf : lequel ? L’appli c’est Ouf #perd
+ redupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@m
+ anon.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T100000
+DTEND:20270302T101000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/14/\n\nLégende :\nSucré ou salé : lequel ? L’appli c’est Ouf #p
+ erdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 
+ (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T125500
+DTEND:20270302T130500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/15/\n\nLégende :\nChaud ou froid ? L’appli c’est Ouf #perdredupoi
+ ds #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@manon.ch
+ oisit). Un conseil : ajoute un son tendance (par exemple « Habiba » de T
+ héodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270302T182500
+DTEND:20270302T183500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/16/\n\nLégende :\nÀ emporter : lequel choisir ? L’appli c’est Ou
+ f #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compt
+ e 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T095500
+DTEND:20270303T100500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/17/\n\nLégende :\nSans viande : lequel choisir ? L’appli c’est Ou
+ f #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compt
+ e 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T125000
+DTEND:20270303T130000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/18/\n\nLégende :\nPlat du soir : lequel choisir ? L’appli c’est O
+ uf #perdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le comp
+ te 2 (@manon.choisit). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270303T180500
+DTEND:20270303T181500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/19/\n\nLégende :\nGrosse faim ce midi ? L’appli c’est Ouf #perdre
+ dupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@man
+ on.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba »
+  de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270304T095000
+DTEND:20270304T100000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/20/\n\nLégende :\nWrap ou bol ce soir ? L’appli c’est Ouf #perdre
+ dupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (@man
+ on.choisit). Un conseil : ajoute un son tendance (par exemple « Habiba »
+  de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-herock-2-2027-02-25-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270304T131500
+DTEND:20270304T132500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/herock-2/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
+ k-2/21/\n\nLégende :\nLa finale des protéines. L’appli c’est Ouf #pe
+ rdredupoids #calories #ideerepas #ventregonflé\n\nPoste sur le compte 2 (
+ @manon.choisit). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

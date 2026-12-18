@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 1
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270117T224500
+DTEND:20270117T225500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /1/\n\nLégende :\nLes déjeuners les plus protéinés. L’appli c’est 
+ Ouf #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le co
+ mpte 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270118T094500
+DTEND:20270118T095500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /2/\n\nLégende :\nLes dîners les plus protéinés. L’appli c’est Ouf
+  #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compt
+ e 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270118T123500
+DTEND:20270118T124500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /3/\n\nLégende :\nLes petits-déj les plus protéinés. L’appli c’est
+  Ouf #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le c
+ ompte 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exem
+ ple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270118T180000
+DTEND:20270118T181000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /4/\n\nLégende :\nPlus de 35 g par assiette. L’appli c’est Ouf #ideer
+ epas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@l
+ ouise.proteines). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270119T093500
+DTEND:20270119T094500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /5/\n\nLégende :\n30 g\, moins de 400 kcal. L’appli c’est Ouf #ideere
+ pas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@lo
+ uise.proteines). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270119T131000
+DTEND:20270119T132000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /6/\n\nLégende :\nUn œuf\, combien de protéines ? L’appli c’est Ouf
+  #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compt
+ e 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270119T175000
+DTEND:20270119T180000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /7/\n\nLégende :\n3 façons de manger du poulet. L’appli c’est Ouf #i
+ deerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1
+  (@louise.proteines). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270120T092500
+DTEND:20270120T093500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /8/\n\nLégende :\nBœuf : combien de protéines ? L’appli c’est Ouf #
+ ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 
+ 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270120T130000
+DTEND:20270120T131000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /9/\n\nLégende :\nPoisson : combien de protéines ? L’appli c’est Ouf
+  #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compt
+ e 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270120T174000
+DTEND:20270120T175000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /10/\n\nLégende :\nLe plus de protéines par calorie. L’appli c’est O
+ uf #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le com
+ pte 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exempl
+ e « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270121T091500
+DTEND:20270121T092500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /11/\n\nLégende :\nLe wrap le plus protéiné. L’appli c’est Ouf #ide
+ erepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (
+ @louise.proteines). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270121T125000
+DTEND:20270121T130000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /12/\n\nLégende :\nMes 3 bols\, côté protéines. L’appli c’est Ouf 
+ #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte
+  1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270121T181500
+DTEND:20270121T182500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /13/\n\nLégende :\nProtéines à emporter au bureau. L’appli c’est Ou
+ f #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le comp
+ te 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270122T095000
+DTEND:20270122T100000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /14/\n\nLégende :\nDes protéines sans réchauffer. L’appli c’est Ouf
+  #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compt
+ e 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270122T124000
+DTEND:20270122T125000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /15/\n\nLégende :\n110 g dans la journée. L’appli c’est Ouf #ideerep
+ as #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@lou
+ ise.proteines). Un conseil : ajoute un son tendance (par exemple « Habiba
+  » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270122T180500
+DTEND:20270122T181500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /16/\n\nLégende :\n101 g en 3 repas. L’appli c’est Ouf #ideerepas #pr
+ oteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@louise.pr
+ oteines). Un conseil : ajoute un son tendance (par exemple « Habiba » de
+  Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270123T094000
+DTEND:20270123T095000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /17/\n\nLégende :\nPlats d’Asie\, côté protéines. L’appli c’est 
+ Ouf #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste sur le co
+ mpte 1 (@louise.proteines). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270123T123000
+DTEND:20270123T124000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /18/\n\nLégende :\nLes 3 moins protéinées. L’appli c’est Ouf #ideer
+ epas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@l
+ ouise.proteines). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270123T175500
+DTEND:20270123T180500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /19/\n\nLégende :\nMon top 3 des protéines. L’appli c’est Ouf #ideer
+ epas #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@l
+ ouise.proteines). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T093000
+DTEND:20270124T094000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /20/\n\nLégende :\nMêmes calories\, pas mêmes protéines. L’appli c
+ ’est Ouf #ideerepas #proteines #ventregonflé #perdredupoids\n\nPoste su
+ r le compte 1 (@louise.proteines). Un conseil : ajoute un son tendance (pa
+ r exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2027-01-17-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270124T130500
+DTEND:20270124T131500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/watch/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ /21/\n\nLégende :\n400 kcal\, 22 ou 39 g ? L’appli c’est Ouf #ideerep
+ as #proteines #ventregonflé #perdredupoids\n\nPoste sur le compte 1 (@lou
+ ise.proteines). Un conseil : ajoute un son tendance (par exemple « Habiba
+  » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 3
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270204T225500
+DTEND:20270204T230500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/1/\n\nLégende :\nFéculents : vrai ou faux ? L’appli c’est Ouf #ba
+ llonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le comp
+ te 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T101500
+DTEND:20270205T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/2/\n\nLégende :\n3 erreurs à l’apéro. L’appli c’est Ouf #ballo
+ nnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 
+ 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T130000
+DTEND:20270205T131000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/3/\n\nLégende :\nLe mémo des boissons. L’appli c’est Ouf #ballonn
+ ement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 
+ (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270205T183500
+DTEND:20270205T184500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/4/\n\nLégende :\nLégumes : vrai ou faux ? L’appli c’est Ouf #ball
+ onnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte
+  3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T100000
+DTEND:20270206T101000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/5/\n\nLégende :\n3 erreurs au brunch. L’appli c’est Ouf #ballonnem
+ ent #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 (@
+ lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T134500
+DTEND:20270206T135500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/6/\n\nLégende :\nLe mémo des féculents. L’appli c’est Ouf #ballo
+ nnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 
+ 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270206T182000
+DTEND:20270206T183000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/7/\n\nLégende :\nApéro : vrai ou faux ? L’appli c’est Ouf #ballon
+ nement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3
+  (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T100000
+DTEND:20270207T101000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/8/\n\nLégende :\n3 erreurs au dîner. L’appli c’est Ouf #ballonnem
+ ent #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 (@
+ lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T133000
+DTEND:20270207T134000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/9/\n\nLégende :\nLe mémo des légumes. L’appli c’est Ouf #ballonn
+ ement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 
+ (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270207T180500
+DTEND:20270207T181500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/10/\n\nLégende :\nBulles\, fruits : vrai ou faux ? L’appli c’est O
+ uf #ballonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur l
+ e compte 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par ex
+ emple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T094500
+DTEND:20270208T095500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/11/\n\nLégende :\n3 erreurs le midi. L’appli c’est Ouf #ballonneme
+ nt #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 (@l
+ esfichesdanais). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T131500
+DTEND:20270208T132500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/12/\n\nLégende :\nLe mémo de l’apéro. L’appli c’est Ouf #ballo
+ nnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 
+ 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270208T185000
+DTEND:20270208T190000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/13/\n\nLégende :\nProtéines : vrai ou faux ? L’appli c’est Ouf #b
+ allonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le com
+ pte 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T101500
+DTEND:20270209T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/14/\n\nLégende :\n3 erreurs dans ta salade. L’appli c’est Ouf #bal
+ lonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compt
+ e 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T131500
+DTEND:20270209T132500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/15/\n\nLégende :\nLe mémo des protéines. L’appli c’est Ouf #ball
+ onnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte
+  3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270209T183500
+DTEND:20270209T184500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/16/\n\nLégende :\nTon frigo : vrai ou faux ? L’appli c’est Ouf #ba
+ llonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le comp
+ te 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T101500
+DTEND:20270210T102500
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/17/\n\nLégende :\n3 erreurs côté légumes. L’appli c’est Ouf #ba
+ llonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le comp
+ te 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T130000
+DTEND:20270210T131000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/18/\n\nLégende :\nLe mémo du salé. L’appli c’est Ouf #ballonneme
+ nt #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 (@l
+ esfichesdanais). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270210T182000
+DTEND:20270210T183000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/19/\n\nLégende :\n3 surprises : vrai ou faux ? L’appli c’est Ouf #
+ ballonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le co
+ mpte 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exempl
+ e « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270211T100000
+DTEND:20270211T101000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/20/\n\nLégende :\n3 erreurs dans ton caddie. L’appli c’est Ouf #ba
+ llonnement #perdredupoids #astucesante #ventregonflé\n\nPoste sur le comp
+ te 3 (@lesfichesdanais). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-3-2027-02-04-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270211T133000
+DTEND:20270211T134000
+SUMMARY:Ouf · compte 3 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-3/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -3/21/\n\nLégende :\nLe mémo du frais. L’appli c’est Ouf #ballonneme
+ nt #perdredupoids #astucesante #ventregonflé\n\nPoste sur le compte 3 (@l
+ esfichesdanais). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

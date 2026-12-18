@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270109T225000
+DTEND:20270109T230000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/1/\n\nLégende :\nTes courses pour 3 dîners. L’appli c’est Ouf #li
+ stedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270110T100500
+DTEND:20270110T101500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/2/\n\nLégende :\nTes courses pour le bureau. L’appli c’est Ouf #li
+ stedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270110T124500
+DTEND:20270110T125500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/3/\n\nLégende :\nTes courses pour le matin. L’appli c’est Ouf #lis
+ tedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compt
+ e 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exempl
+ e « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270110T181500
+DTEND:20270110T182500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/4/\n\nLégende :\nLa liste pour 3 plats. L’appli c’est Ouf #listede
+ courses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 2 
+ (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270111T094500
+DTEND:20270111T095500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/5/\n\nLégende :\nDu poulet pour 3 repas. L’appli c’est Ouf #listed
+ ecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 2
+  (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270111T132500
+DTEND:20270111T133500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/6/\n\nLégende :\nLes courses du week-end. L’appli c’est Ouf #liste
+ decourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 
+ 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270111T181000
+DTEND:20270111T182000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/7/\n\nLégende :\nLa liste sans viande. L’appli c’est Ouf #listedec
+ ourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 2 (
+ @lescoursesderomane). Un conseil : ajoute un son tendance (par exemple « 
+ Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270112T094000
+DTEND:20270112T095000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/8/\n\nLégende :\nUne boîte d’œufs\, 3 repas. L’appli c’est Ouf
+  #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le 
+ compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par e
+ xemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270112T132000
+DTEND:20270112T133000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/9/\n\nLégende :\nLa liste pour 3 wraps. L’appli c’est Ouf #listede
+ courses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte 2 
+ (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270112T175000
+DTEND:20270112T180000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/10/\n\nLégende :\nLa liste pour 3 salades. L’appli c’est Ouf #list
+ edecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte
+  2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270113T093500
+DTEND:20270113T094500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/11/\n\nLégende :\n3 dîners chauds\, la liste. L’appli c’est Ouf #
+ listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le co
+ mpte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exe
+ mple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270113T130000
+DTEND:20270113T131000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/12/\n\nLégende :\nRayon poisson : 3 repas. L’appli c’est Ouf #list
+ edecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le compte
+  2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270113T183000
+DTEND:20270113T184000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/13/\n\nLégende :\nRayon boucherie : 3 repas. L’appli c’est Ouf #li
+ stedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270114T100000
+DTEND:20270114T101000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/14/\n\nLégende :\nPetit-déj sucré\, la liste. L’appli c’est Ouf 
+ #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le c
+ ompte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par ex
+ emple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270114T125500
+DTEND:20270114T130500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/15/\n\nLégende :\nTes dîners de lundi à mercredi. L’appli c’est 
+ Ouf #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur 
+ le compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (pa
+ r exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270114T182500
+DTEND:20270114T183500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/16/\n\nLégende :\nTes dîners de jeudi à samedi. L’appli c’est Ou
+ f #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le
+  compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par 
+ exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270115T095500
+DTEND:20270115T100500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/17/\n\nLégende :\n3 midis chauds\, la liste. L’appli c’est Ouf #li
+ stedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le comp
+ te 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270115T125000
+DTEND:20270115T130000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/18/\n\nLégende :\nCourses protéinées : 3 repas. L’appli c’est Ou
+ f #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le
+  compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par 
+ exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270115T180500
+DTEND:20270115T181500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/19/\n\nLégende :\nMoins de 350 kcal\, la liste. L’appli c’est Ouf 
+ #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le c
+ ompte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par ex
+ emple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270116T095000
+DTEND:20270116T100000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/20/\n\nLégende :\nLes courses pour une journée. L’appli c’est Ouf
+  #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste sur le 
+ compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance (par e
+ xemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-watch-2-2027-01-09-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270116T131500
+DTEND:20270116T132500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/watch-2/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
+ -2/21/\n\nLégende :\nUne autre journée\, une autre liste. L’appli c’
+ est Ouf #listedecourses #ventregonflé #perdredupoids #ideerepas\n\nPoste 
+ sur le compte 2 (@lescoursesderomane). Un conseil : ajoute un son tendance
+  (par exemple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
