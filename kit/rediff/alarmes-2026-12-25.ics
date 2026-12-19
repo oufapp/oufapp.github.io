@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 1
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T033000
+DTEND:20261225T034000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/1/\n\nLégende :\nMes dîners de la semaine. L’appli c’est Ouf #vent
+ regonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compt
+ e 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T091000
+DTEND:20261225T092000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/2/\n\nLégende :\nMes midis de la semaine. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 
+ 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T124500
+DTEND:20261225T125500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/3/\n\nLégende :\nMes petits-déj de la semaine. L’appli c’est Ouf #
+ ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le c
+ ompte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exempl
+ e « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261225T181000
+DTEND:20261225T182000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/4/\n\nLégende :\nMon meal prep du dimanche. L’appli c’est Ouf #vent
+ regonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compt
+ e 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261226T094500
+DTEND:20261226T095500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/5/\n\nLégende :\nCinq dîners sous 400 kcal. L’appli c’est Ouf #ven
+ tregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le comp
+ te 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261226T123500
+DTEND:20261226T124500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/6/\n\nLégende :\nMa semaine protéinée. L’appli c’est Ouf #ventreg
+ onflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 1
+  (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261226T180000
+DTEND:20261226T181000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/7/\n\nLégende :\nLes dîners de mon mec. L’appli c’est Ouf #ventreg
+ onflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 1
+  (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple « Ha
+ biba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261227T093500
+DTEND:20261227T094500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/8/\n\nLégende :\nMes midis au bureau. L’appli c’est Ouf #ventregonf
+ lé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 1 (@
+ lemenudemargot). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261227T131000
+DTEND:20261227T132000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/9/\n\nLégende :\nFlemme de cuisiner\, mes dîners. L’appli c’est Ou
+ f #ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur l
+ e compte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exe
+ mple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261227T175000
+DTEND:20261227T180000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/10/\n\nLégende :\nCinq soirs\, cinq pays. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 
+ 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261228T092500
+DTEND:20261228T093500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/11/\n\nLégende :\nMa semaine sans viande. L’appli c’est Ouf #ventre
+ gonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 
+ 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261228T130000
+DTEND:20261228T131000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/12/\n\nLégende :\nLes dîners de la famille. L’appli c’est Ouf #ven
+ tregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le comp
+ te 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261228T174000
+DTEND:20261228T175000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/13/\n\nLégende :\nDu poulet toute la semaine. L’appli c’est Ouf #ve
+ ntregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le com
+ pte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261229T091500
+DTEND:20261229T092500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/14/\n\nLégende :\nMes dîners quand il fait froid. L’appli c’est Ou
+ f #ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur l
+ e compte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exe
+ mple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261229T125000
+DTEND:20261229T130000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/15/\n\nLégende :\nMes dîners avant les fêtes. L’appli c’est Ouf #
+ ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le c
+ ompte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exempl
+ e « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261229T181500
+DTEND:20261229T182500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/16/\n\nLégende :\nMa semaine de wraps\, de bols. L’appli c’est Ouf 
+ #ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le 
+ compte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemp
+ le « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261230T095000
+DTEND:20261230T100000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/17/\n\nLégende :\nUne semaine avec des œufs. L’appli c’est Ouf #ve
+ ntregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le com
+ pte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple 
+ « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261230T124000
+DTEND:20261230T125000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/18/\n\nLégende :\nCinq midis sous 420 kcal. L’appli c’est Ouf #vent
+ regonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compt
+ e 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261230T180500
+DTEND:20261230T181500
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/19/\n\nLégende :\nCinq repas sous 350 kcal. L’appli c’est Ouf #vent
+ regonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compt
+ e 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exemple «
+  Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261231T094000
+DTEND:20261231T095000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/20/\n\nLégende :\nUne semaine pleine de légumes. L’appli c’est Ouf
+  #ventregonflé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le
+  compte 1 (@lemenudemargot). Un conseil : ajoute un son tendance (par exem
+ ple « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2026-12-25-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20261231T123000
+DTEND:20261231T124000
+SUMMARY:Ouf · compte 1 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f/21/\n\nLégende :\nMa semaine de sport. L’appli c’est Ouf #ventregon
+ flé #perdredupoids #ideerepas #menudelasemaine\n\nPoste sur le compte 1 (
+ @lemenudemargot). Un conseil : ajoute un son tendance (par exemple « Habi
+ ba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

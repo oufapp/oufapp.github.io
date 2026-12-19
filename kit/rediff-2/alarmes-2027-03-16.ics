@@ -1,0 +1,406 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ouf//Kit//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ouf · compte 2
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p1@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270316T033500
+DTEND:20270316T034500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/1/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/1/\n\nLégende :\nDevine les calories\, petits-déj. L’appli c’est
+  Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 
+ 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p2@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270316T092500
+DTEND:20270316T093500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/2/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/2/\n\nLégende :\nDevine les calories\, mes midis. L’appli c’est O
+ uf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 
+ (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p3@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270316T130500
+DTEND:20270316T131500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/3/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/3/\n\nLégende :\nDevine les protéines\, mes dîners. L’appli c’e
+ st Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compt
+ e 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p4@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270316T182000
+DTEND:20270316T183000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/4/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/4/\n\nLégende :\nTrois wraps\, devine les calories. L’appli c’est
+  Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 
+ 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p5@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270317T100500
+DTEND:20270317T101500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/5/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/5/\n\nLégende :\nDevine les calories\, mes dîners. L’appli c’est
+  Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 
+ 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p6@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270317T124500
+DTEND:20270317T125500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/6/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/6/\n\nLégende :\nDevine les protéines\, mes midis. L’appli c’est
+  Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 
+ 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p7@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270317T181500
+DTEND:20270317T182500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/7/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/7/\n\nLégende :\nTrois salades\, devine les calories. L’appli c’e
+ st Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compt
+ e 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p8@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270318T094500
+DTEND:20270318T095500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/8/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/8/\n\nLégende :\nÇa a l’air lourd\, devine. L’appli c’est Ouf 
+ #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@c
+ hloe.devine). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p9@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270318T132500
+DTEND:20270318T133500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/9/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/9/\n\nLégende :\nDevine les protéines\, petits-déj. L’appli c’e
+ st Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compt
+ e 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p10@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270318T181000
+DTEND:20270318T182000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/10/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/10/\n\nLégende :\nTrois bols\, devine les calories. L’appli c’est
+  Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 
+ 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Hab
+ iba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p11@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270319T094000
+DTEND:20270319T095000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/11/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/11/\n\nLégende :\nMatin\, midi\, soir\, devine. L’appli c’est Ouf
+  #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@
+ chloe.devine). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p12@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270319T132000
+DTEND:20270319T133000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/12/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/12/\n\nLégende :\nPoulet\, devine les protéines. L’appli c’est O
+ uf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 
+ (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « Habib
+ a » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p13@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270319T175000
+DTEND:20270319T180000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/13/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/13/\n\nLégende :\nSushis\, ramen\, bibimbap\, devine. L’appli c’e
+ st Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compt
+ e 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p14@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270320T093500
+DTEND:20270320T094500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/14/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/14/\n\nLégende :\nÇa a l’air léger\, devine. L’appli c’est Ou
+ f #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (
+ @chloe.devine). Un conseil : ajoute un son tendance (par exemple « Habiba
+  » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p15@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270320T130000
+DTEND:20270320T131000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/15/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/15/\n\nLégende :\nAvec des œufs\, devine. L’appli c’est Ouf #per
+ dredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@chloe
+ .devine). Un conseil : ajoute un son tendance (par exemple « Habiba » de
+  Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p16@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270320T183000
+DTEND:20270320T184000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/16/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/16/\n\nLégende :\nPoulet\, devine les calories. L’appli c’est Ouf
+  #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@
+ chloe.devine). Un conseil : ajoute un son tendance (par exemple « Habiba 
+ » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p17@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270321T100000
+DTEND:20270321T101000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/17/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/17/\n\nLégende :\nPetit-déj sucré\, devine les calories. L’appli 
+ c’est Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le 
+ compte 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p18@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270321T125500
+DTEND:20270321T130500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/18/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/18/\n\nLégende :\nBœuf ou poisson\, devine. L’appli c’est Ouf #p
+ erdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@chl
+ oe.devine). Un conseil : ajoute un son tendance (par exemple « Habiba » 
+ de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p19@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270321T182500
+DTEND:20270321T183500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/19/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/19/\n\nLégende :\nDîners d’hiver\, devine les calories. L’appli 
+ c’est Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le 
+ compte 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple
+  « Habiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p20@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270322T095500
+DTEND:20270322T100500
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/20/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/20/\n\nLégende :\nMidis au bureau\, devine. L’appli c’est Ouf #pe
+ rdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compte 2 (@chlo
+ e.devine). Un conseil : ajoute un son tendance (par exemple « Habiba » d
+ e Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ouf-rediff-2-2027-03-16-p21@oufapp.com
+SEQUENCE:3
+DTSTAMP:20261217T160000Z
+DTSTART:20270322T125000
+DTEND:20270322T130000
+SUMMARY:Ouf · compte 2 · Recette ventre léger
+URL:https://oufapp.com/kit/rediff-2/21/
+DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/redif
+ f-2/21/\n\nLégende :\nTrois bols\, devine les protéines. L’appli c’e
+ st Ouf #perdredupoids #calories #quiz #ventregonflé\n\nPoste sur le compt
+ e 2 (@chloe.devine). Un conseil : ajoute un son tendance (par exemple « H
+ abiba » de Théodora).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:C’est l’heure de poster
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
