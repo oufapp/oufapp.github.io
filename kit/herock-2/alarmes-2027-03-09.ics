@@ -8,8 +8,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p1@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270309T225000
-DTEND:20270309T230000
+DTSTART:20270309T025000
+DTEND:20270309T030000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/1/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -27,8 +27,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p2@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270310T100500
-DTEND:20270310T101500
+DTSTART:20270309T100500
+DTEND:20270309T101500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/2/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -46,8 +46,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p3@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270310T124500
-DTEND:20270310T125500
+DTSTART:20270309T124500
+DTEND:20270309T125500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/3/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -65,8 +65,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p4@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270310T181500
-DTEND:20270310T182500
+DTSTART:20270309T181500
+DTEND:20270309T182500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/4/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -84,8 +84,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p5@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270311T094500
-DTEND:20270311T095500
+DTSTART:20270310T094500
+DTEND:20270310T095500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/5/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -103,8 +103,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p6@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270311T132500
-DTEND:20270311T133500
+DTSTART:20270310T132500
+DTEND:20270310T133500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/6/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -122,8 +122,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p7@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270311T181000
-DTEND:20270311T182000
+DTSTART:20270310T181000
+DTEND:20270310T182000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/7/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -141,8 +141,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p8@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270312T094000
-DTEND:20270312T095000
+DTSTART:20270311T094000
+DTEND:20270311T095000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/8/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -160,8 +160,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p9@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270312T132000
-DTEND:20270312T133000
+DTSTART:20270311T132000
+DTEND:20270311T133000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/9/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -179,8 +179,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p10@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270312T175000
-DTEND:20270312T180000
+DTSTART:20270311T175000
+DTEND:20270311T180000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/10/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -198,8 +198,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p11@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270313T093500
-DTEND:20270313T094500
+DTSTART:20270312T093500
+DTEND:20270312T094500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/11/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -217,8 +217,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p12@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270313T130000
-DTEND:20270313T131000
+DTSTART:20270312T130000
+DTEND:20270312T131000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/12/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -236,8 +236,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p13@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270313T183000
-DTEND:20270313T184000
+DTSTART:20270312T183000
+DTEND:20270312T184000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/13/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -255,8 +255,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p14@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270314T100000
-DTEND:20270314T101000
+DTSTART:20270313T100000
+DTEND:20270313T101000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/14/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -274,8 +274,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p15@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270314T125500
-DTEND:20270314T130500
+DTSTART:20270313T125500
+DTEND:20270313T130500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/15/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -293,8 +293,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p16@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270314T182500
-DTEND:20270314T183500
+DTSTART:20270313T182500
+DTEND:20270313T183500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/16/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -312,8 +312,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p17@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270315T095500
-DTEND:20270315T100500
+DTSTART:20270314T095500
+DTEND:20270314T100500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/17/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -331,8 +331,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p18@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270315T125000
-DTEND:20270315T130000
+DTSTART:20270314T125000
+DTEND:20270314T130000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/18/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -350,8 +350,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p19@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270315T180500
-DTEND:20270315T181500
+DTSTART:20270314T180500
+DTEND:20270314T181500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/19/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -369,8 +369,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p20@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270316T095000
-DTEND:20270316T100000
+DTSTART:20270315T095000
+DTEND:20270315T100000
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/20/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc
@@ -388,8 +388,8 @@ BEGIN:VEVENT
 UID:ouf-herock-2-2027-03-09-p21@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20270316T131500
-DTEND:20270316T132500
+DTSTART:20270315T131500
+DTEND:20270315T132500
 SUMMARY:Ouf · compte 2 · Recette ventre léger
 URL:https://oufapp.com/kit/herock-2/21/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/heroc

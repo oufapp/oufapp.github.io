@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ouf · compte 1
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p1@oufapp.com
+UID:ouf-watch-2027-03-18-p1@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261218T224500
-DTEND:20261218T225500
+DTSTART:20270318T024500
+DTEND:20270318T025500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/1/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -24,11 +24,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p2@oufapp.com
+UID:ouf-watch-2027-03-18-p2@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261219T094500
-DTEND:20261219T095500
+DTSTART:20270318T094500
+DTEND:20270318T095500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/2/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -43,11 +43,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p3@oufapp.com
+UID:ouf-watch-2027-03-18-p3@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261219T123500
-DTEND:20261219T124500
+DTSTART:20270318T123500
+DTEND:20270318T124500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/3/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -62,11 +62,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p4@oufapp.com
+UID:ouf-watch-2027-03-18-p4@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261219T180000
-DTEND:20261219T181000
+DTSTART:20270318T180000
+DTEND:20270318T181000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/4/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -81,11 +81,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p5@oufapp.com
+UID:ouf-watch-2027-03-18-p5@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261220T093500
-DTEND:20261220T094500
+DTSTART:20270319T093500
+DTEND:20270319T094500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/5/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -100,11 +100,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p6@oufapp.com
+UID:ouf-watch-2027-03-18-p6@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261220T131000
-DTEND:20261220T132000
+DTSTART:20270319T131000
+DTEND:20270319T132000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/6/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -119,11 +119,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p7@oufapp.com
+UID:ouf-watch-2027-03-18-p7@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261220T175000
-DTEND:20261220T180000
+DTSTART:20270319T175000
+DTEND:20270319T180000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/7/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -138,11 +138,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p8@oufapp.com
+UID:ouf-watch-2027-03-18-p8@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261221T092500
-DTEND:20261221T093500
+DTSTART:20270320T092500
+DTEND:20270320T093500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/8/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -157,11 +157,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p9@oufapp.com
+UID:ouf-watch-2027-03-18-p9@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261221T130000
-DTEND:20261221T131000
+DTSTART:20270320T130000
+DTEND:20270320T131000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/9/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -176,11 +176,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p10@oufapp.com
+UID:ouf-watch-2027-03-18-p10@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261221T174000
-DTEND:20261221T175000
+DTSTART:20270320T174000
+DTEND:20270320T175000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/10/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -195,11 +195,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p11@oufapp.com
+UID:ouf-watch-2027-03-18-p11@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261222T091500
-DTEND:20261222T092500
+DTSTART:20270321T091500
+DTEND:20270321T092500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/11/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -214,11 +214,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p12@oufapp.com
+UID:ouf-watch-2027-03-18-p12@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261222T125000
-DTEND:20261222T130000
+DTSTART:20270321T125000
+DTEND:20270321T130000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/12/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -233,11 +233,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p13@oufapp.com
+UID:ouf-watch-2027-03-18-p13@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261222T181500
-DTEND:20261222T182500
+DTSTART:20270321T181500
+DTEND:20270321T182500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/13/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -252,11 +252,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p14@oufapp.com
+UID:ouf-watch-2027-03-18-p14@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261223T095000
-DTEND:20261223T100000
+DTSTART:20270322T095000
+DTEND:20270322T100000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/14/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -271,11 +271,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p15@oufapp.com
+UID:ouf-watch-2027-03-18-p15@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261223T124000
-DTEND:20261223T125000
+DTSTART:20270322T124000
+DTEND:20270322T125000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/15/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -290,11 +290,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p16@oufapp.com
+UID:ouf-watch-2027-03-18-p16@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261223T180500
-DTEND:20261223T181500
+DTSTART:20270322T180500
+DTEND:20270322T181500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/16/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -309,11 +309,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p17@oufapp.com
+UID:ouf-watch-2027-03-18-p17@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261224T094000
-DTEND:20261224T095000
+DTSTART:20270323T094000
+DTEND:20270323T095000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/17/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -328,11 +328,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p18@oufapp.com
+UID:ouf-watch-2027-03-18-p18@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261224T123000
-DTEND:20261224T124000
+DTSTART:20270323T123000
+DTEND:20270323T124000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/18/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -347,11 +347,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p19@oufapp.com
+UID:ouf-watch-2027-03-18-p19@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261224T175500
-DTEND:20261224T180500
+DTSTART:20270323T175500
+DTEND:20270323T180500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/19/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -366,11 +366,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p20@oufapp.com
+UID:ouf-watch-2027-03-18-p20@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261225T093000
-DTEND:20261225T094000
+DTSTART:20270324T093000
+DTEND:20270324T094000
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/20/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
@@ -385,11 +385,11 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ouf-watch-2026-12-18-p21@oufapp.com
+UID:ouf-watch-2027-03-18-p21@oufapp.com
 SEQUENCE:3
 DTSTAMP:20261217T160000Z
-DTSTART:20261225T130500
-DTEND:20261225T131500
+DTSTART:20270324T130500
+DTEND:20270324T131500
 SUMMARY:Ouf · compte 1 · Recette ventre léger
 URL:https://oufapp.com/kit/watch/21/
 DESCRIPTION:Touche le lien\, tout est prêt :\nhttps://oufapp.com/kit/watch
