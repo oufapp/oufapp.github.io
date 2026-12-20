@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Créatrices Ouf : tu filmes, ça fait des vues, on te paie</title>
+<meta name="description" content="Rejoins les créatrices Ouf : 1 € toutes les 1 000 vues, des bonus quand ça décolle, l'appli offerte. Même avec 0 abonné.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="assets/fonts/geist-600.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Page à part : elle ne dépend d'aucune feuille de style du site, seulement de ses polices et de son logo. */
+@font-face{font-family:Geist;src:url(assets/fonts/geist-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/fonts/geist-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/fonts/geist-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --ink:#14231B;--soft:#5F6B63;--off:#A9B1A8;--line:#E4E8E1;--sand:#F4F6F2;--accent:#3E7A57;--sage:#9DB39B;
+  --pad:20px;--ease:cubic-bezier(.22,1,.36,1);
+  --sh:0 1px 2px rgba(20,35,27,.05),0 18px 44px -18px rgba(20,35,27,.22);
+}
+@media (min-width:760px){:root{--pad:40px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Geist,ui-sans-serif,-apple-system,BlinkMacSystemFont,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+::selection{background:#DCE9DF}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:10px}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.num{font-variant-numeric:tabular-nums}
+em{font-style:normal;color:var(--accent)}
+
+/* Titres */
+h1,h2{font-weight:500;letter-spacing:-.045em;line-height:1.03;text-wrap:balance}
+h2{font-size:clamp(34px,7.4vw,60px);letter-spacing:-.04em;line-height:1.05}
+.sub{font-size:18px;color:var(--soft);max-width:46ch;text-wrap:pretty;margin-top:18px}
+.lab{font-size:15px;font-weight:500;color:var(--accent);margin-bottom:14px}
+section{padding:72px 0}
+@media (min-width:760px){section{padding:112px 0}}
+
+/* Boutons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:14px;height:66px;padding:0 10px 0 30px;border-radius:999px;background:var(--accent);color:#fff;font-size:19px;font-weight:600;letter-spacing:-.015em;white-space:nowrap;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 14px 30px -12px rgba(62,122,87,.75);transition:background .2s,transform .2s var(--ease),box-shadow .2s}
+.btn:hover{background:#34694A;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 18px 34px -12px rgba(62,122,87,.9)}
+.btn:active{transform:scale(.975)}
+/* la flèche, dans un rond blanc : c'est elle qui dit « ça se clique » */
+.btn svg{width:46px;height:46px;flex:none;padding:13px;border-radius:50%;background:#fff;color:var(--accent);transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+/* un reflet traverse le bouton toutes les 3,6 s */
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.32),transparent);transform:skewX(-18deg);animation:reflet 3.6s var(--ease) infinite;pointer-events:none}
+@keyframes reflet{0%,55%{left:-40%}100%{left:120%}}
+.btn.s{height:46px;padding:0 6px 0 20px;gap:10px;font-size:15px;box-shadow:none}
+.btn.s svg{width:34px;height:34px;padding:9px}
+.btn.n{background:var(--ink);box-shadow:none;padding:0 26px;height:56px;font-size:17px}
+.btn.n:hover{background:#26382D}
+.btn.n::after{display:none}
+.btn:disabled{opacity:.6}
+.top .btn span{display:none}
+@media (min-width:760px){.top .btn span{display:inline;margin-left:-10px}}
+
+/* Barre du haut */
+.top{position:fixed;inset:0 0 auto;z-index:40;height:64px;transition:background .3s,box-shadow .3s}
+.top.on{background:rgba(255,255,255,.86);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);box-shadow:0 1px 0 var(--line)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.top img{height:30px;width:auto}
+
+/* Apparitions : fondu et légère montée, jamais de rebond */
+.r{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
+.r.on{opacity:1;transform:none}
+
+/* ── Entrée ── */
+.hero{padding:96px 0 40px}
+.hero .wrap{display:grid;gap:8px}
+h1{font-size:clamp(38px,10.6vw,64px)}
+h1 span{display:block;overflow:hidden;white-space:nowrap;padding-bottom:.08em}
+h1 b{display:block;font-weight:500;transform:translateY(105%);animation:monte .9s var(--ease) forwards;animation-delay:calc(var(--i)*140ms + 100ms)}
+@keyframes monte{to{transform:none}}
+.entre{opacity:0;animation:entre .8s var(--ease) forwards;animation-delay:calc(var(--i)*140ms + 100ms)}
+@keyframes entre{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.lead{font-size:19px;color:var(--soft);max-width:30ch;margin-top:20px;text-wrap:pretty}
+.lead b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
+.cta small{font-size:15px;color:var(--soft)}
+
+.stage{position:relative;height:440px;margin-top:12px}
+.stage video{position:absolute;right:50%;transform:translateX(72%);bottom:0;height:100%;width:auto;max-width:none}
+.paie{position:absolute;left:0;bottom:18px;width:min(264px,72%);background:#fff;border-radius:24px;padding:18px 20px 20px;box-shadow:var(--sh),0 0 0 1px var(--line)}
+.paie .l{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:var(--soft)}
+.paie .l b{color:var(--ink);font-weight:600;font-size:15px}
+.paie .bar{height:4px;border-radius:4px;background:var(--sand);margin:10px 0 14px;overflow:hidden}
+.paie .bar u{display:block;height:100%;width:0;background:var(--accent);border-radius:4px}
+.paie .e{display:flex;align-items:flex-end;gap:6px;font-size:56px;line-height:1}
+.pl{display:inline-flex;align-items:flex-end}
+.pl img{height:1em;width:auto;margin:0 -.035em}
+.eur{font-size:.62em;font-weight:600;color:var(--sage);letter-spacing:-.04em;padding-bottom:.06em}
+.palier{position:absolute;left:0;display:flex;align-items:center;gap:10px;height:40px;padding:0 14px 0 12px;border-radius:999px;background:#fff;box-shadow:var(--sh),0 0 0 1px var(--line);font-size:14px;color:var(--soft);white-space:nowrap;opacity:0;transform:translateY(10px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.palier b{color:var(--accent);font-weight:600}
+.palier::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.palier.on{opacity:1;transform:none}
+#p1{bottom:166px}
+@media (min-width:980px){
+  .hero{padding:0;min-height:100svh;display:flex;align-items:center}
+  .hero .wrap{grid-template-columns:1.12fr .88fr;align-items:center;gap:24px;padding-top:64px}
+  h1{font-size:clamp(52px,5.6vw,72px)}
+  .lead{font-size:21px;margin-top:26px}
+  .cta{margin-top:36px}
+  .stage{height:min(740px,84svh);margin:0}
+  .stage video{right:-4%;transform:none}
+  .paie{left:-6%;bottom:12%;width:290px;padding:22px 24px 24px}
+  .paie .e{font-size:72px}
+  #p1{left:-6%;bottom:calc(12% + 194px)}
+}
+
+/* ── Trois chiffres ── */
+.faits{padding:0}
+.faits .wrap>div{display:grid;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fait{display:flex;align-items:center;gap:18px;padding:22px 0}
+.fait+.fait{border-top:1px solid var(--line)}
+.fait .g{display:flex;align-items:flex-end;min-width:104px}
+.fait .pl{font-size:52px}
+.fait .u{font-size:30px;font-weight:600;color:var(--sage);letter-spacing:-.04em;margin-left:5px;line-height:1.1}
+.fait p{font-size:17px;line-height:1.35;color:var(--soft)}
+.fait p b{display:block;color:var(--ink);font-weight:600}
+@media (min-width:860px){
+  .faits .wrap>div{grid-template-columns:repeat(3,1fr)}
+  .fait{padding:34px 0}
+  .fait+.fait{border-top:0;border-left:1px solid var(--line);padding-left:36px}
+  .fait .g{min-width:0}
+  .fait .pl{font-size:64px}
+}
+
+/* ── Comment ça marche ── */
+.pas{display:grid;gap:0;margin-top:44px}
+.pas>div{padding:26px 0;border-top:1px solid var(--line)}
+.pas .pl{font-size:76px}
+.pas b{display:block;font-size:24px;font-weight:600;letter-spacing:-.03em;line-height:1.2;margin:18px 0 8px}
+.pas p{color:var(--soft);max-width:32ch}
+@media (min-width:860px){.pas{grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px}.pas>div{padding:36px 0 0}.pas .pl{font-size:104px}.pas b{font-size:28px}}
+
+/* ── La vidéo à faire ── */
+/* la section est haute : le téléphone reste à l'écran pendant qu'on descend, et le film avance d'une étape à la fois */
+.video{padding:0;height:340vh}
+.pin{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding-top:64px}
+.video .wrap{display:grid;gap:18px}
+.video h2{font-size:clamp(27px,7vw,60px)}
+.video .sub,.video .note{display:none}
+.tel{--th:clamp(240px,calc(100svh - 400px),520px);position:relative;height:var(--th);aspect-ratio:618/1192;margin:0 auto;border-radius:calc(var(--th)*.075);padding:calc(var(--th)*.0145);background:var(--ink);box-shadow:0 40px 80px -40px rgba(20,35,27,.5)}
+.tel video{width:100%;height:100%;border-radius:calc(var(--th)*.062);background:#0E1612;object-fit:cover}
+.etapes{display:grid}
+.etape{position:relative;display:block;width:100%;text-align:left;padding:11px 0 11px 20px;border-top:1px solid var(--line);color:var(--off);transition:color .4s}
+.etape:last-child{border-bottom:1px solid var(--line)}
+.etape b{display:block;font-size:17px;font-weight:600;letter-spacing:-.025em;line-height:1.25}
+.etape span{display:block;font-size:15px;line-height:1.4;margin-top:4px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s var(--ease),opacity .4s}
+.etape::before,.etape i{content:"";position:absolute;left:0;top:11px;bottom:11px;width:3px;border-radius:3px;background:var(--line)}
+.etape i{background:var(--accent);transform-origin:top;transform:scaleY(0)}
+.etape.on{color:var(--ink)}
+.etape.on span{max-height:80px;opacity:1;color:var(--soft)}
+.etape.vu i{transform:scaleY(1)}
+.note{font-size:15px;color:var(--soft);margin-top:22px;max-width:44ch}
+@media (min-width:900px){
+  .video .wrap{grid-template-columns:1fr auto;grid-template-rows:auto auto;align-content:center;align-items:center;gap:0 80px}
+  .video .sub,.video .note{display:block}
+  .tel{--th:min(660px,calc(100svh - 130px));margin:0 40px 0 0;grid-column:2;grid-row:1/3}
+  .etapes{margin-top:36px}
+  .etape{padding:20px 0 20px 26px}
+  .etape::before,.etape i{top:20px;bottom:20px}
+  .etape b{font-size:24px}
+  .etape span{font-size:16px;margin-top:6px}
+}
+
+/* ── Les idées de vidéos ── */
+.idees{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:40px calc(var(--pad)*-1) 0;padding:0 var(--pad) 8px;scrollbar-width:none}
+.idees::-webkit-scrollbar{display:none}
+.idee{flex:none;width:min(250px,68vw);scroll-snap-align:center}
+.idee .c{position:relative;aspect-ratio:9/16;border-radius:28px;background:var(--sand);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:22px 16px;text-align:center}
+.idee .c>img.fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.idee .c>img.plat{width:86%;margin-top:6px}
+.idee .tt{position:relative;font-size:16px;font-weight:600;line-height:1.62;letter-spacing:-.01em;color:#111}
+.idee .tt span{background:#fff;padding:3px 8px;border-radius:7px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.idee .ouf{display:flex;align-items:flex-end;gap:2px;height:64px;margin-top:4px}
+.idee .ouf img{height:62%;width:auto}.idee .ouf img:last-child{height:100%}
+.idee b{display:block;font-size:20px;font-weight:600;letter-spacing:-.025em;margin-top:14px}
+.idee small{font-size:15px;color:var(--soft)}
+@media (min-width:1000px){.idees{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;overflow:visible;margin:64px 0 0;padding:0}.idee{width:auto}.idee .tt{font-size:17px}}
+
+/* ── Le calcul ── */
+.calc{padding:0}
+.calc .bloc{background:var(--ink);color:#fff;border-radius:32px;padding:44px 24px 36px}
+.calc h2 em{color:var(--sage)}
+.calc .sub{color:rgba(255,255,255,.62)}
+.calc .res{margin-top:36px;background:#fff;color:var(--ink);border-radius:24px;padding:24px 22px 20px}
+.calc .v{font-size:15px;color:var(--soft)}
+.calc .v b{color:var(--ink);font-weight:600;font-size:22px;letter-spacing:-.02em;margin-right:6px}
+.calc .e{display:flex;align-items:flex-end;gap:10px;font-size:76px;line-height:1;margin:12px 0 10px;min-height:1em}
+.calc .plus{height:26px;margin-bottom:14px;font-size:16px;color:var(--soft);opacity:0;transition:opacity .3s}
+.calc .plus.on{opacity:1}
+.calc .plus b{color:var(--accent);font-weight:600}
+.piste{position:relative;height:44px}
+.piste input{position:absolute;inset:0;width:100%;height:44px;margin:0;-webkit-appearance:none;appearance:none;background:none;cursor:grab}
+.piste input::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(to right,var(--accent) var(--p,33%),var(--line) var(--p,33%))}
+.piste input::-moz-range-track{height:6px;border-radius:6px;background:var(--line)}
+.piste input::-moz-range-progress{height:6px;border-radius:6px;background:var(--accent)}
+.piste input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:var(--ink);border:4px solid #fff;box-shadow:0 2px 10px rgba(20,35,27,.3);transition:transform .2s var(--ease)}
+.piste input::-moz-range-thumb{width:22px;height:22px;border:4px solid #fff;border-radius:50%;background:var(--ink);box-shadow:0 2px 10px rgba(20,35,27,.3)}
+.piste input:active{cursor:grabbing}
+.piste input:active::-webkit-slider-thumb{transform:scale(1.12)}
+.bornes{display:flex;justify-content:space-between;font-size:14px;color:var(--off);margin-top:2px}
+.calc .petit{font-size:14px;color:rgba(255,255,255,.5);margin-top:22px;max-width:44ch}
+@media (min-width:900px){
+  .calc .bloc{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;padding:80px 72px;border-radius:40px}
+  .calc .res{margin:0;padding:36px 36px 28px;border-radius:28px}
+  .calc .e{font-size:104px}
+}
+
+/* ── Les paliers ── */
+.paliers{display:grid;grid-template-columns:1fr 1fr;margin-top:44px;border-top:1px solid var(--line)}
+.paliers>div{padding:22px 0;border-bottom:1px solid var(--line)}
+.paliers>div:nth-child(odd){border-right:1px solid var(--line)}
+.paliers>div:nth-child(even){padding-left:20px}
+.paliers .g{display:flex;align-items:flex-end}
+.paliers .pl{font-size:52px}
+.paliers .u{font-size:28px;font-weight:600;color:var(--sage);letter-spacing:-.04em;margin-left:5px;line-height:1.1}
+.paliers p{margin-top:10px;font-size:16px;line-height:1.35;color:var(--soft)}
+.paliers p b{display:block;color:var(--ink);font-weight:600}
+@media (min-width:860px){
+  .paliers{grid-template-columns:repeat(4,1fr);margin-top:64px;border-bottom:1px solid var(--line)}
+  .paliers>div{padding:34px 0 34px 32px;border-bottom:0;border-right:1px solid var(--line)}
+  .paliers>div:first-child{padding-left:0}.paliers>div:last-child{border-right:0}
+  .paliers .pl{font-size:72px}
+}
+
+/* ── Ce que tu reçois ── */
+.recois .wrap{display:grid;gap:36px}
+.recois video{width:min(360px,86%);margin:0 auto;-webkit-mask-image:linear-gradient(#000 78%,transparent 97%),linear-gradient(to right,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(#000 78%,transparent 97%),linear-gradient(to right,#000 88%,transparent);mask-composite:intersect}
+.liste{margin-top:36px}
+.liste>div{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:1px solid var(--line)}
+.liste>div:last-child{border-bottom:1px solid var(--line)}
+.liste .n{font-size:15px;font-weight:500;color:var(--accent);padding-top:5px}
+.liste b{font-size:22px;font-weight:600;letter-spacing:-.025em;line-height:1.25}
+.liste p{color:var(--soft);margin-top:6px;max-width:40ch}
+@media (min-width:900px){.recois .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:72px}.recois video{width:100%;max-width:520px;order:2}}
+
+/* ── Les règles et les questions ── */
+.regles{background:var(--sand)}
+.deux{display:grid;gap:36px;margin-top:44px}
+.deux h3{font-size:15px;font-weight:500;color:var(--accent);margin-bottom:6px}
+.deux li{list-style:none;padding:14px 0;border-top:1px solid #DDE3DA;font-size:18px;letter-spacing:-.01em}
+.deux li:last-child{border-bottom:1px solid #DDE3DA}
+@media (min-width:860px){.deux{grid-template-columns:1fr 1fr;gap:72px;margin-top:64px}}
+.faq{margin-top:64px;max-width:820px}
+.faq h3{font-size:28px;font-weight:500;letter-spacing:-.03em;margin-bottom:18px}
+.q{border-top:1px solid #DDE3DA}
+.q:last-child{border-bottom:1px solid #DDE3DA}
+.q button{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;padding:20px 0;text-align:left;font-size:18px;font-weight:500;letter-spacing:-.015em}
+.q button svg{width:18px;height:18px;flex:none;color:var(--soft);transition:transform .35s var(--ease)}
+.q div{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.q div p{overflow:hidden;color:var(--soft);max-width:60ch}
+.q.on div{grid-template-rows:1fr}
+.q.on div p{padding-bottom:22px}
+.q.on button svg{transform:rotate(45deg)}
+
+/* ── Qui on est : une seule ligne ── */
+.nous{padding:64px 0;text-align:center}
+.nous p{font-size:clamp(20px,4.8vw,26px);letter-spacing:-.02em;color:var(--soft)}
+.nous b{color:var(--ink);font-weight:500}
+
+/* ── La fin ── */
+.fin{text-align:center;padding-bottom:120px}
+/* la loutre lève sa coupe, les pièces en feutre arrivent une à une, elle les serre contre elle. Elle ne saute jamais. */
+.fin-sc{position:relative;width:min(300px,74%);margin:0 auto 6px}
+.fin-l{width:100%;height:auto;transform-origin:50% 100%}
+.fin-p img{position:absolute;height:auto;filter:drop-shadow(0 8px 10px rgba(20,35,27,.22))}
+.fin-p img:nth-child(1){--i:0;left:-17%;top:36%;width:26%}
+.fin-p img:nth-child(2){--i:1;left:-2%;top:68%;width:21%}
+.fin-p img:nth-child(3){--i:2;right:-10%;top:60%;width:25%}
+.fin-sc:not(.on) .fin-p img{opacity:0}
+.fin-sc.on .fin-p img{animation:vole .8s cubic-bezier(.2,.9,.3,1) calc(.35s + var(--i)*.16s) both,vit 3.4s ease-in-out calc(1.8s + var(--i)*.2s) infinite}
+.fin-sc.on .fin-l{animation:calin .9s ease-in-out .95s both}
+@keyframes vole{0%{opacity:0;transform:translateY(140%) scale(.25) rotate(-150deg)}55%{opacity:1;transform:translateY(-18%) scale(1.2) rotate(10deg)}76%{opacity:1;transform:translateY(3%) scale(.95,1.04) rotate(-3deg)}100%{opacity:1;transform:none}}
+@keyframes vit{0%,100%{rotate:-3deg}50%{rotate:3.5deg;translate:0 -4%}}
+@keyframes calin{0%,100%{transform:none}32%{transform:scale(1.04,.96)}62%{transform:scale(.985,1.02)}}
+.fin h2{font-size:clamp(44px,11vw,96px);margin-top:8px}
+.fin .sub{margin:18px auto 30px}
+footer{border-top:1px solid var(--line);padding:26px 0 96px;font-size:13px;color:var(--soft);text-align:center}
+footer a{text-decoration:underline;text-underline-offset:3px}
+@media (min-width:760px){footer{padding-bottom:36px}}
+
+/* Bouton collé en bas, sur téléphone */
+.colle{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .4s var(--ease)}
+.colle.on{transform:none}
+.colle .btn{width:100%;justify-content:space-between}
+@media (min-width:760px){.colle{display:none}}
+
+/* ── La candidature : une question à la fois ── */
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#fff;color:var(--ink);overflow:auto}
+dialog[open]{animation:ouvre .3s var(--ease)}
+@keyframes ouvre{from{opacity:0}to{opacity:1}}
+dialog::backdrop{background:#fff}
+.dh{display:flex;align-items:center;gap:14px;height:64px;padding:0 var(--pad);max-width:720px;margin:0 auto}
+.dh button{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--soft);transition:background .2s}
+.dh button:hover{background:var(--sand)}
+.dh button svg{width:20px;height:20px}
+.dh .av{flex:1;height:4px;border-radius:4px;background:var(--sand);overflow:hidden}
+.dh .av u{display:block;height:100%;width:0;background:var(--accent);border-radius:4px;transition:width .5s var(--ease)}
+.dh .cpt{font-size:14px;color:var(--soft);min-width:34px;text-align:right}
+.dc{max-width:560px;margin:0 auto;padding:clamp(20px,7vh,72px) var(--pad) 40px}
+.et{display:none}
+.et.on{display:block;animation:glisse .45s var(--ease)}
+.et.on.r2{animation-name:glisse2}
+@keyframes glisse{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes glisse2{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+.tete{width:132px;height:132px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line),0 14px 30px -16px rgba(20,35,27,.35);margin:0 0 26px -4px}
+.tete img{width:190px;max-width:none;height:auto;margin:-14px 0 0 -29px}
+.et h3{font-size:clamp(30px,7.6vw,42px);font-weight:500;letter-spacing:-.04em;line-height:1.08;text-wrap:balance}
+.et .aide{color:var(--soft);margin-top:10px}
+.choix{display:grid;gap:10px;margin-top:28px}
+.choix button{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 22px;border-radius:18px;box-shadow:inset 0 0 0 1.5px var(--line);font-size:19px;font-weight:500;letter-spacing:-.015em;text-align:left;transition:box-shadow .2s,background .2s}
+.choix button:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.choix button::after{content:"";width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);transition:box-shadow .2s,background .2s}
+.choix button.on{background:var(--sand);box-shadow:inset 0 0 0 2px var(--ink)}
+.choix button.on::after{background:var(--ink);box-shadow:inset 0 0 0 5px var(--sand),0 0 0 1.5px var(--ink)}
+.champ{position:relative;margin-top:28px}
+.champ+.champ{margin-top:12px}
+.champ input{width:100%;height:64px;border:0;border-radius:18px;padding:0 22px;background:var(--sand);font-size:20px;font-weight:500;letter-spacing:-.015em;outline:0;box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s,background .2s}
+.champ input::placeholder{color:var(--off);font-weight:400}
+.champ input:focus{background:#fff;box-shadow:inset 0 0 0 2px var(--ink)}
+.champ.a input{padding-left:92px}
+.champ.a label{position:absolute;left:22px;top:0;height:64px;display:flex;align-items:center;font-size:15px;color:var(--soft);pointer-events:none}
+.coche{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px;line-height:1.45;color:var(--soft);cursor:pointer}
+.coche input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:var(--ink)}
+.err{min-height:22px;margin-top:12px;font-size:15px;color:#A5492A}
+.suite{display:flex;align-items:center;gap:16px;margin-top:10px}
+.suite kbd{font:inherit;font-size:14px;color:var(--off);display:none}
+@media (hover:hover) and (min-width:760px){.suite kbd{display:block}}
+.piege{position:absolute;left:-9999px}
+.bravo{text-align:center}
+.bravo video{width:min(200px,52%);margin:0 auto 8px}
+.bravo ol{list-style:none;text-align:left;margin:28px auto 30px;max-width:400px}
+.bravo li{display:grid;grid-template-columns:36px 1fr;padding:14px 0;border-top:1px solid var(--line);color:var(--soft)}
+.bravo li:last-child{border-bottom:1px solid var(--line)}
+.bravo li b{color:var(--accent);font-weight:500;font-size:15px;padding-top:1px}
+
+/* Très petits téléphones : rien ne dépasse de l'écran */
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero{overflow-x:clip}
+@media (max-width:360px){
+  :root{--pad:14px}
+  h1{font-size:clamp(28px,10.6vw,38px)}
+  .btn{height:58px;padding:0 8px 0 20px;gap:10px;font-size:16px}
+  .btn svg{width:40px;height:40px;padding:11px}
+  .btn.s{height:42px;font-size:14px;padding:0 5px 0 16px}
+  .btn.s svg{width:32px;height:32px;padding:8px}
+  .paie{width:82%;padding:14px 16px 16px;border-radius:20px}
+  .paie .l{font-size:13px;white-space:nowrap;gap:8px}
+  .paie .l b{font-size:14px}
+  .paie .e{font-size:46px}
+  .palier{font-size:12.5px;height:36px;gap:7px;padding:0 11px 0 10px}
+  #p1{bottom:142px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top"><div class="wrap">
+  <a href="index.html" aria-label="Ouf, accueil"><img src="assets/img/logo-ouf-160.webp" width="160" height="91" alt="Ouf"></a>
+  <button class="btn s" data-postule>Je postule<span>&nbsp;en 1 minute</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div></header>
+
+<main>
+
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="lab entre" style="--i:0">Créatrices Ouf</p>
+    <h1><span><b style="--i:1">Tu filmes.</b></span><span><b style="--i:2">Ça fait des vues.</b></span><span><b style="--i:3"><em>On te paie.</em></b></span></h1>
+    <p class="lead entre" style="--i:5"><b>1 € toutes les 1 000 vues</b>, sur un compte TikTok tout neuf. Même avec 0 abonné.</p>
+    <div class="cta entre" style="--i:6">
+      <button class="btn" data-postule>Je postule en 1 minute <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <small>Gratuit. Réponse sur WhatsApp sous 48 heures.</small>
+    </div>
+  </div>
+  <div class="stage entre" style="--i:4">
+    <!-- shortcut: films de la loutre en HEVC (Safari, Chrome récent) ; ailleurs l'image fixe s'affiche. Ajouter une source H.264 si besoin. -->
+    <video autoplay muted loop playsinline poster="assets/creatrices/fete.jpg" src="assets/creatrices/fete.mp4" aria-label="La loutre de Ouf sous les confettis"></video>
+    <div class="palier" id="p1"><span id="p1t">Palier 50 000 vues</span> <b id="p1b">+10 € offerts</b></div>
+    <div class="paie" role="img" aria-label="Exemple : une vidéo à 100 000 vues rapporte 100 €, plus 20 € de bonus">
+      <div class="l"><span>Ta vidéo</span><span><b class="num" id="hv">0</b> vues</span></div>
+      <div class="bar"><u id="hb"></u></div>
+      <div class="e"><span class="pl" id="he"></span><span class="eur">€</span></div>
+    </div>
+  </div>
+</div></div>
+
+<section class="faits"><div class="wrap"><div>
+  <div class="fait r"><span class="g"><span class="pl" data-pl="1"></span><span class="u">€</span></span><p><b>les 1 000 vues</b>sur chaque vidéo</p></div>
+  <div class="fait r" style="--i:1"><span class="g"><span class="pl" data-pl="0"></span></span><p><b>abonné demandé</b>tu pars d'un compte tout neuf</p></div>
+  <div class="fait r" style="--i:2"><span class="g"><span class="pl" data-pl="20"></span><span class="u">s</span></span><p><b>par vidéo</b>filmée chez toi, au téléphone</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+  <h2 class="r">Trois étapes, <em>pas une de plus</em>.</h2>
+  <div class="pas">
+    <div class="r"><span class="pl" data-pl="1"></span><b>Tu postules</b><p>Une minute, six questions. On t'écrit sur WhatsApp sous 48 heures.</p></div>
+    <div class="r" style="--i:1"><span class="pl" data-pl="2"></span><b>Tu filmes, tu postes</b><p>Sur un compte TikTok tout neuf, rien que pour Ouf. On t'aide à le créer.</p></div>
+    <div class="r" style="--i:2"><span class="pl" data-pl="3"></span><b>On te paie tes vues</b><p>Chaque lundi, par virement ou PayPal.</p></div>
+  </div>
+</div></section>
+
+<section class="video" id="scene"><div class="pin"><div class="wrap">
+  <div>
+    <p class="lab">La vidéo à faire</p>
+    <h2>Tu n'inventes rien. <em>On te donne les modèles.</em></h2>
+    <p class="sub">Ouf est l'appli qui te dit si un plat risque de te faire gonfler. Voilà un exemple de ce que tu montres, en vingt secondes.</p>
+  </div>
+  <div class="tel"><video id="demo" muted playsinline preload="auto" poster="assets/creatrices/demo.jpg" src="assets/creatrices/demo.mp4" aria-label="L'appli Ouf lit une recette TikTok et propose une version plus légère"></video></div>
+  <div>
+    <div class="etapes">
+      <button class="etape on" data-t="0"><i></i><b>Une recette te tente sur TikTok</b><span>Tu fais Partager, puis « Analyser avec Ouf ».</span></button>
+      <button class="etape" data-t="2.6"><i></i><b>Ouf te dit si elle fait gonfler</b><span>Les calories, le niveau de gonflement, et pourquoi.</span></button>
+      <button class="etape" data-t="9.2"><i></i><b>Et te la refait en plus léger</b><span>Le même plat, trois ingrédients changés. C'est ce moment-là que tu filmes.</span></button>
+    </div>
+    <p class="note">Pour chaque modèle, on t'envoie la vidéo d'exemple et le texte. Tu refais pareil.</p>
+  </div>
+</div></div></section>
+
+<section><div class="wrap">
+  <p class="lab r">Les modèles</p>
+  <h2 class="r">Plein de vidéos, <em>prêtes à filmer</em>.</h2>
+  <p class="sub r">En voici quatre, et on t'en donne d'autres au fil des semaines. Le texte à l'écran, la première seconde, la légende : tout est écrit.</p>
+  <div class="idees">
+    <div class="idee r"><div class="c"><p class="tt"><span>Pardon ? J'étais la seule pas au courant ?!</span></p><img class="plat" src="assets/creatrices/burger.webp" alt="" loading="lazy"></div><b>La surprise</b><small>20 secondes, sans parler</small></div>
+    <div class="idee r" style="--i:1"><div class="c"><p class="tt"><span>Ce qu'il me faut quand j'ai le ventre gonflé :</span><br><span>Olive, sans le live</span><br><span>Udon, sans le don</span><br><span>Fraise, sans le raise</span></p><div class="ouf"><img src="assets/img/lettre-o.webp" alt="" loading="lazy"><img src="assets/img/lettre-u.webp" alt="" loading="lazy"><img src="assets/img/lettre-f.webp" alt="" loading="lazy"></div></div><b>Le rébus</b><small>5 secondes, sans parler</small></div>
+    <div class="idee r" style="--i:2"><div class="c" style="justify-content:flex-start;padding-top:64px"><img class="fond" src="assets/creatrices/demo.jpg" alt="" loading="lazy"><p class="tt"><span>Ma mamie m'apprend des trucs sur les réseaux</span></p></div><b>La mamie</b><small>25 secondes, tu parles</small></div>
+    <div class="idee r" style="--i:3"><div class="c"><p class="tt"><span>Défi : un repas à 8 € qui fait pas gonfler</span></p><img class="plat" src="assets/creatrices/pates.webp" alt="" loading="lazy"></div><b>Le défi</b><small>40 secondes, au supermarché</small></div>
+  </div>
+</div></section>
+
+<section class="calc"><div class="wrap"><div class="bloc r">
+  <div>
+    <h2>Ta vidéo fait <em>combien de vues ?</em></h2>
+    <p class="sub">Fais glisser. Chaque vidéo est payée, et tu en postes autant que tu veux.</p>
+    <p class="petit">1 € toutes les 1 000 vues, sur chaque vidéo. Le bonus s'ajoute quand ta vidéo passe un palier.</p>
+  </div>
+  <div class="res">
+    <div class="v"><b class="num" id="cv">100 000</b>vues</div>
+    <div class="e"><span class="pl" id="ce" role="img"></span><span class="eur">€</span></div>
+    <p class="plus" id="cb"><b></b> de bonus offert</p>
+    <div class="piste"><input id="rg" type="range" min="0" max="300" step="1" value="200" aria-label="Nombre de vues de ta vidéo"></div>
+    <div class="bornes" aria-hidden="true"><span>1 000</span><span>1 million de vues</span></div>
+  </div>
+</div></div></section>
+
+<section style="padding-bottom:0"><div class="wrap">
+  <p class="lab r">Offre de lancement</p>
+  <h2 class="r">Des bonus <em>quand ça décolle</em>.</h2>
+  <div class="paliers">
+    <div class="r"><span class="g"><span class="pl" data-pl="10"></span><span class="u">€</span></span><p><b>offerts</b>à 50 000 vues</p></div>
+    <div class="r" style="--i:1"><span class="g"><span class="pl" data-pl="20"></span><span class="u">€</span></span><p><b>offerts</b>à 100 000 vues</p></div>
+    <div class="r" style="--i:2"><span class="g"><span class="pl" data-pl="35"></span><span class="u">€</span></span><p><b>offerts</b>à 500 000 vues</p></div>
+    <div class="r" style="--i:3"><span class="g"><span class="pl" data-pl="50"></span><span class="u">€</span></span><p><b>offerts</b>à 1 million de vues</p></div>
+  </div>
+</div></section>
+
+<section class="recois"><div class="wrap">
+  <video class="r" muted loop playsinline preload="none" poster="assets/creatrices/tel.jpg" src="assets/creatrices/tel.mp4" aria-label="La loutre de Ouf regarde son téléphone"></video>
+  <div>
+    <h2 class="r">On ne te laisse <em>pas toute seule</em>.</h2>
+    <div class="liste">
+      <div class="r"><span class="n">01</span><div><b>Les vidéos qui marchent</b><p>Plein de modèles tout prêts, et des nouveaux au fil des semaines. Tu n'as plus qu'à filmer.</p></div></div>
+      <div class="r" style="--i:1"><span class="n">02</span><div><b>Quelqu'un qui te répond</b><p>L'équipe Ouf regarde tes vidéos et te dit quoi changer pour la suivante.</p></div></div>
+      <div class="r" style="--i:2"><span class="n">03</span><div><b>L'appli offerte</b><p>Ouf Premium gratuit, pour connaître ce que tu montres.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="regles"><div class="wrap">
+  <h2 class="r">Les règles, <em>en clair</em>.</h2>
+  <div class="deux">
+    <div class="r"><h3>C'est pour toi si</h3><ul>
+      <li>Tu as 18 ans ou plus</li>
+      <li>Tu vis en France, en Belgique ou en Suisse</li>
+      <li>Tu montres ton visage dans tes vidéos</li>
+      <li>Tu ouvres un compte TikTok rien que pour Ouf</li>
+          </ul></div>
+    <div class="r" style="--i:1"><h3>Ce qu'on te demande</h3><ul>
+      <li>Écrire « Collaboration commerciale » dans chaque légende, c'est la loi</li>
+      <li>Aucune vue achetée, sinon rien n'est payé</li>
+      <li>Ne rien promettre sur la santé ou le poids</li>
+      <li>Poster souvent, l'idéal c'est une vidéo par jour</li>
+      <li>Déclarer toi-même tes revenus</li>
+    </ul></div>
+  </div>
+  <div class="faq r" id="faq">
+    <h3>Tes questions</h3>
+    <div class="q"><button aria-expanded="false">Je n'ai aucun abonné, ça marche quand même ?</button><div><p>Oui, c'est même le principe : tout le monde part d'un compte tout neuf. Sur TikTok, une vidéo peut être vue des centaines de milliers de fois sans un seul abonné. Tu es payée sur les vues.</p></div></div>
+    <div class="q"><button aria-expanded="false">Pourquoi un compte tout neuf ?</button><div><p>TikTok montre plus facilement un compte qui ne parle que d'un seul sujet. Et comme ça, ton compte perso reste à toi. On te dit quel nom choisir et comment le régler.</p></div></div>
+    <div class="q"><button aria-expanded="false">Je dois montrer mon visage ?</button><div><p>Oui. Ce sont les vidéos face caméra qui marchent, c'est ce qu'on cherche. Pas besoin d'être maquillée ni d'avoir du matériel.</p></div></div>
+    <div class="q"><button aria-expanded="false">Combien de vidéos je dois faire ?</button><div><p>Autant que tu veux. Plus tu postes, plus tu as de chances qu'une vidéo décolle. L'idéal : une par jour, environ cinq minutes.</p></div></div>
+    <div class="q"><button aria-expanded="false">Quand est-ce que je suis payée ?</button><div><p>Chaque lundi. Tu nous envoies les liens de tes vidéos, on compte tes vues et on te paie par virement ou PayPal.</p></div></div>
+    <div class="q"><button aria-expanded="false">Je dois payer quelque chose ?</button><div><p>Non, rien. L'appli t'est offerte.</p></div></div>
+  </div>
+</div></section>
+
+<section class="nous"><div class="wrap">
+  <p class="r"><b>Thomas et Elias</b>, fondateurs de Ouf</p>
+</div></section>
+
+<section class="fin" style="padding-top:0"><div class="wrap">
+  <div class="fin-sc r"><img class="fin-l" src="assets/gagner/trophee.webp" width="742" height="900" alt="La loutre de Ouf lève une coupe" loading="lazy"><div class="fin-p" aria-hidden="true"><img src="assets/gagner/piece-420.webp" width="420" height="389" alt="" loading="lazy"><img src="assets/gagner/piece-420.webp" width="420" height="389" alt="" loading="lazy"><img src="assets/gagner/piece-420.webp" width="420" height="389" alt="" loading="lazy"></div></div>
+  <h2 class="r">Prête ?<br><em>On commence.</em></h2>
+  <p class="sub r">Une minute, et c'est envoyé.</p>
+  <button class="btn r" data-postule>Je postule en 1 minute <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div></section>
+
+</main>
+
+<footer><div class="wrap"><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="mailto:helloufapp@gmail.com">helloufapp@gmail.com</a></div></footer>
+
+<div class="colle" id="colle"><button class="btn" data-postule>Je postule en 1 minute <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+
+<dialog id="dlg" aria-label="Candidature Créatrices Ouf">
+  <div class="dh">
+    <button type="button" id="retour" aria-label="Question précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <div class="av"><u id="av"></u></div>
+    <span class="cpt num" id="cpt">1/6</span>
+    <button type="button" id="ferme" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <form class="dc" id="f" novalidate>
+    <div class="tete" id="tete" aria-hidden="true"><img src="assets/gagner/clin.webp" width="623" height="1080" alt="" loading="lazy"></div>
+    <div class="et" data-k="niveau">
+      <h3>Tu as déjà posté des vidéos ?</h3>
+      <div class="choix"><button type="button" data-v="souvent">Oui, souvent</button><button type="button" data-v="parfois">De temps en temps</button><button type="button" data-v="jamais">Jamais, je débute</button></div>
+    </div>
+    <div class="et" data-k="prenom">
+      <h3>C'est quoi, ton prénom ?</h3>
+      <div class="champ"><input name="prenom" type="text" autocomplete="given-name" maxlength="40" placeholder="Ton prénom" enterkeyhint="next"></div>
+    </div>
+    <div class="et" data-k="compte">
+      <h3 id="hc">Tu as déjà un TikTok ?</h3>
+      <p class="aide">Juste pour voir comment tu filmes. Pour Ouf, tu ouvriras un compte tout neuf. Pas de TikTok ? Laisse vide.</p>
+      <div class="champ a"><label for="tk">TikTok @</label><input id="tk" name="tiktok" type="text" maxlength="31" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="toncompte" enterkeyhint="next"></div>
+    </div>
+    <div class="et" data-k="pays">
+      <h3>Tu vis où ?</h3>
+      <div class="choix"><button type="button" data-v="France">France</button><button type="button" data-v="Belgique">Belgique</button><button type="button" data-v="Suisse">Suisse</button><button type="button" data-v="Autre">Ailleurs</button></div>
+    </div>
+    <div class="et" data-k="tel">
+      <h3>Ton numéro WhatsApp ?</h3>
+      <p class="aide">On t'écrit sur WhatsApp sous 48 heures. Pas d'appel, pas de pub.</p>
+      <div class="champ"><input name="tel" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="06 12 34 56 78" enterkeyhint="next"></div>
+    </div>
+    <div class="et" data-k="accord">
+      <h3>Dernière chose.</h3>
+      <label class="coche" style="margin-top:28px"><input type="checkbox" name="majeure"><span>J'ai 18 ans ou plus, et je montre mon visage dans mes vidéos.</span></label>
+      <label class="coche"><input type="checkbox" name="accord"><span>J'accepte que Ouf m'écrive sur WhatsApp. Mes informations servent seulement à ça, et je peux les faire supprimer en écrivant à helloufapp@gmail.com.</span></label>
+    </div>
+    <label class="piege" aria-hidden="true">Ne pas remplir<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
+    <div class="err" id="err" role="alert"></div>
+    <div class="suite" id="suite"><button class="btn n" type="submit" id="ok">Continuer</button><kbd>ou Entrée</kbd></div>
+    <div class="et bravo" data-k="fin">
+      <video muted loop playsinline preload="none" poster="assets/creatrices/fete.jpg" src="assets/creatrices/fete.mp4"></video>
+      <h3 id="hf">C'est envoyé.</h3>
+      <ol>
+        <li><b>01</b><span>On lit ta candidature et on t'écrit sur WhatsApp sous 48 heures.</span></li>
+        <li><b>02</b><span>Tu reçois les modèles de vidéos et ton accès offert à l'appli.</span></li>
+        <li><b>03</b><span>Tu ouvres ton compte tout neuf, tu postes, on compte tes vues.</span></li>
+      </ol>
+      <a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/33756868545?text=Coucou%2C%20je%20viens%20de%20postuler%20pour%20filmer%20Ouf">Écris-nous sur WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="aide" style="margin:14px 0 0">Pressée ? Écris-nous tout de suite, on te répond plus vite.</p>
+      <p style="margin-top:22px"><a href="https://apps.apple.com/fr/app/ouf-calories-ventre-plat/id6845421898" style="color:var(--accent);font-weight:500">Voir Ouf sur l'App Store</a></p>
+    </div>
+  </form>
+</dialog>
+
+<script>
+const API='https://oufapp.expo.app/api/candidature';
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fr=n=>Math.round(n).toLocaleString('fr-FR').replace(/\s/g,' ');
+// la règle : 1 € les 1 000 vues. En plus, un bonus offert au palier atteint, toujours affiché à part.
+const gain=v=>Math.floor(v/1000);
+const PALIERS=[[1e6,50],[5e5,35],[1e5,20],[5e4,10]],palier=v=>PALIERS.find(x=>v>=x[0]);
+console.assert(gain(100000)===100&&palier(100000)[1]===20&&!palier(49000)&&palier(1e6)[1]===50,'gain');
+const doux=t=>1-Math.pow(1-t,3);
+const anime=(ms,pas,fin)=>{const t0=performance.now();(function f(t){const p=Math.min(1,Math.max(0,(t-t0)/ms));pas(p);p<1?requestAnimationFrame(f):fin&&fin()})(t0)};
+
+// chiffres en peluche : on ne change que les images qui changent
+for(let i=0;i<10;i++)new Image().src=`assets/creatrices/chiffres/${i}.webp`;
+const peluche=(el,n)=>{
+  const s=String(n);if(el._s===s)return;el._s=s;el.setAttribute('aria-label',s);
+  while(el.children.length>s.length)el.lastChild.remove();
+  while(el.children.length<s.length){const im=new Image();im.alt='';el.append(im)}
+  [...s].forEach((c,i)=>{const im=el.children[i];if(im._c!==c){im._c=c;im.src=`assets/creatrices/chiffres/${c}.webp`}});
+};
+$$('[data-pl]').forEach(el=>peluche(el,el.dataset.pl));
+
+// entrée : la vidéo monte à 100 000 vues, les paliers tombent, puis ça recommence
+const hv=$('#hv'),he=$('#he'),hb=$('#hb'),p1=$('#p1');
+const pose=v=>{hv.textContent=fr(v);peluche(he,gain(v));hb.style.width=v/1000+'%';const b=palier(v);p1.classList.toggle('on',!!b);
+  if(b){$('#p1t').textContent='Palier '+fr(b[0])+' vues';$('#p1b').textContent='+'+b[1]+' € offerts'}};
+const tour=()=>anime(5200,p=>pose(Math.round(doux(p)*100)*1000),()=>setTimeout(()=>{p1.classList.remove('on');setTimeout(tour,700)},3600));
+pose(0);calme?pose(100000):setTimeout(tour,1500);
+
+// barre du haut, bouton collé en bas
+const top_=$('#top'),colle=$('#colle'),fin=$('.fin');
+const defile=()=>{top_.classList.toggle('on',scrollY>12);const sr=$('#scene').getBoundingClientRect();colle.classList.toggle('on',scrollY>innerHeight*.75&&fin.getBoundingClientRect().top>innerHeight*.5&&!(sr.top<innerHeight*.5&&sr.bottom>innerHeight*.9))};
+addEventListener('scroll',defile,{passive:true});defile();
+
+// apparitions, et films qui ne jouent que s'ils sont à l'écran
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
+$$('.r').forEach(el=>io.observe(el));
+const iv=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.2});
+$$('main video:not(#demo)').forEach(v=>iv.observe(v));
+
+// la vidéo à faire : en descendant, on passe d'une étape à l'autre et le film joue ce passage, puis attend
+const scene=$('#scene'),demo=$('#demo'),etapes=$$('.etape'),T=etapes.map(e=>+e.dataset.t);let ek=-1;
+const bout=k=>T[k+1]||demo.duration||16.9;
+const suis=()=>{const t=demo.currentTime;if(ek<0)return;if(t>=bout(ek)-.06)demo.pause();
+  etapes.forEach((e,i)=>{e.classList.toggle('on',i===ek);e.classList.toggle('vu',i<ek);
+    e.firstElementChild.style.transform=i<ek?'':i===ek?`scaleY(${Math.min(1,Math.max(0,(t-T[i])/(bout(i)-T[i]-.1)))})`:'scaleY(0)'})};
+const allume=k=>{if(k===ek)return;ek=k;demo.currentTime=T[k]+.02;demo.play().catch(()=>{});suis()};
+const place=()=>{const r=scene.getBoundingClientRect(),h=innerHeight;if(r.top>h*.6||r.bottom<h*.4)return demo.pause();
+  allume(Math.min(2,Math.max(0,Math.floor(-r.top/(r.height-h)*3))))};
+demo.addEventListener('timeupdate',suis);
+addEventListener('scroll',place,{passive:true});place();
+etapes.forEach((e,i)=>e.addEventListener('click',()=>scrollTo({top:scene.offsetTop+(i+.5)/3*(scene.offsetHeight-innerHeight)})));
+
+// le calcul
+const rg=$('#rg'),cv=$('#cv'),ce=$('#ce');
+// le curseur va de 1 000 à 1 million : chaque tiers multiplie par dix, pour rester précis sur les petits chiffres
+const vues=x=>{const v=1000*Math.pow(10,x/100),pas=v<1e4?1000:v<1e5?5000:5e4;return Math.round(v/pas)*pas};
+const cb=$('#cb');
+const calc=()=>{const v=vues(+rg.value),b=palier(v);cv.textContent=fr(v);peluche(ce,gain(v));rg.style.setProperty('--p',rg.value/3+'%');
+  cb.classList.toggle('on',!!b);if(b)cb.firstElementChild.textContent='+ '+b[1]+' €'};
+rg.addEventListener('input',calc);calc();
+// la première fois qu'on le voit, le curseur part tout seul de 1 000 à 100 000 vues
+if(!calme)new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();anime(1800,p=>{rg.value=Math.round(doux(p)*200);calc()})}},{threshold:.5}).observe($('.calc .bloc'));
+
+// les questions
+$$('#faq .q button').forEach(b=>{b.insertAdjacentHTML('beforeend','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>');
+  b.addEventListener('click',()=>b.setAttribute('aria-expanded',b.parentNode.classList.toggle('on')))});
+
+// ── la candidature ──
+const dlg=$('#dlg'),f=$('#f'),ets=$$('.et'),N=6,err=$('#err'),ok=$('#ok'),suite=$('#suite');
+const rep={niveau:null,pays:null};let n=0;
+const val=k=>(f.elements[k].value||'').trim();
+const va=(i,retour)=>{
+  n=i;err.textContent='';
+  ets.forEach((e,j)=>{e.classList.toggle('on',j===i);e.classList.toggle('r2',!!retour)});
+  $('#av').style.width=Math.min(1,(i+(i<N?.5:1))/N)*100+'%';
+  $('#cpt').textContent=i<N?`${i+1}/${N}`:'';
+  $('#retour').style.visibility=i>0&&i<N?'visible':'hidden';
+  const k=ets[i].dataset.k,choix=k==='niveau'||k==='pays';
+  suite.style.display=i>=N||(choix&&!rep[k])?'none':'flex';
+  ok.textContent=i===N-1?'Envoyer ma candidature':'Continuer';
+  const p=val('prenom');
+  $('#hc').textContent=p?p+', tu as déjà un TikTok ?':'Tu as déjà un TikTok ?';
+  $('#hf').textContent=p?`C'est envoyé, ${p}.`:'C\'est envoyé.';
+  $('#wa').href='https://wa.me/33756868545?text='+encodeURIComponent('Coucou, c\'est '+(p||'moi')+', je viens de postuler pour filmer Ouf');
+  const c=ets[i].querySelector('input:not([type=checkbox])');if(c)setTimeout(()=>c.focus({preventScroll:true}),calme?0:320);
+  $('#tete').style.display=i<N?'':'none';if(i>=N)ets[i].querySelector('video').play().catch(()=>{});
+  dlg.scrollTop=0;
+};
+const COMPTE=/^[A-Za-z0-9._]{2,30}$/,net=k=>{const x=val(k).replace(/^@+/,'');f.elements[k].value=x;return x};
+const verifie=()=>{
+  const k=ets[n].dataset.k;
+  if((k==='niveau'||k==='pays')&&!rep[k])return'Choisis une réponse.';
+  if(k==='prenom'&&!val('prenom'))return'Il manque ton prénom.';
+  if(k==='compte'){const t=net('tiktok');if(t&&!COMPTE.test(t))return'Vérifie le nom du compte : lettres, chiffres, points et tirets bas.'}
+  if(k==='tel'){const n=val('tel').replace(/\D/g,'').length;if(n<9||n>15)return'Ton numéro a l\'air incomplet.'}
+  if(k==='accord'){if(!f.elements.majeure.checked)return'Coche la première case : 18 ans ou plus, et visage à l\'écran.';
+    if(!f.elements.accord.checked)return'Coche la dernière case pour qu\'on puisse te répondre.'}
+  return'';
+};
+$$('.choix button').forEach(b=>b.addEventListener('click',()=>{
+  const k=b.closest('.et').dataset.k;rep[k]=b.dataset.v;
+  b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  setTimeout(()=>va(n+1),calme?0:260);
+}));
+const envoie=async()=>{
+  const c={visage:true,niveau:rep.niveau,prenom:val('prenom'),tel:val('tel'),tiktok:val('tiktok'),pays:rep.pays,site:val('site'),majeure:true,accord:true};
+  ok.disabled=true;ok.textContent='Envoi…';
+  try{
+    // en aperçu sur son propre ordinateur, rien n'est envoyé : on montre juste l'écran de fin
+    if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))return va(N);
+    const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)});
+    if(r.ok)return va(N);
+    const j=await r.json().catch(()=>({}));
+    err.textContent=j.error==='compte'?'Vérifie le nom de ton compte.':j.error==='trop'?'Tu as déjà postulé plusieurs fois aujourd\'hui.':'Ça n\'a pas marché. Réessaie, ou écris-nous à helloufapp@gmail.com.';
+  }catch{err.textContent='Pas de connexion. Réessaie dans un instant.'}
+  finally{ok.disabled=false;if(n<N)ok.textContent='Envoyer ma candidature'}
+};
+f.addEventListener('submit',e=>{e.preventDefault();if(n>=N)return;const m=verifie();if(m){err.textContent=m;return}n===N-1?envoie():va(n+1)});
+$('#retour').addEventListener('click',()=>va(n-1,true));
+$('#ferme').addEventListener('click',()=>dlg.close());
+$$('[data-postule]').forEach(b=>b.addEventListener('click',()=>{dlg.showModal();va(n)}));
+</script>
+</body>
+</html>
